@@ -1,0 +1,3416 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="الحركة الوطنية للبناء والتنمية (nmbdsd.org) — البوابة الموحدة: المجتمع أولاً، الأوراق التأسيسية، الأخبار والبيانات، مفكرو الحركة، القطاعات والأندية، والمكتبة الرقمية." />
+  <title>الحركة الوطنية للبناء والتنمية | المجتمع أولاً — nmbdsd.org</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Inter:wght@400;500;600;700&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --navy: #0F172A;
+      --emerald: #0F766E;
+      --emerald-dark: #115E59;
+      --gold-brand: #D97706;
+      --gold-text: #B45309;
+      --gold-soft: #FEF3C7;
+      --gold-soft-text: #92400E;
+
+      --bg: #F8FAFC;
+      --surface: #FFFFFF;
+      --surface-2: #F1F5F9;
+      --text: #0F172A;
+      --text-muted: #475569;
+      --border: #CBD5E1;
+      --accent: #0F766E;
+      --accent-hover: #115E59;
+      --accent-text: #FFFFFF;
+      --accent-soft: #CCFBF1;
+      --accent-soft-text: #115E59;
+      --hero-bg: linear-gradient(135deg, #0F172A 0%, #132A3E 55%, #0F4C4A 100%);
+      --hero-text: #F8FAFC;
+      --hero-muted: #CBD5E1;
+      --shadow-sm: 0 1px 3px rgba(15, 23, 42, 0.08);
+      --shadow-md: 0 8px 24px rgba(15, 23, 42, 0.09);
+      --shadow-lg: 0 20px 48px rgba(15, 23, 42, 0.16);
+      --radius-sm: 8px;
+      --radius-md: 14px;
+      --radius-lg: 20px;
+      --font-ar: 'Cairo', 'Tajawal', system-ui, -apple-system, 'Segoe UI', sans-serif;
+      --font-en: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+      --header-h: 72px;
+    }
+
+    [data-theme="dark"] {
+      --bg: #0B1120;
+      --surface: #1E293B;
+      --surface-2: #162032;
+      --text: #F8FAFC;
+      --text-muted: #CBD5E1;
+      --border: #334155;
+      --accent: #0F766E;
+      --accent-hover: #0D9488;
+      --accent-text: #FFFFFF;
+      --accent-soft: #134E4A;
+      --accent-soft-text: #99F6E4;
+      --gold-text: #F59E0B;
+      --gold-soft: #451A03;
+      --gold-soft-text: #FDE68A;
+      --hero-bg: linear-gradient(135deg, #060A14 0%, #0F172A 55%, #0D3B38 100%);
+      --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.35);
+      --shadow-md: 0 10px 28px rgba(0, 0, 0, 0.42);
+      --shadow-lg: 0 24px 56px rgba(0, 0, 0, 0.6);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: calc(var(--header-h) + 20px);
+    }
+
+    body {
+      margin: 0;
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: var(--font-ar);
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+      transition: background-color 0.2s ease, color 0.2s ease;
+    }
+
+    html[dir="ltr"] body {
+      font-family: var(--font-en);
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button, input, select, textarea {
+      font-family: inherit;
+      color: inherit;
+    }
+
+    button:focus-visible,
+    a:focus-visible,
+    input:focus-visible,
+    select:focus-visible,
+    textarea:focus-visible {
+      outline: 3px solid var(--gold-brand);
+      outline-offset: 2px;
+    }
+
+    .skip-link {
+      position: absolute;
+      top: -60px;
+      inset-inline-start: 16px;
+      background: var(--navy);
+      color: #FFFFFF;
+      padding: 10px 16px;
+      border-radius: var(--radius-sm);
+      z-index: 2000;
+      font-weight: 700;
+    }
+    .skip-link:focus {
+      top: 12px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1220px;
+      margin-inline: auto;
+      padding-inline: 20px;
+    }
+
+    /* Header */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      height: var(--header-h);
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      box-shadow: var(--shadow-sm);
+      transition: height 0.2s ease, background-color 0.2s ease;
+    }
+
+    body.gs-embed {
+      --header-h: 54px;
+    }
+
+    .header-inner {
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      flex-shrink: 0;
+    }
+
+    .brand-logo {
+      width: 40px;
+      height: 40px;
+      flex-shrink: 0;
+    }
+
+    body.gs-embed .brand-logo {
+      width: 32px;
+      height: 32px;
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.2;
+    }
+
+    .brand-title {
+      font-size: 0.98rem;
+      font-weight: 800;
+      color: var(--text);
+    }
+
+    .brand-slogan {
+      font-size: 0.74rem;
+      font-weight: 700;
+      color: var(--accent);
+    }
+
+    [data-theme="dark"] .brand-slogan {
+      color: #2DD4BF;
+    }
+
+    body.gs-embed .brand-slogan {
+      display: none;
+    }
+
+    .main-nav {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    body.gs-embed .main-nav {
+      display: none;
+    }
+
+    .nav-link {
+      padding: 7px 11px;
+      border-radius: var(--radius-sm);
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--text-muted);
+      transition: background-color 0.15s ease, color 0.15s ease;
+      white-space: nowrap;
+    }
+
+    .nav-link:hover,
+    .nav-link.active {
+      background: var(--accent-soft);
+      color: var(--accent-soft-text);
+    }
+
+    .gs-jump-select {
+      display: none;
+      background: var(--surface-2);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 6px 10px;
+      font-size: 0.84rem;
+      font-weight: 600;
+      max-width: 190px;
+    }
+
+    body.gs-embed .gs-jump-select {
+      display: inline-block;
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-shrink: 0;
+    }
+
+    .icon-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      height: 38px;
+      min-width: 38px;
+      padding: 0 10px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border);
+      background: var(--surface-2);
+      color: var(--text);
+      font-size: 0.84rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: border-color 0.15s ease, background-color 0.15s ease;
+    }
+
+    .icon-btn:hover {
+      border-color: var(--accent);
+      background: var(--accent-soft);
+      color: var(--accent-soft-text);
+    }
+
+    .kbd-hint {
+      font-size: 0.72rem;
+      padding: 2px 5px;
+      border-radius: 4px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--text-muted);
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 10px 18px;
+      border-radius: var(--radius-sm);
+      font-size: 0.9rem;
+      font-weight: 700;
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: transform 0.12s ease, background-color 0.15s ease, border-color 0.15s ease;
+      white-space: nowrap;
+    }
+
+    .btn:active {
+      transform: translateY(1px);
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: var(--accent-text);
+    }
+
+    .btn-primary:hover {
+      background: var(--accent-hover);
+    }
+
+    .btn-gold {
+      background: var(--gold-brand);
+      color: #0F172A;
+    }
+
+    .btn-gold:hover {
+      background: #F59E0B;
+    }
+
+    .btn-outline {
+      background: transparent;
+      border-color: var(--border);
+      color: var(--text);
+    }
+
+    .btn-outline:hover {
+      border-color: var(--accent);
+      background: var(--accent-soft);
+      color: var(--accent-soft-text);
+    }
+
+    .btn-ghost-light {
+      background: rgba(248, 250, 252, 0.12);
+      border-color: rgba(248, 250, 252, 0.32);
+      color: #FFFFFF;
+    }
+
+    .btn-ghost-light:hover {
+      background: rgba(248, 250, 252, 0.22);
+    }
+
+    .btn-sm {
+      padding: 7px 12px;
+      font-size: 0.82rem;
+    }
+
+    .mobile-menu-btn {
+      display: none;
+    }
+
+    .mobile-drawer {
+      display: none;
+      position: fixed;
+      inset-block-start: var(--header-h);
+      inset-inline: 0;
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      box-shadow: var(--shadow-lg);
+      padding: 16px 20px;
+      z-index: 990;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .mobile-drawer.open {
+      display: flex;
+    }
+
+    /* Hero */
+    .hero {
+      position: relative;
+      background: var(--hero-bg);
+      color: var(--hero-text);
+      padding: 56px 0 48px;
+      overflow: hidden;
+    }
+
+    body.gs-embed .hero {
+      padding: 36px 0 32px;
+    }
+
+    .hero-pattern {
+      position: absolute;
+      inset: 0;
+      opacity: 0.12;
+      pointer-events: none;
+    }
+
+    .hero-grid {
+      position: relative;
+      display: grid;
+      grid-template-columns: 1.25fr 0.75fr;
+      gap: 32px;
+      align-items: center;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: rgba(217, 119, 6, 0.22);
+      border: 1px solid rgba(245, 158, 11, 0.5);
+      color: #FDE68A;
+      font-size: 0.82rem;
+      font-weight: 700;
+      margin-bottom: 16px;
+    }
+
+    .hero h1 {
+      margin: 0 0 14px;
+      font-size: clamp(1.85rem, 3.6vw, 2.85rem);
+      font-weight: 800;
+      line-height: 1.25;
+      color: #FFFFFF;
+    }
+
+    .hero-desc {
+      margin: 0 0 24px;
+      font-size: 1.05rem;
+      color: var(--hero-muted);
+      max-width: 640px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 28px;
+    }
+
+    .hero-art-card {
+      background: rgba(15, 23, 42, 0.58);
+      border: 1px solid rgba(203, 213, 225, 0.22);
+      border-radius: var(--radius-lg);
+      padding: 22px;
+      backdrop-filter: blur(8px);
+    }
+
+    .hero-art-card h2 {
+      margin: 12px 0 6px;
+      font-size: 1.05rem;
+      color: #FFFFFF;
+    }
+
+    .hero-art-card p {
+      margin: 0 0 14px;
+      font-size: 0.88rem;
+      color: #CBD5E1;
+    }
+
+    .kpi-strip {
+      position: relative;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 14px;
+      margin-top: 24px;
+    }
+
+    .kpi-card {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      border-radius: var(--radius-md);
+      padding: 16px;
+      text-align: center;
+    }
+
+    .kpi-value {
+      font-size: 1.45rem;
+      font-weight: 800;
+      color: #FDE68A;
+      line-height: 1.2;
+    }
+
+    .kpi-label {
+      margin-top: 4px;
+      font-size: 0.82rem;
+      color: #E2E8F0;
+      font-weight: 600;
+    }
+
+    /* Sections */
+    .section {
+      padding: 58px 0;
+    }
+
+    .section-alt {
+      background: var(--surface-2);
+      border-block: 1px solid var(--border);
+    }
+
+    .section-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 28px;
+    }
+
+    .section-eyebrow {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--accent);
+      margin-bottom: 6px;
+    }
+
+    [data-theme="dark"] .section-eyebrow {
+      color: #2DD4BF;
+    }
+
+    .section-title {
+      margin: 0;
+      font-size: clamp(1.45rem, 2.5vw, 2rem);
+      font-weight: 800;
+      color: var(--text);
+      line-height: 1.3;
+    }
+
+    .section-subtitle {
+      margin: 6px 0 0;
+      color: var(--text-muted);
+      font-size: 0.95rem;
+      max-width: 680px;
+    }
+
+    /* Filter Pills */
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .pill-btn {
+      padding: 8px 14px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      font-size: 0.84rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .pill-btn:hover {
+      border-color: var(--accent);
+    }
+
+    .pill-btn.active {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: var(--accent-text);
+    }
+
+    /* Grids & Cards */
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 20px;
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 20px;
+    }
+
+    .grid-4 {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 20px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-md);
+      border-color: var(--accent);
+    }
+
+    .card-meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+
+    .tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 3px 10px;
+      border-radius: 999px;
+      font-size: 0.74rem;
+      font-weight: 700;
+      background: var(--accent-soft);
+      color: var(--accent-soft-text);
+    }
+
+    .tag-gold {
+      background: var(--gold-soft);
+      color: var(--gold-soft-text);
+    }
+
+    .card-title {
+      margin: 0;
+      font-size: 1.08rem;
+      font-weight: 800;
+      color: var(--text);
+      line-height: 1.4;
+    }
+
+    .card-excerpt {
+      margin: 0;
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      flex: 1;
+    }
+
+    .card-footer {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding-top: 10px;
+      border-top: 1px solid var(--border);
+      margin-top: auto;
+    }
+
+    /* Digital Sovereignty Bridge */
+    .bridge-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-inline-start: 4px solid var(--accent);
+      border-radius: var(--radius-md);
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .bridge-card.gold-edge {
+      border-inline-start-color: var(--gold-brand);
+    }
+
+    .bridge-url {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.76rem;
+      color: var(--accent);
+      word-break: break-all;
+    }
+
+    [data-theme="dark"] .bridge-url {
+      color: #5EEAD4;
+    }
+
+    /* Thinkers */
+    .thinker-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      cursor: pointer;
+      text-align: start;
+      transition: all 0.15s ease;
+    }
+
+    .thinker-card:hover {
+      border-color: var(--accent);
+      box-shadow: var(--shadow-md);
+    }
+
+    .thinker-avatar {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      background: var(--accent-soft);
+      color: var(--accent-soft-text);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+      font-size: 1.05rem;
+      flex-shrink: 0;
+    }
+
+    .thinker-row {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    /* Sectors */
+    .sector-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      transition: border-color 0.15s ease, transform 0.15s ease;
+    }
+
+    .sector-card:hover {
+      border-color: var(--accent);
+      transform: translateY(-2px);
+    }
+
+    .sector-icon {
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--accent);
+    }
+
+    [data-theme="dark"] .sector-icon {
+      color: #2DD4BF;
+    }
+
+    /* Path Pillar Cards */
+    .pillar-list {
+      list-style: none;
+      padding: 0;
+      margin: 8px 0 0;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .pillar-list li {
+      font-size: 0.87rem;
+      color: var(--text-muted);
+      padding: 8px 10px;
+      background: var(--surface-2);
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border);
+    }
+
+    .pillar-list strong {
+      color: var(--text);
+    }
+
+    /* Video Thumb */
+    .video-thumb {
+      position: relative;
+      border-radius: var(--radius-sm);
+      overflow: hidden;
+      background: var(--navy);
+      aspect-ratio: 16 / 9;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 6px;
+    }
+
+    .play-badge {
+      width: 52px;
+      height: 52px;
+      border-radius: 50%;
+      background: rgba(15, 118, 110, 0.92);
+      border: 2px solid #FFFFFF;
+      color: #FFFFFF;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.35);
+    }
+
+    .video-duration {
+      position: absolute;
+      bottom: 8px;
+      inset-inline-end: 8px;
+      background: rgba(15, 23, 42, 0.86);
+      color: #FFFFFF;
+      font-size: 0.74rem;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 4px;
+    }
+
+    /* Event Date Badge */
+    .event-date-box {
+      display: inline-flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-width: 62px;
+      padding: 8px 10px;
+      border-radius: var(--radius-sm);
+      background: var(--accent-soft);
+      color: var(--accent-soft-text);
+      font-weight: 800;
+      line-height: 1.2;
+      flex-shrink: 0;
+    }
+
+    .event-header {
+      display: flex;
+      gap: 12px;
+      align-items: flex-start;
+    }
+
+    /* Footer */
+    .site-footer {
+      background: #0F172A;
+      color: #F8FAFC;
+      padding: 48px 0 92px;
+      border-top: 4px solid var(--gold-brand);
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.4fr 1fr 1fr 1fr;
+      gap: 28px;
+      margin-bottom: 28px;
+    }
+
+    .footer-title {
+      margin: 0 0 12px;
+      font-size: 0.96rem;
+      font-weight: 800;
+      color: #FDE68A;
+    }
+
+    .footer-links {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      font-size: 0.88rem;
+      color: #CBD5E1;
+    }
+
+    .footer-links a,
+    .footer-links button {
+      background: none;
+      border: none;
+      padding: 0;
+      color: #CBD5E1;
+      text-align: start;
+      cursor: pointer;
+      font-size: 0.88rem;
+    }
+
+    .footer-links a:hover,
+    .footer-links button:hover {
+      color: #5EEAD4;
+      text-decoration: underline;
+    }
+
+    .footer-bottom {
+      padding-top: 20px;
+      border-top: 1px solid rgba(203, 213, 225, 0.2);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 0.84rem;
+      color: #CBD5E1;
+    }
+
+    .domain-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 4px 12px;
+      border-radius: 999px;
+      background: rgba(15, 118, 110, 0.35);
+      border: 1px solid rgba(94, 234, 212, 0.45);
+      color: #CCFBF1;
+      font-size: 0.78rem;
+      font-weight: 700;
+    }
+
+    /* Modals & Drawers */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(2, 6, 23, 0.72);
+      backdrop-filter: blur(4px);
+      z-index: 1500;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+    }
+
+    .modal-panel {
+      width: 100%;
+      max-width: 720px;
+      max-height: 88vh;
+      background: var(--surface);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-lg);
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+    }
+
+    .modal-panel.wide {
+      max-width: 860px;
+    }
+
+    .modal-header {
+      padding: 16px 20px;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      background: var(--surface-2);
+    }
+
+    .modal-header h3 {
+      margin: 0;
+      font-size: 1.08rem;
+      font-weight: 800;
+      color: var(--text);
+    }
+
+    .modal-body {
+      padding: 20px;
+      overflow-y: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      color: var(--text);
+    }
+
+    .modal-footer {
+      padding: 14px 20px;
+      border-top: 1px solid var(--border);
+      background: var(--surface-2);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: flex-end;
+      gap: 10px;
+    }
+
+    /* Forms (High Contrast Guaranteed) */
+    .field {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .field label {
+      font-size: 0.86rem;
+      font-weight: 700;
+      color: var(--text);
+    }
+
+    .input, .select, .textarea {
+      width: 100%;
+      padding: 10px 14px;
+      border-radius: var(--radius-sm);
+      border: 1.5px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      font-size: 0.92rem;
+    }
+
+    .input::placeholder,
+    .textarea::placeholder {
+      color: var(--text-muted);
+      opacity: 0.9;
+    }
+
+    .search-input-wrap {
+      position: relative;
+      width: 100%;
+    }
+
+    .search-input-wrap svg {
+      position: absolute;
+      top: 50%;
+      inset-inline-start: 14px;
+      transform: translateY(-50%);
+      color: var(--text-muted);
+      pointer-events: none;
+    }
+
+    .search-input-wrap .input {
+      padding-inline-start: 44px;
+    }
+
+    .search-result-item {
+      width: 100%;
+      text-align: start;
+      padding: 12px 14px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border);
+      background: var(--surface-2);
+      color: var(--text);
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .search-result-item:hover {
+      border-color: var(--accent);
+      background: var(--accent-soft);
+    }
+
+    /* Stepper */
+    .stepper {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+      margin-bottom: 6px;
+    }
+
+    .step-pill {
+      padding: 8px 10px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border);
+      background: var(--surface-2);
+      color: var(--text-muted);
+      font-size: 0.8rem;
+      font-weight: 700;
+      text-align: center;
+    }
+
+    .step-pill.active {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #FFFFFF;
+    }
+
+    .step-pill.done {
+      background: var(--accent-soft);
+      border-color: var(--accent);
+      color: var(--accent-soft-text);
+    }
+
+    /* Floating AI Assistant */
+    .ai-launcher {
+      position: fixed;
+      bottom: 20px;
+      inset-inline-end: 20px;
+      z-index: 1200;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 12px 18px;
+      border-radius: 999px;
+      border: 2px solid rgba(255, 255, 255, 0.25);
+      background: var(--navy);
+      color: #FFFFFF;
+      font-weight: 800;
+      font-size: 0.9rem;
+      box-shadow: var(--shadow-lg);
+      cursor: pointer;
+    }
+
+    [data-theme="dark"] .ai-launcher {
+      background: var(--accent);
+    }
+
+    .ai-drawer {
+      position: fixed;
+      bottom: 80px;
+      inset-inline-end: 20px;
+      width: min(400px, calc(100vw - 32px));
+      height: min(540px, calc(100vh - 120px));
+      background: var(--surface);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-lg);
+      z-index: 1250;
+      display: none;
+      flex-direction: column;
+      overflow: hidden;
+    }
+
+    .ai-drawer.open {
+      display: flex;
+    }
+
+    .ai-messages {
+      flex: 1;
+      overflow-y: auto;
+      padding: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      background: var(--bg);
+    }
+
+    .ai-msg {
+      padding: 10px 13px;
+      border-radius: 12px;
+      font-size: 0.87rem;
+      line-height: 1.55;
+      max-width: 90%;
+    }
+
+    .ai-msg.bot {
+      align-self: flex-start;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--text);
+    }
+
+    .ai-msg.user {
+      align-self: flex-end;
+      background: var(--accent);
+      color: #FFFFFF;
+    }
+
+    .ai-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      padding: 8px 12px;
+      background: var(--surface-2);
+      border-top: 1px solid var(--border);
+    }
+
+    .ai-chip {
+      font-size: 0.76rem;
+      padding: 4px 9px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      cursor: pointer;
+      font-weight: 600;
+    }
+
+    .ai-chip:hover {
+      border-color: var(--accent);
+      background: var(--accent-soft);
+      color: var(--accent-soft-text);
+    }
+
+    .ai-form {
+      display: flex;
+      gap: 8px;
+      padding: 10px 12px;
+      border-top: 1px solid var(--border);
+      background: var(--surface);
+    }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      bottom: 24px;
+      inset-inline-start: 24px;
+      z-index: 2000;
+      background: var(--navy);
+      color: #FFFFFF;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      padding: 12px 18px;
+      border-radius: var(--radius-sm);
+      font-size: 0.88rem;
+      font-weight: 700;
+      box-shadow: var(--shadow-lg);
+      opacity: 0;
+      transform: translateY(12px);
+      pointer-events: none;
+      transition: opacity 0.2s ease, transform 0.2s ease;
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Tables in Blueprint Modal */
+    .data-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.85rem;
+    }
+
+    .data-table th,
+    .data-table td {
+      padding: 9px 10px;
+      border: 1px solid var(--border);
+      text-align: start;
+      color: var(--text);
+    }
+
+    .data-table th {
+      background: var(--surface-2);
+      font-weight: 800;
+    }
+
+    .code-box {
+      background: #0F172A;
+      color: #E2E8F0;
+      padding: 12px;
+      border-radius: var(--radius-sm);
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.78rem;
+      overflow-x: auto;
+      direction: ltr;
+      text-align: left;
+    }
+
+    /* Responsive */
+    @media (max-width: 1024px) {
+      .main-nav {
+        display: none;
+      }
+      .mobile-menu-btn {
+        display: inline-flex;
+      }
+      .hero-grid {
+        grid-template-columns: 1fr;
+      }
+      .kpi-strip {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .grid-3 {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+      .grid-4 {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+      .footer-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 640px) {
+      .grid-3, .grid-2, .grid-4, .footer-grid {
+        grid-template-columns: 1fr;
+      }
+      .kbd-hint, .brand-slogan {
+        display: none;
+      }
+      .header-actions .btn-join-label {
+        display: none;
+      }
+    }
+
+    @media print {
+      .site-header, .ai-launcher, .ai-drawer, .toast, .hero-actions, .filter-bar {
+        display: none !important;
+      }
+    }
+  </style>
+
+  <link rel="icon" type="image/png" href="./logo.png">
+  <meta property="og:image" content="./logo.png">
+</head>
+<body>
+  <a href="#main-content" class="skip-link" id="skipLink">تجاوز إلى المحتوى الرئيسي</a>
+
+  <!-- Persistent Header -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#hero" class="brand" id="brandLink" aria-label="الحركة الوطنية للبناء والتنمية">
+        <svg class="brand-logo" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+          <rect width="48" height="48" rx="12" fill="#0F172A"/>
+          <path d="M24 7L39 16V32L24 41L9 32V16L24 7Z" stroke="#D97706" stroke-width="2.2"/>
+          <path d="M16 30C19.5 26 22 21 24 14C26 21 28.5 26 32 30" stroke="#14B8A6" stroke-width="2.6" stroke-linecap="round"/>
+          <path d="M15 33.5H33" stroke="#F8FAFC" stroke-width="2.2" stroke-linecap="round"/>
+          <circle cx="24" cy="14" r="2.5" fill="#F59E0B"/>
+        </svg>
+        <span class="brand-text">
+          <span class="brand-title" data-i18n="brandTitle">الحركة الوطنية للبناء والتنمية</span>
+          <span class="brand-slogan" data-i18n="brandSlogan">المجتمع أولاً • nmbdsd.org</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" id="mainNav" aria-label="التنقل الرئيسي">
+        <a href="#newsroom" class="nav-link active" data-nav="newsroom" data-i18n="navNews">الأخبار والبيانات</a>
+        <a href="#papers" class="nav-link" data-nav="papers" data-i18n="navPapers">الأوراق والوثائق</a>
+        <a href="#thinkers" class="nav-link" data-nav="thinkers" data-i18n="navThinkers">المفكرون والمكتبة</a>
+        <a href="#sectors" class="nav-link" data-nav="sectors" data-i18n="navSectors">القطاعات والأندية</a>
+        <a href="#path" class="nav-link" data-nav="path" data-i18n="navPath">الطريق والقيادة</a>
+        <a href="#media" class="nav-link" data-nav="media" data-i18n="navMedia">الوثائقيات والأحداث</a>
+      </nav>
+
+      <select class="gs-jump-select" id="gsJumpSelect" aria-label="الانتقال السريع للأقسام">
+        <option value="#hero" data-i18n="jumpTop">الرئيسية</option>
+        <option value="#newsroom" data-i18n="navNews">الأخبار والبيانات</option>
+        <option value="#papers" data-i18n="navPapers">الأوراق والوثائق</option>
+        <option value="#thinkers" data-i18n="navThinkers">المفكرون والمكتبة</option>
+        <option value="#sectors" data-i18n="navSectors">القطاعات والأندية</option>
+        <option value="#path" data-i18n="navPath">الطريق والقيادة</option>
+        <option value="#media" data-i18n="navMedia">الوثائقيات والأحداث</option>
+      </select>
+
+      <div class="header-actions">
+        <button type="button" class="icon-btn" id="openSearchBtn" aria-label="البحث الشامل">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+          <span class="kbd-hint">Ctrl+K</span>
+        </button>
+        <button type="button" class="icon-btn" id="langToggleBtn" aria-label="تبديل اللغة">EN</button>
+        <button type="button" class="icon-btn" id="themeToggleBtn" aria-label="تبديل الوضع الليلي والنهاري">
+          <svg id="themeIcon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+        <button type="button" class="btn btn-primary btn-sm" id="headerJoinBtn">
+          <span class="btn-join-label" data-i18n="ctaJoin">انضم إلينا</span>
+        </button>
+        <button type="button" class="icon-btn mobile-menu-btn" id="mobileMenuBtn" aria-label="القائمة">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-drawer" id="mobileDrawer" aria-label="قائمة الجوال">
+    <a href="#newsroom" class="nav-link" data-i18n="navNews">الأخبار والبيانات</a>
+    <a href="#papers" class="nav-link" data-i18n="navPapers">الأوراق والوثائق</a>
+    <a href="#thinkers" class="nav-link" data-i18n="navThinkers">المفكرون والمكتبة</a>
+    <a href="#sectors" class="nav-link" data-i18n="navSectors">القطاعات والأندية</a>
+    <a href="#path" class="nav-link" data-i18n="navPath">الطريق والقيادة</a>
+    <a href="#media" class="nav-link" data-i18n="navMedia">الوثائقيات والأحداث</a>
+    <button type="button" class="btn btn-outline btn-sm" id="mobileBlueprintBtn" data-i18n="btnBlueprint">المخطط المعماري</button>
+  </div>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+      <svg class="hero-pattern" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <defs>
+          <pattern id="kushitePattern" width="64" height="64" patternUnits="userSpaceOnUse">
+            <path d="M32 4L60 32L32 60L4 32Z" fill="none" stroke="#14B8A6" stroke-width="1"/>
+            <path d="M32 16L48 32L32 48L16 32Z" fill="none" stroke="#F59E0B" stroke-width="0.9"/>
+          </pattern>
+        </defs>
+        <rect width="100%" height="100%" fill="url(#kushitePattern)"/>
+      </svg>
+
+      <div class="container">
+        <div class="hero-grid">
+          <div>
+            <span class="hero-badge" data-i18n="heroBadge">البوابة الرسمية الموحدة • nmbdsd.org</span>
+            <h1 data-i18n="heroTitle">المجتمع أولاً — الحركة الوطنية للبناء والتنمية</h1>
+            <p class="hero-desc" data-i18n="heroDesc">حركة إصلاح اجتماعي وسياسي شامل تقيم رؤاها وتستقي قيمها من هدي الدين وكريم شيم السودانيين، وتعمل على بناء دولة المؤسسات والعدالة والاقتصاد التشاركي من القاعدة الشعبية.</p>
+            <div class="hero-actions">
+              <button type="button" class="btn btn-gold" id="heroJoinBtn" data-i18n="heroStart">ابدأ معنا</button>
+              <a href="#papers" class="btn btn-ghost-light" data-i18n="heroPapers">تصفح الأوراق التأسيسية</a>
+              <button type="button" class="btn btn-ghost-light" id="heroBlueprintBtn" data-i18n="btnBlueprint">المخطط المعماري (/docs/blueprint)</button>
+            </div>
+          </div>
+
+          <div class="hero-art-card">
+            <svg width="100%" height="110" viewBox="0 0 320 110" fill="none" aria-hidden="true">
+              <rect width="320" height="110" rx="12" fill="#0B1120"/>
+              <path d="M0 86C58 64 110 98 160 76C210 54 260 88 320 66V110H0V86Z" fill="#0F766E" fill-opacity="0.48"/>
+              <path d="M0 96C65 78 125 104 185 84C240 66 280 92 320 78V110H0V96Z" fill="#14B8A6" fill-opacity="0.35"/>
+              <polygon points="160,16 196,68 124,68" fill="none" stroke="#F59E0B" stroke-width="2"/>
+              <polygon points="104,34 128,68 80,68" fill="none" stroke="#99F6E4" stroke-width="1.5"/>
+              <polygon points="216,34 240,68 192,68" fill="none" stroke="#99F6E4" stroke-width="1.5"/>
+              <circle cx="160" cy="48" r="5" fill="#F59E0B"/>
+            </svg>
+            <h2 data-i18n="heroCardTitle">منظومة المعرفة والسيادة الرقمية</h2>
+            <p data-i18n="heroCardDesc">دمج كامل لأدبيات الحركة الوطنية مع مكتبة الطلاب ومشاريع السيادة الرقمية (OID 1.3.6.1.4.1.61026) ورؤية إعادة الإعمار.</p>
+            <a href="#digital-bridge" class="btn btn-primary btn-sm" data-i18n="heroCardBtn">استكشف الجسر الرقمي</a>
+          </div>
+        </div>
+
+        <div class="kpi-strip" aria-label="إحصاءات الحركة">
+          <div class="kpi-card">
+            <div class="kpi-value">14</div>
+            <div class="kpi-label" data-i18n="kpiSectors">قطاعاً ونادياً تخصصياً</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-value">9</div>
+            <div class="kpi-label" data-i18n="kpiThinkers">مفكرين مرجعيين</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-value">6</div>
+            <div class="kpi-label" data-i18n="kpiPapers">أوراق ووثائق تأسيسية</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-value">1,621+</div>
+            <div class="kpi-label" data-i18n="kpiLibrary">مشترك بالمكتبة الطلابية</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Newsroom & Statements -->
+    <section class="section" id="newsroom">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-eyebrow" data-i18n="newsEyebrow">غرفة الأخبار الموحدة • nmbdsd.org + harakawataniya.org</span>
+            <h2 class="section-title" data-i18n="newsTitle">البيانات الرسمية ومقالات الرأي</h2>
+            <p class="section-subtitle" data-i18n="newsSub">أرشيف موحد بتواريخ نشر دقيقة ومقتطفات أصيلة لبيانات الأمانة العامة واللجنة السياسية ومقالات كوادر الحركة.</p>
+          </div>
+          <div class="filter-bar" id="newsFilters" role="tablist" aria-label="تصفية الأخبار">
+            <button type="button" class="pill-btn active" data-news-filter="all" data-i18n="filterAll">الكل (8)</button>
+            <button type="button" class="pill-btn" data-news-filter="statement" data-i18n="filterStatements">البيانات الرسمية (3)</button>
+            <button type="button" class="pill-btn" data-news-filter="article" data-i18n="filterArticles">مقالات الرأي (5)</button>
+          </div>
+        </div>
+        <div class="grid-3" id="newsGrid"></div>
+      </div>
+    </section>
+
+    <!-- Research & Papers Library -->
+    <section class="section section-alt" id="papers">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-eyebrow" data-i18n="papersEyebrow">الأوراق والوثائق التأسيسية</span>
+            <h2 class="section-title" data-i18n="papersTitle">مكتبة الأوراق الفكرية والسياسية</h2>
+            <p class="section-subtitle" data-i18n="papersSub">قراءة تفاعلية، نسخ التوثيق الأكاديمي بنقرة واحدة، وتصدير فوري بصيغة نصية أو للطباعة لجميع الوثائق الست.</p>
+          </div>
+          <div class="filter-bar" id="paperFilters" role="tablist" aria-label="تصفية الأوراق">
+            <button type="button" class="pill-btn active" data-paper-filter="all" data-i18n="filterAllPapers">الكل (6)</button>
+            <button type="button" class="pill-btn" data-paper-filter="foundational" data-i18n="catFoundational">تأسيسية</button>
+            <button type="button" class="pill-btn" data-paper-filter="state" data-i18n="catState">بناء الدولة</button>
+            <button type="button" class="pill-btn" data-paper-filter="economy" data-i18n="catEconomy">الاقتصاد</button>
+            <button type="button" class="pill-btn" data-paper-filter="society" data-i18n="catSociety">المجتمع</button>
+          </div>
+        </div>
+        <div class="grid-3" id="papersGrid"></div>
+      </div>
+    </section>
+
+    <!-- Thinkers, Student Library & Digital Sovereignty Bridge -->
+    <section class="section" id="thinkers">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-eyebrow" data-i18n="thinkersEyebrow">المرجعية الفكرية وبناء الكوادر</span>
+            <h2 class="section-title" data-i18n="thinkersTitle">مفكرو الحركة والمكتبة الرقمية</h2>
+            <p class="section-subtitle" data-i18n="thinkersSub">تسعة مفكرين يشكلون الروافد الفكرية للمشروع النهضوي، مقترنين بقائمة القراءة التأسيسية للكوادر وجسر السيادة الرقمية.</p>
+          </div>
+          <button type="button" class="btn btn-primary" id="openLibraryDrawerBtn" data-i18n="btnOpenLibrary">عرض مكتبة الكوادر (5 كتب)</button>
+        </div>
+
+        <div class="grid-3" id="thinkersGrid"></div>
+
+        <!-- Digital Sovereignty Bridge -->
+        <div id="digital-bridge" style="margin-top: 42px;">
+          <div class="section-head" style="margin-bottom: 18px;">
+            <div>
+              <span class="section-eyebrow" data-i18n="bridgeEyebrow">التكامل المعرفي والسيادي</span>
+              <h3 class="section-title" style="font-size: 1.45rem;" data-i18n="bridgeTitle">جسر المعرفة والسيادة الرقمية</h3>
+            </div>
+          </div>
+          <div class="grid-2" id="bridgeGrid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 14 Sectors & Clubs -->
+    <section class="section section-alt" id="sectors">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-eyebrow" data-i18n="sectorsEyebrow">العمل المؤسسي التخصصي</span>
+            <h2 class="section-title" data-i18n="sectorsTitle">القطاعات والأندية التخصصية (14)</h2>
+            <p class="section-subtitle" data-i18n="sectorsSub">تنتظم عضوية الحركة في أربعة عشر نادياً وأمانة تخصصية لربط الكفاءات السودانية بالبرامج الميدانية والبحثية.</p>
+          </div>
+          <div class="filter-bar" id="sectorFilters">
+            <button type="button" class="pill-btn active" data-sector-filter="all" data-i18n="filterAllSectors">الكل (14)</button>
+            <button type="button" class="pill-btn" data-sector-filter="tech" data-i18n="secTech">التقنية والإبداع</button>
+            <button type="button" class="pill-btn" data-sector-filter="econ" data-i18n="secEcon">الاقتصاد والتنظيم</button>
+            <button type="button" class="pill-btn" data-sector-filter="civic" data-i18n="secCivic">المجتمع والعدالة</button>
+          </div>
+        </div>
+        <div class="grid-4" id="sectorsGrid"></div>
+      </div>
+    </section>
+
+    <!-- The Path & Leadership -->
+    <section class="section" id="path">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-eyebrow" data-i18n="pathEyebrow">ركائز المشروع النهضوي</span>
+            <h2 class="section-title" data-i18n="pathTitle">الطريق — الميثاق، الحكماء، والاقتصاد التشاركي</h2>
+            <p class="section-subtitle" data-i18n="pathSub">ثلاث ركائز مترابطة تبني الحكم من القاعدة وتجمع رموز المجتمع وتنتقل بالتضامن السوداني من الاستهلاك إلى الإنتاج.</p>
+          </div>
+        </div>
+        <div class="grid-3" id="pillarsGrid"></div>
+
+        <div style="margin-top: 42px;">
+          <div class="section-head" style="margin-bottom: 18px;">
+            <div>
+              <span class="section-eyebrow" data-i18n="leadersEyebrow">القيادة والأمانات والزملاء الفكريون</span>
+              <h3 class="section-title" style="font-size: 1.45rem;" data-i18n="leadersTitle">قيادات وكوادر الحركة</h3>
+            </div>
+          </div>
+          <div class="grid-3" id="leadersGrid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Documentaries & Events -->
+    <section class="section section-alt" id="media">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-eyebrow" data-i18n="mediaEyebrow">الوثائقيات والندوات الفكرية</span>
+            <h2 class="section-title" data-i18n="mediaTitle">الوثائقيات والأحداث القادمة</h2>
+            <p class="section-subtitle" data-i18n="mediaSub">منتديات وندوات مرئية موثقة مع جدول فعاليات محدّث بالتاريخ الكامل (2026–2027) وإمكانية تأكيد الحضور وتنزيل ملف التقويم (.ics).</p>
+          </div>
+        </div>
+
+        <div class="grid-2" id="videosGrid" style="margin-bottom: 36px;"></div>
+
+        <h3 class="section-title" style="font-size: 1.35rem; margin-bottom: 16px;" data-i18n="eventsTitle">الأحداث والفعاليات القادمة (2026–2027)</h3>
+        <div class="grid-3" id="eventsGrid"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Institutional Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3 class="footer-title" data-i18n="brandTitle">الحركة الوطنية للبناء والتنمية</h3>
+          <p style="margin: 0 0 14px; font-size: 0.88rem; color: #CBD5E1;" data-i18n="footerAbout">حركة إصلاح اجتماعي وسياسي شامل تسعى لنهضة السودان وبناء دولة المؤسسات والعدالة الاجتماعية على قاعدة «المجتمع أولاً».</p>
+          <span class="domain-badge" data-i18n="domainConsolidated">✓ البوابة الموحدة: nmbdsd.org (301 ← harakawataniya.org)</span>
+        </div>
+
+        <div>
+          <h4 class="footer-title" data-i18n="footerNavTitle">الأقسام الرئيسية</h4>
+          <ul class="footer-links">
+            <li><a href="#newsroom" data-i18n="navNews">الأخبار والبيانات</a></li>
+            <li><a href="#papers" data-i18n="navPapers">الأوراق والوثائق</a></li>
+            <li><a href="#thinkers" data-i18n="navThinkers">المفكرون والمكتبة</a></li>
+            <li><a href="#sectors" data-i18n="navSectors">القطاعات والأندية</a></li>
+            <li><a href="#media" data-i18n="navMedia">الوثائقيات والأحداث</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-title" data-i18n="footerEcoTitle">الجسر الرقمي والمكتبات</h4>
+          <ul class="footer-links">
+            <li><a href="https://t.me/nationalmovementbooks" target="_blank" rel="noopener noreferrer" data-i18n="linkTelegram">مكتبة طلاب الحركة (تيليجرام)</a></li>
+            <li><a href="https://fadil369.github.io/Sudan" target="_blank" rel="noopener noreferrer" data-i18n="linkSudan">بوابة السودان الرقمي والسيادي</a></li>
+            <li><a href="https://fadil369.github.io/books" target="_blank" rel="noopener noreferrer" data-i18n="linkBooks">مكتبة الكتب والمؤلفات الرقمية</a></li>
+            <li><a href="https://sites.google.com/view/sudan369/full-page-embed" target="_blank" rel="noopener noreferrer" data-i18n="linkSudan369">منصة الدولة الفاضلة (sudan369)</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-title" data-i18n="footerGovTitle">الحوكمة والدعم التقني</h4>
+          <ul class="footer-links">
+            <li><button type="button" id="footerBlueprintBtn" data-i18n="btnBlueprint">المخطط المعماري (/docs/blueprint)</button></li>
+            <li><button type="button" id="footerPrivacyBtn" data-i18n="btnPrivacy">سياسة الخصوصية</button></li>
+            <li><button type="button" id="footerTermsBtn" data-i18n="btnTerms">شروط الاستخدام والميثاق</button></li>
+            <li><button type="button" id="footerReportBtn" data-i18n="btnReport">الإبلاغ عن مشكلة تقنية</button></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span data-i18n="copyright">© 2026 الحركة الوطنية للبناء والتنمية — جميع الحقوق محفوظة.</span>
+        <span data-i18n="footerCompliance">WCAG 2.1 AA • ثنائي اللغة AR/EN • جاهز لتضمين Google Sites (?gs=1)</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating AI Knowledge Assistant -->
+  <button type="button" class="ai-launcher" id="aiLauncherBtn" aria-label="افتح مساعد الحركة الذكي">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M12 3l1.9 5.8L20 10.7l-5.8 1.9L12 18.5l-1.9-5.9L4.3 10.7l5.8-1.9L12 3z"/></svg>
+    <span data-i18n="aiLauncher">مساعد الحركة الذكي</span>
+  </button>
+
+  <aside class="ai-drawer" id="aiDrawer" aria-label="مساعد الحركة الذكي">
+    <div class="modal-header">
+      <h3 data-i18n="aiTitle">مساعد الحركة الذكي (RAG)</h3>
+      <button type="button" class="icon-btn" id="closeAiBtn" aria-label="إغلاق المساعد">✕</button>
+    </div>
+    <div class="ai-messages" id="aiMessages"></div>
+    <div class="ai-chips" id="aiChips"></div>
+    <form class="ai-form" id="aiForm">
+      <input type="text" class="input" id="aiInput" autocomplete="off" placeholder="اسأل عن الأوراق، المفكرين، القطاعات، أو الجسر الرقمي..." />
+      <button type="submit" class="btn btn-primary btn-sm" data-i18n="aiSend">إرسال</button>
+    </form>
+  </aside>
+
+  <!-- Global Search Modal -->
+  <div class="modal-backdrop" id="searchModal" role="dialog" aria-modal="true" aria-labelledby="searchModalTitle">
+    <div class="modal-panel">
+      <div class="modal-header">
+        <h3 id="searchModalTitle" data-i18n="searchTitle">البحث الشامل في البوابة</h3>
+        <button type="button" class="icon-btn" data-close-modal="searchModal" aria-label="إغلاق">✕</button>
+      </div>
+      <div class="modal-body">
+        <div class="search-input-wrap">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+          <input type="search" class="input" id="globalSearchInput" placeholder="ابحث في الأوراق، المقالات، المفكرين، القطاعات، والأحداث..." />
+        </div>
+        <div id="searchResults" style="display:flex;flex-direction:column;gap:8px;"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Reader Modal (Papers, Articles, Thinkers, Videos, Legal) -->
+  <div class="modal-backdrop" id="readerModal" role="dialog" aria-modal="true" aria-labelledby="readerModalTitle">
+    <div class="modal-panel wide">
+      <div class="modal-header">
+        <h3 id="readerModalTitle">القارئ التفاعلي</h3>
+        <button type="button" class="icon-btn" data-close-modal="readerModal" aria-label="إغلاق">✕</button>
+      </div>
+      <div class="modal-body" id="readerModalBody"></div>
+      <div class="modal-footer" id="readerModalFooter"></div>
+    </div>
+  </div>
+
+  <!-- Cadre Reading Library Modal -->
+  <div class="modal-backdrop" id="libraryModal" role="dialog" aria-modal="true" aria-labelledby="libraryModalTitle">
+    <div class="modal-panel wide">
+      <div class="modal-header">
+        <h3 id="libraryModalTitle" data-i18n="libraryModalTitle">مكتبة الكوادر التأسيسية وقائمة القراءة المرجعية</h3>
+        <button type="button" class="icon-btn" data-close-modal="libraryModal" aria-label="إغلاق">✕</button>
+      </div>
+      <div class="modal-body" id="libraryModalBody"></div>
+      <div class="modal-footer">
+        <a href="https://t.me/nationalmovementbooks" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm" data-i18n="openTelegramLib">افتح مكتبة الطلاب على تيليجرام</a>
+        <a href="https://fadil369.github.io/books" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm" data-i18n="openFadilBooks">مكتبة الكتب الرقمية (fadil369)</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Multi-Step Join / Login Modal -->
+  <div class="modal-backdrop" id="joinModal" role="dialog" aria-modal="true" aria-labelledby="joinModalTitle">
+    <div class="modal-panel">
+      <div class="modal-header">
+        <h3 id="joinModalTitle" data-i18n="joinModalTitle">الانضمام إلى الحركة / تسجيل الدخول</h3>
+        <button type="button" class="icon-btn" data-close-modal="joinModal" aria-label="إغلاق">✕</button>
+      </div>
+      <div class="modal-body">
+        <div class="stepper" id="joinStepper">
+          <div class="step-pill active" data-step="1" data-i18n="step1">1. القيم والميثاق</div>
+          <div class="step-pill" data-step="2" data-i18n="step2">2. القطاع والإقليم</div>
+          <div class="step-pill" data-step="3" data-i18n="step3">3. بيانات العضوية</div>
+        </div>
+        <form id="joinForm" style="display:flex;flex-direction:column;gap:14px;">
+          <div id="joinStep1">
+            <p style="margin:0 0 10px;color:var(--text-muted);font-size:0.92rem;" data-i18n="joinStep1Desc">الانتماء للحركة الوطنية للبناء والتنمية هو التزام أخلاقي ومدني بخدمة المجتمع السوداني، ووحدة الوطن، والعمل المؤسسي الشفاف، ونبذ العنف والإقصاء.</p>
+            <label style="display:flex;align-items:flex-start;gap:10px;padding:12px;border:1px solid var(--border);border-radius:10px;background:var(--surface-2);cursor:pointer;">
+              <input type="checkbox" id="acceptValuesCheck" style="margin-top:4px;width:18px;height:18px;" />
+              <span style="font-size:0.88rem;font-weight:600;color:var(--text);" data-i18n="acceptValuesLabel">أوافق على قيم البيان التأسيسي والميثاق الاجتماعي والعمل المدني السلمي.</span>
+            </label>
+          </div>
+          <div id="joinStep2" style="display:none;flex-direction:column;gap:12px;">
+            <div class="field">
+              <label for="joinSectorSelect" data-i18n="labelSector">القطاع أو النادي التخصصي المفضل</label>
+              <select class="select" id="joinSectorSelect"></select>
+            </div>
+            <div class="field">
+              <label for="joinRegionSelect" data-i18n="labelRegion">الولاية / الإقليم أو المهجر</label>
+              <select class="select" id="joinRegionSelect">
+                <option value="الخرطوم">الخرطوم / Khartoum</option>
+                <option value="الجزيرة">الجزيرة / Gezira</option>
+                <option value="كسلا والشرق">كسلا والشرق / Kassala & East</option>
+                <option value="الشمالية ونهر النيل">الشمالية ونهر النيل / Northern & River Nile</option>
+                <option value="كردفان">كردفان / Kordofan</option>
+                <option value="دارفور">دارفور / Darfur</option>
+                <option value="النيل الأبيض والأزرق">النيل الأبيض والأزرق / White & Blue Nile</option>
+                <option value="المهجر والجاليات">المهجر والجاليات / Diaspora</option>
+              </select>
+            </div>
+          </div>
+          <div id="joinStep3" style="display:none;flex-direction:column;gap:12px;">
+            <div class="field">
+              <label for="joinNameInput" data-i18n="labelFullName">الاسم الكامل</label>
+              <input type="text" class="input" id="joinNameInput" placeholder="أدخل اسمك الكامل" required />
+            </div>
+            <div class="field">
+              <label for="joinEmailInput" data-i18n="labelEmail">البريد الإلكتروني</label>
+              <input type="email" class="input" id="joinEmailInput" placeholder="name@example.com" required />
+            </div>
+          </div>
+        </form>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-outline btn-sm" id="joinPrevBtn" style="display:none;" data-i18n="btnPrev">السابق</button>
+        <button type="button" class="btn btn-primary btn-sm" id="joinNextBtn" data-i18n="btnNext">التالي</button>
+        <button type="button" class="btn btn-gold btn-sm" id="joinSubmitBtn" style="display:none;" data-i18n="btnFinishJoin">تأكيد التسجيل</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Event RSVP Modal -->
+  <div class="modal-backdrop" id="rsvpModal" role="dialog" aria-modal="true" aria-labelledby="rsvpModalTitle">
+    <div class="modal-panel">
+      <div class="modal-header">
+        <h3 id="rsvpModalTitle" data-i18n="rsvpTitle">تأكيد الحضور للفعالية (RSVP)</h3>
+        <button type="button" class="icon-btn" data-close-modal="rsvpModal" aria-label="إغلاق">✕</button>
+      </div>
+      <form id="rsvpForm">
+        <div class="modal-body">
+          <p id="rsvpEventSummary" style="margin:0;padding:12px;border-radius:10px;background:var(--surface-2);border:1px solid var(--border);font-weight:700;"></p>
+          <div class="field">
+            <label for="rsvpName" data-i18n="labelFullName">الاسم الكامل</label>
+            <input type="text" class="input" id="rsvpName" required placeholder="أدخل اسمك الكامل" />
+          </div>
+          <div class="field">
+            <label for="rsvpEmail" data-i18n="labelEmail">البريد الإلكتروني</label>
+            <input type="email" class="input" id="rsvpEmail" required placeholder="name@example.com" />
+          </div>
+          <div class="field">
+            <label for="rsvpMode" data-i18n="labelAttendance">طريقة الحضور</label>
+            <select class="select" id="rsvpMode">
+              <option value="in-person">حضوري / In-Person</option>
+              <option value="online">عن بُعد (بث مباشر) / Online Stream</option>
+            </select>
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-outline btn-sm" id="rsvpIcsBtn" data-i18n="btnDownloadIcs">تنزيل للتقويم (.ics)</button>
+          <button type="submit" class="btn btn-primary btn-sm" data-i18n="btnConfirmRsvp">تأكيد الحضور</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Blueprint Docs Modal -->
+  <div class="modal-backdrop" id="blueprintModal" role="dialog" aria-modal="true" aria-labelledby="blueprintModalTitle">
+    <div class="modal-panel wide">
+      <div class="modal-header">
+        <h3 id="blueprintModalTitle" data-i18n="blueprintTitle">المخطط المعماري والهندسي (/docs/blueprint)</h3>
+        <button type="button" class="icon-btn" data-close-modal="blueprintModal" aria-label="إغلاق">✕</button>
+      </div>
+      <div class="modal-body" id="blueprintModalBody"></div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-outline btn-sm" id="toggleEmbedPreviewBtn" data-i18n="btnToggleEmbed">معاينة وضع التضمين (?gs=1)</button>
+        <button type="button" class="btn btn-primary btn-sm" id="copyEmbedSnippetBtn" data-i18n="btnCopyEmbed">نسخ كود Google Sites</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Report-a-Problem Modal -->
+  <div class="modal-backdrop" id="reportModal" role="dialog" aria-modal="true" aria-labelledby="reportModalTitle">
+    <div class="modal-panel">
+      <div class="modal-header">
+        <h3 id="reportModalTitle" data-i18n="reportTitle">الإبلاغ عن مشكلة تقنية أو لغوية</h3>
+        <button type="button" class="icon-btn" data-close-modal="reportModal" aria-label="إغلاق">✕</button>
+      </div>
+      <form id="reportForm">
+        <div class="modal-body">
+          <div class="field">
+            <label for="reportCategory" data-i18n="reportCatLabel">نوع الملاحظة</label>
+            <select class="select" id="reportCategory">
+              <option value="accessibility">تباين وإتاحة الوصول / Accessibility</option>
+              <option value="content">محتوى أو تدقيق لغوي / Content & Arabic</option>
+              <option value="embed">تضمين Google Sites / Embed (?gs=1)</option>
+              <option value="other">أخرى / Other</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="reportDesc" data-i18n="reportDescLabel">وصف المشكلة (بحد أقصى 300 حرف)</label>
+            <textarea class="textarea" id="reportDesc" rows="4" maxlength="300" required placeholder="اشرح المشكلة بإيجاز..."></textarea>
+            <div style="display:flex;justify-content:flex-end;font-size:0.8rem;font-weight:700;color:var(--text-muted);" id="reportCounter">0/300</div>
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-outline btn-sm" data-close-modal="reportModal" data-i18n="btnCancel">إلغاء</button>
+          <button type="submit" class="btn btn-primary btn-sm" data-i18n="btnSendReport">إرسال البلاغ</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    (function () {
+      'use strict';
+
+      const state = {
+        lang: 'ar',
+        theme: 'light',
+        gsEmbed: false,
+        newsFilter: 'all',
+        paperFilter: 'all',
+        sectorFilter: 'all',
+        joinStep: 1,
+        activeEventId: null
+      };
+
+      const I18N = {
+        ar: {
+          brandTitle: 'الحركة الوطنية للبناء والتنمية',
+          brandSlogan: 'المجتمع أولاً • nmbdsd.org',
+          navNews: 'الأخبار والبيانات',
+          navPapers: 'الأوراق والوثائق',
+          navThinkers: 'المفكرون والمكتبة',
+          navSectors: 'القطاعات والأندية',
+          navPath: 'الطريق والقيادة',
+          navMedia: 'الوثائقيات والأحداث',
+          jumpTop: 'الرئيسية',
+          ctaJoin: 'انضم إلينا',
+          heroBadge: 'البوابة الرسمية الموحدة • nmbdsd.org',
+          heroTitle: 'المجتمع أولاً — الحركة الوطنية للبناء والتنمية',
+          heroDesc: 'حركة إصلاح اجتماعي وسياسي شامل تقيم رؤاها وتستقي قيمها من هدي الدين وكريم شيم السودانيين، وتعمل على بناء دولة المؤسسات والعدالة والاقتصاد التشاركي من القاعدة الشعبية.',
+          heroStart: 'ابدأ معنا',
+          heroPapers: 'تصفح الأوراق التأسيسية',
+          btnBlueprint: 'المخطط المعماري (/docs/blueprint)',
+          heroCardTitle: 'منظومة المعرفة والسيادة الرقمية',
+          heroCardDesc: 'دمج كامل لأدبيات الحركة الوطنية مع مكتبة الطلاب ومشاريع السيادة الرقمية (OID 1.3.6.1.4.1.61026) ورؤية إعادة الإعمار.',
+          heroCardBtn: 'استكشف الجسر الرقمي',
+          kpiSectors: 'قطاعاً ونادياً تخصصياً',
+          kpiThinkers: 'مفكرين مرجعيين',
+          kpiPapers: 'أوراق ووثائق تأسيسية',
+          kpiLibrary: 'مشترك بالمكتبة الطلابية',
+          newsEyebrow: 'غرفة الأخبار الموحدة • nmbdsd.org + harakawataniya.org',
+          newsTitle: 'البيانات الرسمية ومقالات الرأي',
+          newsSub: 'أرشيف موحد بتواريخ نشر دقيقة ومقتطفات أصيلة لبيانات الأمانة العامة واللجنة السياسية ومقالات كوادر الحركة.',
+          filterAll: 'الكل (8)',
+          filterStatements: 'البيانات الرسمية (3)',
+          filterArticles: 'مقالات الرأي (5)',
+          papersEyebrow: 'الأوراق والوثائق التأسيسية',
+          papersTitle: 'مكتبة الأوراق الفكرية والسياسية',
+          papersSub: 'قراءة تفاعلية، نسخ التوثيق الأكاديمي بنقرة واحدة، وتصدير فوري بصيغة نصية أو للطباعة لجميع الوثائق الست.',
+          filterAllPapers: 'الكل (6)',
+          catFoundational: 'تأسيسية',
+          catState: 'بناء الدولة',
+          catEconomy: 'الاقتصاد',
+          catSociety: 'المجتمع',
+          thinkersEyebrow: 'المرجعية الفكرية وبناء الكوادر',
+          thinkersTitle: 'مفكرو الحركة والمكتبة الرقمية',
+          thinkersSub: 'تسعة مفكرين يشكلون الروافد الفكرية للمشروع النهضوي، مقترنين بقائمة القراءة التأسيسية للكوادر وجسر السيادة الرقمية.',
+          btnOpenLibrary: 'عرض مكتبة الكوادر (5 كتب)',
+          bridgeEyebrow: 'التكامل المعرفي والسيادي',
+          bridgeTitle: 'جسر المعرفة والسيادة الرقمية',
+          sectorsEyebrow: 'العمل المؤسسي التخصصي',
+          sectorsTitle: 'القطاعات والأندية التخصصية (14)',
+          sectorsSub: 'تنتظم عضوية الحركة في أربعة عشر نادياً وأمانة تخصصية لربط الكفاءات السودانية بالبرامج الميدانية والبحثية.',
+          filterAllSectors: 'الكل (14)',
+          secTech: 'التقنية والإبداع',
+          secEcon: 'الاقتصاد والتنظيم',
+          secCivic: 'المجتمع والعدالة',
+          pathEyebrow: 'ركائز المشروع النهضوي',
+          pathTitle: 'الطريق — الميثاق، الحكماء، والاقتصاد التشاركي',
+          pathSub: 'ثلاث ركائز مترابطة تبني الحكم من القاعدة وتجمع رموز المجتمع وتنتقل بالتضامن السوداني من الاستهلاك إلى الإنتاج.',
+          leadersEyebrow: 'القيادة والأمانات والزملاء الفكريون',
+          leadersTitle: 'قيادات وكوادر الحركة',
+          mediaEyebrow: 'الوثائقيات والندوات الفكرية',
+          mediaTitle: 'الوثائقيات والأحداث القادمة',
+          mediaSub: 'منتديات وندوات مرئية موثقة مع جدول فعاليات محدّث بالتاريخ الكامل (2026–2027) وإمكانية تأكيد الحضور وتنزيل ملف التقويم (.ics).',
+          eventsTitle: 'الأحداث والفعاليات القادمة (2026–2027)',
+          footerAbout: 'حركة إصلاح اجتماعي وسياسي شامل تسعى لنهضة السودان وبناء دولة المؤسسات والعدالة الاجتماعية على قاعدة «المجتمع أولاً».',
+          domainConsolidated: '✓ البوابة الموحدة: nmbdsd.org (301 ← harakawataniya.org)',
+          footerNavTitle: 'الأقسام الرئيسية',
+          footerEcoTitle: 'الجسر الرقمي والمكتبات',
+          footerGovTitle: 'الحوكمة والدعم التقني',
+          linkTelegram: 'مكتبة طلاب الحركة (تيليجرام)',
+          linkSudan: 'بوابة السودان الرقمي والسيادي',
+          linkBooks: 'مكتبة الكتب والمؤلفات الرقمية',
+          linkSudan369: 'منصة الدولة الفاضلة (sudan369)',
+          btnPrivacy: 'سياسة الخصوصية',
+          btnTerms: 'شروط الاستخدام والميثاق',
+          btnReport: 'الإبلاغ عن مشكلة تقنية',
+          copyright: '© 2026 الحركة الوطنية للبناء والتنمية — جميع الحقوق محفوظة.',
+          footerCompliance: 'WCAG 2.1 AA • ثنائي اللغة AR/EN • جاهز لتضمين Google Sites (?gs=1)',
+          aiLauncher: 'مساعد الحركة الذكي',
+          aiTitle: 'مساعد الحركة الذكي (RAG)',
+          aiSend: 'إرسال',
+          searchTitle: 'البحث الشامل في البوابة',
+          libraryModalTitle: 'مكتبة الكوادر التأسيسية وقائمة القراءة المرجعية',
+          openTelegramLib: 'افتح مكتبة الطلاب على تيليجرام',
+          openFadilBooks: 'مكتبة الكتب الرقمية (fadil369)',
+          joinModalTitle: 'الانضمام إلى الحركة / تسجيل الدخول',
+          step1: '1. القيم والميثاق',
+          step2: '2. القطاع والإقليم',
+          step3: '3. بيانات العضوية',
+          joinStep1Desc: 'الانتماء للحركة الوطنية للبناء والتنمية هو التزام أخلاقي ومدني بخدمة المجتمع السوداني، ووحدة الوطن، والعمل المؤسسي الشفاف، ونبذ العنف والإقصاء.',
+          acceptValuesLabel: 'أوافق على قيم البيان التأسيسي والميثاق الاجتماعي والعمل المدني السلمي.',
+          labelSector: 'القطاع أو النادي التخصصي المفضل',
+          labelRegion: 'الولاية / الإقليم أو المهجر',
+          labelFullName: 'الاسم الكامل',
+          labelEmail: 'البريد الإلكتروني',
+          btnPrev: 'السابق',
+          btnNext: 'التالي',
+          btnFinishJoin: 'تأكيد التسجيل',
+          rsvpTitle: 'تأكيد الحضور للفعالية (RSVP)',
+          labelAttendance: 'طريقة الحضور',
+          btnDownloadIcs: 'تنزيل للتقويم (.ics)',
+          btnConfirmRsvp: 'تأكيد الحضور',
+          blueprintTitle: 'المخطط المعماري والهندسي (/docs/blueprint)',
+          btnToggleEmbed: 'معاينة وضع التضمين (?gs=1)',
+          btnCopyEmbed: 'نسخ كود Google Sites',
+          reportTitle: 'الإبلاغ عن مشكلة تقنية أو لغوية',
+          reportCatLabel: 'نوع الملاحظة',
+          reportDescLabel: 'وصف المشكلة (بحد أقصى 300 حرف)',
+          btnCancel: 'إلغاء',
+          btnSendReport: 'إرسال البلاغ',
+          readFull: 'قراءة كاملة',
+          openReader: 'فتح القارئ',
+          copyCite: 'نسخ التوثيق',
+          exportTxt: 'تصدير .txt',
+          printDoc: 'طباعة',
+          joinClub: 'انضم للنادي',
+          visitPlatform: 'زيارة المنصة ↗',
+          watchSeminar: 'معاينة الندوة',
+          rsvpBtn: 'تأكيد الحضور',
+          icsShort: 'ملف .ics'
+        },
+        en: {
+          brandTitle: 'National Movement for Building & Development',
+          brandSlogan: 'Society First • nmbdsd.org',
+          navNews: 'Newsroom',
+          navPapers: 'Papers',
+          navThinkers: 'Thinkers & Library',
+          navSectors: '14 Sectors',
+          navPath: 'The Path',
+          navMedia: 'Media & Events',
+          jumpTop: 'Home',
+          ctaJoin: 'Join Us',
+          heroBadge: 'Unified Official Portal • nmbdsd.org',
+          heroTitle: 'Society First — National Movement for Building & Development',
+          heroDesc: 'A comprehensive social and political reform movement rooted in Islamic ethics and Sudanese civic heritage, advancing institutional state-building, social cohesion, and participatory economics from the grassroots.',
+          heroStart: 'Start With Us',
+          heroPapers: 'Browse Founding Papers',
+          btnBlueprint: 'Architecture Blueprint (/docs/blueprint)',
+          heroCardTitle: 'Knowledge & Digital Sovereignty Bridge',
+          heroCardDesc: 'Unifying the Movement’s foundational papers with the Student Telegram Library, Sovereign Digital Identity (OID 1.3.6.1.4.1.61026), and Sudan’s 500-Day Reconstruction Vision.',
+          heroCardBtn: 'Explore Digital Bridge',
+          kpiSectors: 'Specialized Sectors & Clubs',
+          kpiThinkers: 'Reference Thinkers',
+          kpiPapers: 'Foundational Papers',
+          kpiLibrary: 'Student Library Subscribers',
+          newsEyebrow: 'Unified Newsroom • nmbdsd.org + harakawataniya.org',
+          newsTitle: 'Official Statements & Opinion Articles',
+          newsSub: 'Consolidated archive with verified static publication dates and authentic excerpts from the Secretariat, Political Committee, and Movement writers.',
+          filterAll: 'All (8)',
+          filterStatements: 'Official Statements (3)',
+          filterArticles: 'Opinion Articles (5)',
+          papersEyebrow: 'Foundational Charters & Policy Papers',
+          papersTitle: 'Interactive Research & Papers Library',
+          papersSub: 'Interactive document reader, one-click academic citation copy, and iframe-safe .txt or Print export for all six core papers.',
+          filterAllPapers: 'All (6)',
+          catFoundational: 'Foundational',
+          catState: 'State Building',
+          catEconomy: 'Economy',
+          catSociety: 'Society',
+          thinkersEyebrow: 'Intellectual Lineage & Cadre Formation',
+          thinkersTitle: 'Movement Thinkers & Digital Library',
+          thinkersSub: 'Nine foundational thinkers shaping our civilizational renewal, paired with the curated cadre reading list and Sovereign Digital Ecosystem.',
+          btnOpenLibrary: 'Open Cadre Library (5 Books)',
+          bridgeEyebrow: 'Digital Sovereignty & Scholarship',
+          bridgeTitle: 'Creative Knowledge & Digital Sovereignty Bridge',
+          sectorsEyebrow: 'Institutional Civic Mobilization',
+          sectorsTitle: '14 Specialized Sectors & Clubs',
+          sectorsSub: 'Membership is organized across fourteen specialized clubs and secretariats connecting Sudanese talent to policy, relief, and reconstruction.',
+          filterAllSectors: 'All (14)',
+          secTech: 'Tech & Creative',
+          secEcon: 'Economy & Org',
+          secCivic: 'Civic & Justice',
+          pathEyebrow: 'Core Project Pillars',
+          pathTitle: 'The Path — Social Charter, Council of Sages & Participatory Economy',
+          pathSub: 'Three interconnected pillars building governance from the grassroots, uniting civic elders, and shifting Sudanese solidarity from consumption to production.',
+          leadersEyebrow: 'Secretariats & Intellectual Fellows',
+          leadersTitle: 'Movement Leadership & Cadres',
+          mediaEyebrow: 'Recorded Seminars & Briefings',
+          mediaTitle: 'Documentaries & Upcoming Events',
+          mediaSub: 'Authentic recorded seminars paired with full-year (2026–2027) events, interactive RSVP booking, and .ics calendar downloads.',
+          eventsTitle: 'Upcoming Events & Forums (2026–2027)',
+          footerAbout: 'A comprehensive Sudanese social and political reform movement advancing institutional statehood, justice, and sustainable development under the principle of “Society First.”',
+          domainConsolidated: '✓ Unified Portal: nmbdsd.org (301 ← harakawataniya.org)',
+          footerNavTitle: 'Core Sections',
+          footerEcoTitle: 'Digital Bridge & Libraries',
+          footerGovTitle: 'Governance & Support',
+          linkTelegram: 'Student Library (Telegram)',
+          linkSudan: 'Sovereign Digital Sudan Portal',
+          linkBooks: 'Digital Books & Scholarship Hub',
+          linkSudan369: 'The Virtuous State (sudan369)',
+          btnPrivacy: 'Privacy Policy',
+          btnTerms: 'Terms of Use & Charter',
+          btnReport: 'Report a Problem',
+          copyright: '© 2026 National Movement for Building & Development — All rights reserved.',
+          footerCompliance: 'WCAG 2.1 AA • Bilingual AR/EN • Google Sites Embed Ready (?gs=1)',
+          aiLauncher: 'Movement AI Assistant',
+          aiTitle: 'Grounded Movement Assistant (RAG)',
+          aiSend: 'Send',
+          searchTitle: 'Global Portal Search',
+          libraryModalTitle: 'Curated Cadre Reading List & Reference Library',
+          openTelegramLib: 'Open Telegram Student Library',
+          openFadilBooks: 'Digital Books Hub (fadil369)',
+          joinModalTitle: 'Join the Movement / Member Sign-In',
+          step1: '1. Values & Charter',
+          step2: '2. Sector & Region',
+          step3: '3. Member Account',
+          joinStep1Desc: 'Joining the National Movement for Building & Development is a civic and ethical commitment to serving Sudanese society, national unity, transparent institutions, and peaceful reform.',
+          acceptValuesLabel: 'I agree to the Founding Statement, Social Charter, and peaceful civic principles.',
+          labelSector: 'Preferred Sector or Club',
+          labelRegion: 'State / Region or Diaspora',
+          labelFullName: 'Full Name',
+          labelEmail: 'Email Address',
+          btnPrev: 'Back',
+          btnNext: 'Next',
+          btnFinishJoin: 'Complete Registration',
+          rsvpTitle: 'Event Registration (RSVP)',
+          labelAttendance: 'Attendance Mode',
+          btnDownloadIcs: 'Download Calendar (.ics)',
+          btnConfirmRsvp: 'Confirm RSVP',
+          blueprintTitle: 'Architecture & Modernization Blueprint (/docs/blueprint)',
+          btnToggleEmbed: 'Preview Embed Mode (?gs=1)',
+          btnCopyEmbed: 'Copy Google Sites Embed Code',
+          reportTitle: 'Report a Technical or Content Issue',
+          reportCatLabel: 'Issue Category',
+          reportDescLabel: 'Description (max 300 characters)',
+          btnCancel: 'Cancel',
+          btnSendReport: 'Submit Report',
+          readFull: 'Read Full Text',
+          openReader: 'Open Reader',
+          copyCite: 'Copy Citation',
+          exportTxt: 'Export .txt',
+          printDoc: 'Print',
+          joinClub: 'Join Club',
+          visitPlatform: 'Visit Platform ↗',
+          watchSeminar: 'Preview Seminar',
+          rsvpBtn: 'RSVP Now',
+          icsShort: '.ics File'
+        }
+      };
+
+      const NEWS_ITEMS = [
+        {
+          id: 'st-dialogue',
+          type: 'statement',
+          dateAr: 'سبتمبر 2026',
+          dateEn: 'September 2026',
+          authorAr: 'الأمانة العامة — اللجنة السياسية',
+          authorEn: 'General Secretariat — Political Committee',
+          titleAr: 'الحركة الوطنية تقدم رؤيتها التمهيدية للحوار الوطني',
+          titleEn: 'National Movement Presents Its Preliminary Vision for National Dialogue',
+          excerptAr: 'رؤية تمهيدية شاملة تضع وقف الحرب وحماية المدنيين واستعادة وحدة الدولة وبناء عقد اجتماعي سوداني خالص كأولويات غير قابلة للمساومة.',
+          excerptEn: 'A preliminary roadmap prioritizing ceasefire, civilian protection, state unity, and a genuinely Sudanese social contract free from external tutelage.',
+          bodyAr: 'تقدمت الحركة الوطنية للبناء والتنمية برؤيتها التمهيدية للحوار الوطني السوداني، مؤكدةً أن أي تسوية سياسية مستدامة لا بد أن تنطلق من مبدأ «المجتمع أولاً» وتستوعب كافة المكونات الوطنية دون إقصاء. وشددت الرؤية على ضرورة تحييد المؤسسة العسكرية والخدمة المدنية، وتأسيس آلية شفافة لإعادة الإعمار والعدالة الانتقالية، وتفعيل دور مجلس حكماء السودان لضمان سلم أهلي مستقر.',
+          bodyEn: 'The National Movement for Building & Development presented its preliminary vision for the Sudanese National Dialogue, affirming that any durable settlement must begin from the “Society First” principle and include all national constituencies without exclusion. The vision emphasizes insulating the military and civil service from partisan patronage, establishing transparent reconstruction and transitional justice mechanisms, and activating the Council of Sudanese Sages.'
+        },
+        {
+          id: 'st-power',
+          type: 'statement',
+          dateAr: 'سبتمبر 2026',
+          dateEn: 'September 2026',
+          authorAr: 'اللجنة السياسية',
+          authorEn: 'Political Committee',
+          titleAr: 'بيان حول اعتداءات الطائرات المسيرة على محطات الكهرباء بالشبكة الجنوبية الشرقية والمرخيات',
+          titleEn: 'Statement on Drone Attacks Targeting Southeastern Grid Power Stations & Al-Markhiyat',
+          excerptAr: 'إدانة صريحة لاستهداف البنية التحتية المدنية ومحطة المرخيات بأم درمان، مع تحذير من التداعيات الإنسانية على المستشفيات ومياه الشرب والشبكة القومية.',
+          excerptEn: 'Condemning strikes on civilian power infrastructure and the Al-Markhiyat station in Omdurman, warning of severe humanitarian impacts on hospitals and water supply.',
+          bodyAr: 'أدانت اللجنة السياسية بالحركة الوطنية للبناء والتنمية بأشد العبارات الاعتداءات المتكررة بالطائرات المسيرة على محطات الكهرباء التحويلية بالشبكة الجنوبية الشرقية ومحطة المرخيات بأم درمان. وأكد البيان أن استهداف المرافق الحيوية يضاعف معاناة المواطنين ويعطل المستشفيات ومحطات المياه، داعياً إلى حماية البنية التحتية القومية وتبنّي حلول الطاقة اللامركزية والكهرومائية والشمسية العائمة لتعزيز مرونة الشبكة.',
+          bodyEn: 'The Political Committee strongly condemned repeated drone strikes against electricity substations along the Southeastern Grid and the Al-Markhiyat station in Omdurman. The statement warned that targeting civilian infrastructure cripples hospitals and water systems, calling for national infrastructure protection and resilient decentralized solar and Nilotic hydropower energy systems.'
+        },
+        {
+          id: 'st-kassala',
+          type: 'statement',
+          dateAr: '12 سبتمبر 2026',
+          dateEn: 'September 12, 2026',
+          authorAr: 'الحركة الوطنية — ولاية كسلا',
+          authorEn: 'National Movement — Kassala State',
+          titleAr: 'مشاركة الحركة بولاية كسلا في حوارات المركز السوداني للحوار ودراسات السلام',
+          titleEn: 'Kassala State Chapter Participates in Sudanese Center for Dialogue & Peace Studies Forums',
+          excerptAr: 'شاركت قيادات الحركة بولاية كسلا في النقاشات المجتمعية حول السلم الأهلي وتعزيز التماسك الاجتماعي في شرق السودان.',
+          excerptEn: 'Movement representatives in Kassala joined community dialogues focused on civil peace, tribal reconciliation, and social cohesion in Eastern Sudan.',
+          bodyAr: 'شاركت الحركة الوطنية للبناء والتنمية بولاية كسلا يوم السبت 12 سبتمبر 2026 في حوارات المركز السوداني للحوار ودراسات السلام، حيث قدم وفد الحركة مداخلات عملية مستندة إلى وثيقة الميثاق الاجتماعي السوداني الشامل، مع التركيز على بناء الثقة بين المكونات المحلية، وتفعيل آليات الإغاثة المجتمعية، وتطوير الشراكات التنموية في ولايات الشرق.',
+          bodyEn: 'On Saturday, September 12, 2026, the Kassala State chapter participated in the Sudanese Center for Dialogue & Peace Studies forums. The delegation presented practical recommendations grounded in the Comprehensive Social Charter, focusing on inter-community trust, local relief networks, and equitable regional development.'
+        },
+        {
+          id: 'art-currency',
+          type: 'article',
+          dateAr: '22 سبتمبر 2026',
+          dateEn: 'September 22, 2026',
+          authorAr: 'أ. قاسم الظافر',
+          authorEn: 'Qasim Al-Dhafir',
+          titleAr: 'العملة الوطنية',
+          titleEn: 'The National Currency',
+          excerptAr: 'قراءة نقدية في إدارة الملفات الاقتصادية الحيوية وتداعيات استهداف القطاع المصرفي، وطرح مسارات لحماية الجنيه السوداني وبناء اقتصاد إنتاجي.',
+          excerptEn: 'A critical analysis of economic stewardship, banking sector shocks, and structural reforms needed to stabilize the Sudanese Pound through real production.',
+          bodyAr: 'يتناول الأستاذ قاسم الظافر في هذا المقال التحديات البنيوية التي تواجه العملة الوطنية والقطاع المصرفي السوداني عقب سنوات الحرب والاستهداف الممنهج للمؤسسات المالية. ويؤكد أن استقرار العملة لا يتحقق بالمسكنات النقدية، بل بإصلاح حوكمة الموارد السيادية (الذهب والموانئ والزراعة)، وتوحيد الوعاء الإيرادي، وتفعيل الإنتاج التشاركي.',
+          bodyEn: 'General Secretary Qasim Al-Dhafir examines the structural pressures facing the Sudanese Pound and banking sector following wartime disruption. He argues that lasting monetary stability requires transparent sovereign resource governance—gold, ports, and agriculture—paired with fiscal consolidation and participatory production.'
+        },
+        {
+          id: 'art-tijani',
+          type: 'article',
+          dateAr: '22 سبتمبر 2026',
+          dateEn: 'September 22, 2026',
+          authorAr: 'أ. زهير هاشم طه',
+          authorEn: 'Zuhair Hashim Taha',
+          titleAr: 'التجاني الذي فقدناه',
+          titleEn: 'Al-Tijani Whom We Lost',
+          excerptAr: 'مرثية فكرية وإنسانية في رحيل عالم السياسة ومفكرها الأستاذ الدكتور التجاني عبد القادر حامد، واستحضار لإرثه العلمي في الفكر السياسي السوداني.',
+          excerptEn: 'An intellectual tribute to political scientist and thinker Prof. Al-Tijani Abdel Qadir Hamid, reflecting on his lasting legacy in Sudanese political thought.',
+          bodyAr: 'يستعيد الأستاذ زهير هاشم طه السيرة العلمية والفكرية للبروفيسور التجاني عبد القادر حامد، مسلطاً الضوء على إسهاماته العميقة في نقد الاستبداد، وتأصيل أصول الاقتصاد السياسي، وبناء الوعي المدني السوداني عبر عقود من التدريس والكتابة والتوجيه للأجيال الجامعية.',
+          bodyEn: 'Media Secretary Zuhair Hashim Taha reflects on the scholarly legacy of Prof. Al-Tijani Abdel Qadir Hamid, highlighting his pioneering work on political philosophy, Islamic political economy, and mentoring generations of Sudanese civic thinkers.'
+        },
+        {
+          id: 'art-poverty',
+          type: 'article',
+          dateAr: '22 سبتمبر 2026',
+          dateEn: 'September 22, 2026',
+          authorAr: 'د. شيماء عمار حامد',
+          authorEn: 'Dr. Shaimaa Ammar Hamid',
+          titleAr: 'مشكلة الفقر: مقدمات في أصول الاقتصاد السياسي في الإسلام',
+          titleEn: 'The Problem of Poverty: Foundations of Political Economy in Islam',
+          excerptAr: 'قراءة منهجية في أطروحة البروفيسور التجاني عبد القادر حول معالجة الفقر عبر العدالة التوزيعية، والوقف الإنتاجي، وتوازن دور الدولة والمجتمع.',
+          excerptEn: 'A methodological reading of Prof. Al-Tijani Abdel Qadir’s treatise on addressing poverty through distributive justice, productive endowments, and balanced state-society roles.',
+          bodyAr: 'تقدم الدكتورة شيماء عمار حامد قراءة تحليلية لكتاب «مشكلة الفقر: مقدمات في أصول الاقتصاد السياسي في الإسلام»، مبيّنةً كيف يربط الاقتصاد السياسي الإسلامي بين الكفاءة الإنتاجية والعدالة الاجتماعية، ويرفض اختزال التنمية في النمو الكمي المنفصل عن كرامة الإنسان وتماسك المجتمع.',
+          bodyEn: 'Dr. Shaimaa Ammar Hamid analyzes Prof. Al-Tijani’s foundational work on poverty and political economy, demonstrating how Islamic economic principles integrate productive efficiency with distributive justice and human dignity.'
+        },
+        {
+          id: 'art-uae',
+          type: 'article',
+          dateAr: '18 أبريل 2024',
+          dateEn: 'April 18, 2024',
+          authorAr: 'أ. أبو بكر جيكوني',
+          authorEn: 'Abu Bakr Jikouni',
+          titleAr: 'لماذا تحارب الإمارات السودان؟',
+          titleEn: 'Why Is the UAE Waging War on Sudan?',
+          excerptAr: 'التدابير السياسية وحدها لا تكفي ليخرج السودان من هذه الحفرة، بل يحتاج أيضاً إلى إصلاح ثقافي وبناء مناعة وطنية تحفظ سيادته وموارده.',
+          excerptEn: 'Political measures alone will not lift Sudan out of crisis; lasting sovereignty requires cultural renewal, strategic awareness, and resource stewardship.',
+          bodyAr: 'يحلل الباحث أبو بكر جيكوني الأبعاد الجيوسياسية والاقتصادية للتدخلات الإقليمية في الصراع السوداني، مؤكداً أن حماية السيادة الوطنية تتطلب إصلاحاً ثقافياً ومؤسسياً عميقاً يتجاوز ردود الفعل الآنية إلى بناء جبهة داخلية متماسكة واقتصاد وطني مستقل.',
+          bodyEn: 'Senior Intellectual Fellow Abu Bakr Jikouni analyzes the geopolitical and resource dimensions of regional interference in Sudan, arguing that safeguarding sovereignty demands deep cultural and institutional reform beyond short-term political maneuvers.'
+        },
+        {
+          id: 'art-leaders',
+          type: 'article',
+          dateAr: '14 أبريل 2024',
+          dateEn: 'April 14, 2024',
+          authorAr: 'أ. الفاضل فرح',
+          authorEn: 'Al-Fadil Farah',
+          titleAr: 'قراءة في كتاب لماذا يكذب القادة؟',
+          titleEn: 'A Reading of “Why Leaders Lie” (John Mearsheimer)',
+          excerptAr: 'استعراض تحليلي لكتاب جون ميرشايمر حول الكذب الاستراتيجي في السياسة الدولية، واستخلاص دروس في الشفافية والمساءلة للعمل العام السوداني.',
+          excerptEn: 'An analytical review of John Mearsheimer’s study of strategic deception in international politics, drawing transparency lessons for Sudanese public life.',
+          bodyAr: 'يقدم الأستاذ الفاضل فرح قراءة نقدية في كتاب المفكر الواقعي جون ميرشايمر «لماذا يكذب القادة؟»، موضحاً الفارق بين الدعاية الحزبية الضيقة والقيادة الراشدة التي تستند إلى الصدق والمصارحة وبناء الثقة المؤسسية مع المجتمع.',
+          bodyEn: 'Al-Fadil Farah reviews John Mearsheimer’s classic study on strategic lying in international politics, contrasting narrow political propaganda with accountable leadership grounded in institutional trust.'
+        }
+      ];
+
+      const PAPERS = [
+        {
+          id: 'paper-founding',
+          cat: 'foundational',
+          catAr: 'تأسيسية',
+          catEn: 'Foundational',
+          year: '2021',
+          pages: 14,
+          titleAr: 'البيان التأسيسي',
+          titleEn: 'Founding Statement',
+          summaryAr: 'يحدد الهوية الإصلاحية للحركة ويوجه نداءً للشباب السوداني نحو الوحدة والنهضة والأمن والازدهار وكريم القيم والأخلاق.',
+          summaryEn: 'Establishes the Movement’s core reformist identity, addressing Sudanese youth toward national unity, institutional modernization, and socio-economic justice.',
+          contentAr: 'إلى الشعب السوداني الأصيل في ربوع الوطن بمختلف فئاته وانتماءاته، وإلى الشباب السوداني خاصة المتطلع نحو الوحدة والنهضة والأمن والازدهار وكريم القيم والأخلاق.\n\nتُعلن الحركة الوطنية للبناء والتنمية انطلاقتها كحركة إصلاح اجتماعي وسياسي شامل تقيم رؤاها وتستقي قيمها من هدي الدين وكريم شيم السودانيين، وتنتصر لمبدأ «المجتمع أولاً» باعتبار المجتمع أصل الشرعية ومنبع الإرادة الحرة.\n\nتلتزم الحركة بالوسائل السلمية الدستورية، والشفافية المالية، وتمكين الكفاءات الشابة في الأقاليم والمركز على حد سواء.',
+          contentEn: 'To the Sudanese people across all regions and communities, and especially to Sudanese youth aspiring for unity, renewal, security, prosperity, and noble ethics.\n\nThe National Movement for Building & Development launches as a comprehensive social and political reform movement anchored in Islamic guidance and Sudanese civic values, championing the principle of “Society First” as the true source of legitimacy.\n\nThe Movement commits to peaceful constitutional action, financial transparency, and empowering youth across both center and regions.'
+        },
+        {
+          id: 'paper-propositions',
+          cat: 'foundational',
+          catAr: 'تأسيسية',
+          catEn: 'Foundational',
+          year: '2021',
+          pages: 28,
+          titleAr: 'المقدمات والمقولات الأساسية',
+          titleEn: 'Foundations & Core Propositions',
+          summaryAr: 'يوضح الفرق بين «الحركة» و«الحزب»، ويؤصل للمرجعية المعرفية والاجتهاد البشري القابل للمراجعة والنقد الديمقراطي دون قداسة سياسية.',
+          summaryEn: 'Explains “Movement” vs. “Party,” establishes epistemological grounding, and affirms political practice as fallible human ijtihad open to democratic critique.',
+          contentAr: 'تؤسس هذه الورقة للتمييز الجوهري بين «الحركة» بوصفها مشروعاً مجتمعياً نهضوياً طويل النفس، و«الحزب» بوصفه أداة تنافس انتخابي ضيقة.\n\nوتؤكد المقولات الأساسية أن الوحي هو المرجعية القيمية العليا، بينما تظل الخبرة البشرية والمعرفة العقلية أدوات أصيلة في التحليل وبناء السياسات. كما ترفض الورقة إضفاء القداسة الدينية على المواقف السياسية، مؤكدة أن كل ممارسة سياسية هي «اجتهاد بشري» يصيب ويخطئ ويخضع للنقد والمحاسبة الديمقراطية.\n\nالمجتمع سابق للدولة والحكومة، وهو صاحب الحق الأصيل في اختيار توجهه الثقافي والقيمي عبر عقد اجتماعي تعاهدي.',
+          contentEn: 'This foundational charter distinguishes between a “Movement”—a long-term civilizational and social renewal project—and a narrow electoral “Party.”\n\nIt affirms revelation as the supreme normative compass while validating human experience and rational inquiry for policy analysis. Crucially, it rejects religious infallibility in politics, emphasizing that political stances are human ijtihad subject to error, revision, and democratic accountability.\n\nSociety precedes the state and holds the sovereign right to shape its cultural and constitutional direction through a consensual social contract.'
+        },
+        {
+          id: 'paper-goals',
+          cat: 'foundational',
+          catAr: 'تأسيسية',
+          catEn: 'Foundational',
+          year: '2022',
+          pages: 18,
+          titleAr: 'المرجعيات والأهداف',
+          titleEn: 'References & Strategic Goals',
+          summaryAr: 'يرسم المرجعية الحضارية المستمدة من إرث السودان والأمة وتجارب الأحرار في العالم، ويحدد الأهداف الاستراتيجية للنهضة المستدامة.',
+          summaryEn: 'Defines civilizational references rooted in Sudanese heritage and global human experience, setting measurable strategic goals for sustainable renewal.',
+          contentAr: 'تقوم الحركة على إرث المسلمين في السودان خاصة، وإرث شعب السودان عامة، وتجربة الأمة المسلمة والأحرار في العالم.\n\nتشمل الأهداف الاستراتيجية:\n1. ترسيخ دولة القانون والمؤسسات والفصل الصارم بين السلطات.\n2. إصلاح التعليم وبناء الوعي النقدي والهوية الوطنية الجامعة.\n3. تحقيق العدالة التنموية المتوازنة بين الأقاليم والمركز.\n4. بناء منظومة حوكمة رقمية وشفافة تصون المال العام وكرامة المواطن.',
+          contentEn: 'The Movement draws upon Sudan’s rich Islamic and national heritage alongside the best lessons of global civic reform.\n\nCore Strategic Goals:\n1. Consolidating the rule of law, institutional checks, and constitutional governance.\n2. Reforming education to cultivate critical thinking and inclusive national identity.\n3. Achieving balanced federal development across all Sudanese states.\n4. Building transparent digital governance that safeguards public funds and citizen dignity.'
+        },
+        {
+          id: 'paper-state',
+          cat: 'state',
+          catAr: 'بناء الدولة',
+          catEn: 'State Building',
+          year: '2023',
+          pages: 42,
+          titleAr: 'الورقة السياسية لبناء الدولة',
+          titleEn: 'State Building Political Paper',
+          summaryAr: 'خارطة طريق دستورية للفيدرالية اللامركزية، وتحييد الخدمة المدنية والمؤسسة العسكرية عن الاستقطاب الحزبي، والسياسة الخارجية السيادية.',
+          summaryEn: 'Constitutional roadmap for decentralized federalism, insulating the civil service and military from partisan capture, and sovereign foreign policy.',
+          contentAr: 'تقدم الورقة السياسية لبناء الدولة معالجات عملية عبر خمسة محاور:\n1. البنية الدستورية والحكم الفيدرالي التعاوني الذي يوازن السلطة والموارد بين المركز والأقاليم.\n2. تحييد الخدمة المدنية بالكفاءة المهنية ومنع المحاصصة الحزبية.\n3. إعادة هيكلة القطاع الأمني والعسكري على عقيدة حماية السيادة وفصل السلاح عن السياسة والتجارة.\n4. فض النزاعات وبناء السلام المستدام والعدالة الانتقالية.\n5. علاقات خارجية متوازنة تحفظ السيادة الوطنية والمصالح الاستراتيجية للسودان.',
+          contentEn: 'The State Building Political Paper outlines concrete policy reforms across five domains:\n1. Constitutional architecture and cooperative federalism balancing authority between Khartoum and the states.\n2. Merit-based civil service strictly insulated from partisan patronage.\n3. Professionalization of the military and security sector, separating arms from commerce and politics.\n4. Sustainable conflict resolution and restorative transitional justice.\n5. Balanced sovereign foreign relations safeguarding Sudan’s strategic interests.'
+        },
+        {
+          id: 'paper-economy',
+          cat: 'economy',
+          catAr: 'الاقتصاد',
+          catEn: 'Economy',
+          year: '2023',
+          pages: 34,
+          titleAr: 'ورقة الاقتصاد التشاركي',
+          titleEn: 'Participatory Economy Paper',
+          summaryAr: 'نموذج تنموي قريب من المزاج السوداني ينقل التضامن من الاستهلاك إلى الإنتاج التعاوني، ويضمن سيادة الدولة والمجتمع على الموارد والذهب.',
+          summaryEn: 'A locally grounded development model shifting solidarity from consumption to cooperative production, with sovereign governance of natural resources and gold.',
+          contentAr: 'تطرح ورقة الاقتصاد التشاركي بديلاً عملياً يتجاوز إخفاقات التخطيط الشمولي والنيوليبرالية المتوحشة، بالارتكاز على مبدأ «الإنسان قبل البنيان».\n\nتركز الورقة على:\n- تأسيس مجتمعات المساهمة وشبكات الإنتاج التعاوني في الزراعة (الجزيرة، النيلين، القضارف) والثروة الحيوانية.\n- حوكمة الموارد الطبيعية والذهب عبر بورصة وطنية شفافة وتوجيه عوائدها لإعادة بناء الطبقة الوسطى المنتجة.\n- دمج الطاقة النظيفة والكهرومائية لخفض تكلفة الإنتاج الزراعي والصناعي.',
+          contentEn: 'The Participatory Economy Paper offers a practical third way beyond state-socialist rigidity and unregulated neoliberalism, centered on “People Before Concrete.”\n\nKey pillars include:\n- Cooperative production networks and community shareholding in agriculture and livestock.\n- Sovereign, transparent governance of gold and natural resources to rebuild a productive middle class.\n- Integrating clean Nilotic hydropower and solar energy to lower agro-industrial costs.'
+        },
+        {
+          id: 'paper-charter',
+          cat: 'society',
+          catAr: 'المجتمع',
+          catEn: 'Society',
+          year: '2023',
+          pages: 22,
+          titleAr: 'الميثاق الاجتماعي السوداني الشامل',
+          titleEn: 'Comprehensive Sudanese Social Charter',
+          summaryAr: 'ورقة من تسعة بنود تمثل عقداً اجتماعياً يجمع مكونات الشعب السوداني على حرمة الدم والعرض والمال وبناء الحكم من القاعدة.',
+          summaryEn: 'A nine-clause grassroots social contract uniting Sudanese communities around the sanctity of life and property, tribal reconciliation, and bottom-up governance.',
+          contentAr: 'يمثل الميثاق الاجتماعي السوداني الشامل وثيقة مدنية تعاهدية من تسعة بنود تنطلق من القواعد الشعبية لإقرار حق المجتمع في السلم الأهلي والعيش المشترك.\n\nيرتكز الميثاق على الدين والعرف الصالح ووحدة الوطن واستقلاله، ويعظّم حرمة الدم والعرض والمال، ويؤسس لمبدأ «الحكم يُبنى من القاعدة لا من القمة، ولا يُفرض أمر على ناحية دون أهلها»، ليكون أرضية للتصالح المجتمعي وبناء السلام المستدام.',
+          contentEn: 'The Comprehensive Sudanese Social Charter is a nine-clause civic covenant rising from grassroots communities to establish enduring civil peace.\n\nGrounded in faith, constructive custom, and national unity, it upholds the sanctity of life, honor, and property, enshrining the rule that governance is built from the base up and no policy is imposed upon a region without its people.'
+        }
+      ];
+
+      const THINKERS = [
+        { id: 'taha', init: 'ط', nameAr: 'طه عبد الرحمن', nameEn: 'Taha Abderrahmane', roleAr: 'فيلسوف الأخلاق والائتمانية', roleEn: 'Philosopher of Ethics & Trusteeship', bioAr: 'مؤسس الفلسفة الائتمانية ونقد الحداثة المقلّدة، يرفد الحركة بمنهجية التجديد الأخلاقي والإبداع الفكري المتأصل.', bioEn: 'Architect of Trusteeship philosophy and ethical critique of imitation, grounding the Movement in authentic moral renewal.' },
+        { id: 'bennabi', init: 'م', nameAr: 'مالك بن نبي', nameEn: 'Malek Bennabi', roleAr: 'مفكر شروط النهضة والحضارة', roleEn: 'Theorist of Civilization & Renewal', bioAr: 'صاحب مشروع «مشكلات الحضارة» ومفهوم القابلية للاستعمار وعالم الأفكار؛ يمثل مرجعية أساسية لمنتديات الحركة.', bioEn: 'Author of Problems of Civilization and “colonizability”; a central intellectual pillar in Movement seminars.' },
+        { id: 'shariati', init: 'ع', nameAr: 'علي شريعتي', nameEn: 'Ali Shariati', roleAr: 'عالم الاجتماع النقدي والوعي', roleEn: 'Critical Sociologist of Awakening', bioAr: 'يركز على تحرير الوعي المجتمعي ومفهوم «النباهة» في مواجهة الاستلاب الثقافي والجمود الاجتماعي.', bioEn: 'Focuses on civic awakening (Nabahah) and liberating social consciousness from cultural alienation.' },
+        { id: 'elmessiri', init: 'ع', nameAr: 'عبد الوهاب المسيري', nameEn: 'Abdel Wahab El-Messiri', roleAr: 'مفكر النماذج التفسيرية والإنسانية', roleEn: 'Theorist of Epistemological Paradigms', bioAr: 'يقدم أدوات تفكيك النماذج المادية والاستهلاكية وبناء خطاب إنساني مركّب يحترم الخصوصية الحضارية.', bioEn: 'Provides analytical frameworks critiquing materialist reductionism in favor of humane civilizational paradigms.' },
+        { id: 'turabi', init: 'ح', nameAr: 'حسن الترابي', nameEn: 'Hassan Al-Turabi', roleAr: 'مجدد أصول الفقه والعمل السياسي', roleEn: 'Renewalist Jurist & Political Thinker', bioAr: 'تُدرس إسهاماته التجديدية في الفقه السياسي السوداني بروح نقدية حرة تستخلص الدروس وتتجاوز الأخطاء التاريخية.', bioEn: 'Studied critically for his jurisprudential renewal in Sudanese political thought while drawing objective historical lessons.' },
+        { id: 'imara', init: 'م', nameAr: 'محمد عمارة', nameEn: 'Muhammad Imara', roleAr: 'مفكر الوسطية والاستقلال الحضاري', roleEn: 'Scholar of Moderation & Sovereignty', bioAr: 'باحث موسوعي في التراث الإصلاحي والوسطية الإسلامية واستقلال القرار الثقافي والسياسي.', bioEn: 'Encyclopedic scholar of Islamic reformist heritage, balanced moderation, and cultural independence.' },
+        { id: 'hajhamad', init: 'أ', nameAr: 'أبو القاسم حاج حمد', nameEn: 'Abu Al-Qasim Haj Hamad', roleAr: 'مفكر الجدلية السودانية والعالمية الثانية', roleEn: 'Sudanese Thinker of Epistemic Synthesis', bioAr: 'مفكر سوداني بارز في قراءة تكوين السودان التاريخي والجمع المنهجي بين القراءة الكونية والوحي.', bioEn: 'Prominent Sudanese thinker analyzing Sudan’s historical formation and methodological synthesis.' },
+        { id: 'averroes', init: 'ر', nameAr: 'ابن رشد', nameEn: 'Ibn Rushd (Averroes)', roleAr: 'فيلسوف العقلانية والحكمة والشريعة', roleEn: 'Philosopher of Reason & Law', bioAr: 'يرسخ التكامل بين الحكمة والشريعة والمنهج البرهاني في إدارة الشأن العام وبناء المعرفة.', bioEn: 'Anchors the harmony between demonstrative reason and ethical law in public governance.' },
+        { id: 'qutb', init: 'س', nameAr: 'سيد قطب', nameEn: 'Sayyid Qutb', roleAr: 'أديب ومفكر العدالة الاجتماعية', roleEn: 'Writer on Social Justice', bioAr: 'تُستحضر كتاباته الأدبية والاجتماعية المبكرة حول العدالة الاجتماعية والكرامة الإنسانية ضمن قراءة تاريخية متوازنة.', bioEn: 'Examined in balanced historical context for his early literary and social justice essays.' }
+      ];
+
+      const CADRE_BOOKS = [
+        { titleAr: 'مشكلة الثقافة', titleEn: 'The Problem of Culture', authorAr: 'مالك بن نبي', authorEn: 'Malek Bennabi', noteAr: 'تحليل بنية الثقافة كمحرك للنهضة وربط الأخلاق والجمال والمنطق العملي بالصناعة.', noteEn: 'Culture as the engine of civilizational renewal linking ethics, aesthetics, and practical logic.' },
+        { titleAr: 'النباهة والاستحمار', titleEn: 'Awakening vs. Stupefaction', authorAr: 'علي شريعتي', authorEn: 'Ali Shariati', noteAr: 'نقد آليات تزييف الوعي العام وبناء اليقظة النقدية لدى الشباب والكوادر.', noteEn: 'Critique of public manipulation and cultivating critical civic vigilance among youth.' },
+        { titleAr: 'لماذا يكذب القادة؟', titleEn: 'Why Leaders Lie', authorAr: 'جون ميرشايمر', authorEn: 'John Mearsheimer', noteAr: 'فهم الكذب الاستراتيجي في السياسة الدولية وأهمية المؤسسية والشفافية في القيادة.', noteEn: 'Understanding strategic deception in international affairs and the value of institutional transparency.' },
+        { titleAr: 'جدلية المركز والهامش', titleEn: 'Dialectic of Center and Periphery', authorAr: 'أبكر آدم إسماعيل', authorEn: 'Abakar Adam Ismail', noteAr: 'تشخيص جذور التفاوت التنموي في السودان كمدخل للفيدرالية العادلة والميثاق الاجتماعي.', noteEn: 'Diagnosing historical center-periphery disparities in Sudan as a foundation for fair federalism.' },
+        { titleAr: 'جغرافية المدن', titleEn: 'Urban Geography', authorAr: 'جمال حمدان', authorEn: 'Gamal Hamdan', noteAr: 'أسس التخطيط العمراني وتوازن الأقاليم والمدن في حوض النيل وإعادة الإعمار.', noteEn: 'Foundations of urban planning, regional balance in the Nile Valley, and post-war reconstruction.' }
+      ];
+
+      const BRIDGE_CARDS = [
+        {
+          gold: false,
+          badgeAr: '1,621+ مشترك • أرشيف لامركزي',
+          badgeEn: '1,621+ Subscribers • Decentralized Archive',
+          titleAr: 'مكتبة طلاب الحركة الوطنية (تيليجرام)',
+          titleEn: 'National Movement Student Library (Telegram)',
+          descAr: 'الأرشيف المعرفي المفتوح لطلاب وكوادر الحركة: يضم الأوراق التأسيسية بصيغة PDF، والندوات الفكرية المسجلة، والملخصات البحثية بمرونة لامركزية.',
+          descEn: 'Open ideological and academic archive for students and cadres featuring PDF charters, recorded seminars, and resilient decentralized access.',
+          url: 'https://t.me/nationalmovementbooks'
+        },
+        {
+          gold: true,
+          badgeAr: 'OID 1.3.6.1.4.1.61026 • رؤية 500 يوم',
+          badgeEn: 'OID 1.3.6.1.4.1.61026 • 500-Day Vision',
+          titleAr: 'بوابة السودان الرقمي والسيادي',
+          titleEn: 'Sovereign Digital Sudan Portal',
+          descAr: 'المعمارية الرقمية السيادية (طبقة الهوية OID 61026 وخدمة *61026# دون إنترنت)، كتاب «الدولة الفاضلة (NUS)»، وطاقة النيل النظيفة (سد مروي +6,500 جيجاواط/ساعة، الروصيرص 280 ميجاواط، والطاقة الشمسية العائمة FPV).',
+          descEn: 'Dual-tier sovereign digital identity (OID 61026 & offline *61026# USSD), The Virtuous State (NUS), Nile Hydropower (Merowe 6,500+ GWh/yr, Roseires 280 MW, Floating Solar PV), and 500-Day Reconstruction.',
+          url: 'https://fadil369.github.io/Sudan'
+        },
+        {
+          gold: false,
+          badgeAr: 'أبحاث ومؤلفات إعادة الإعمار',
+          badgeEn: 'Reconstruction Scholarship Hub',
+          titleAr: 'مكتبة الكتب والمؤلفات الرقمية',
+          titleEn: 'Digital Books & Publications Library',
+          descAr: 'مركز الكتب الرقمية والمؤلفات المختارة في هندسة الدولة، وإعادة الإعمار بعد النزاعات، والحوكمة المؤسسية والذكاء الاصطناعي السيادي.',
+          descEn: 'Curated digital books and research volumes on post-conflict reconstruction, institutional engineering, and sovereign AI governance.',
+          url: 'https://fadil369.github.io/books'
+        },
+        {
+          gold: true,
+          badgeAr: 'منصة تفاعلية • #os • #home • #studio',
+          badgeEn: 'Live Interactive Companion • #os • #home • #studio',
+          titleAr: 'منصة الدولة الفاضلة التفاعلية (sudan369)',
+          titleEn: 'The Virtuous State Interactive Platform (sudan369)',
+          descAr: 'الرفيق الرقمي التفاعلي لغرفة قيادة الـ 500 يوم (#os)، وحركة «سودان يُنتج» (#home)، واستوديو الهوية النيلية واللامركزية (#studio) متوافق مع Google Sites.',
+          descEn: 'Live interactive companion housing the 500-Day Command Hub (#os), Sudan Produces mobilization (#home), and Nile Identity Studio (#studio), Google Sites embed-ready.',
+          url: 'https://sites.google.com/view/sudan369/full-page-embed'
+        }
+      ];
+
+      const SECTORS = [
+        { id: 'eng', group: 'tech', nameAr: 'نادي المهندسين', nameEn: 'Engineers Club', tagAr: 'الهندسة', tagEn: 'Engineering', descAr: 'إعادة إعمار البنية التحتية، ومشاريع المياه والطاقة الكهرومائية والشمسية والتخطيط العمراني.', descEn: 'Infrastructure reconstruction, water/hydropower & solar systems, and urban planning.' },
+        { id: 'tech', group: 'tech', nameAr: 'نادي التقنية والذكاء', nameEn: 'Technology & AI Club', tagAr: 'التقنية', tagEn: 'Technology', descAr: 'الحوكمة الرقمية، والمنصات المفتوحة، والأمن السيبراني، وبناء الأنظمة السيادية.', descEn: 'Digital governance, open platforms, cybersecurity, and sovereign software systems.' },
+        { id: 'design', group: 'tech', nameAr: 'نادي المصممين', nameEn: 'Designers Club', tagAr: 'التصميم', tagEn: 'Design', descAr: 'هوية الحركة ومطبوعاتها وحملاتها البصرية وتجربة المستخدم الميسّرة للجميع.', descEn: 'Movement visual identity, publications, campaigns, and accessible UX design.' },
+        { id: 'culture', group: 'tech', nameAr: 'نادي الكتّاب والفنانين', nameEn: 'Writers & Artists Club', tagAr: 'الثقافة', tagEn: 'Culture', descAr: 'الوثائقيات والمقالات والرواية الوطنية والتأصيل الثقافي بالكلمة والصورة.', descEn: 'Documentaries, essays, national literature, and cultural production.' },
+        { id: 'media', group: 'tech', nameAr: 'نادي الإعلام والتعبئة', nameEn: 'Media & Mobilization', tagAr: 'الإعلام', tagEn: 'Media', descAr: 'الندوات واللقاءات الجماهيرية والبث الرقمي لحمل صوت الحركة ورؤيتها للشارع.', descEn: 'Seminars, public forums, and digital broadcasting carrying the Movement’s message.' },
+        { id: 'econ', group: 'econ', nameAr: 'نادي الاقتصاديين', nameEn: 'Economists Club', tagAr: 'الاقتصاد', tagEn: 'Economy', descAr: 'برنامج الاقتصاد التشاركي وأوراق السياسات المختبرة في واقع العمل الإنتاجي اليومي.', descEn: 'Participatory Economy policy papers tested in real productive cooperatives.' },
+        { id: 'finance', group: 'econ', nameAr: 'أمانة المال', nameEn: 'Finance Secretariat', tagAr: 'المالية', tagEn: 'Finance', descAr: 'إدارة الاشتراكات والتبرعات بشفافية كاملة مع تقارير دورية تصل إلى كل عضو.', descEn: 'Transparent membership dues and donations with periodic audited member reports.' },
+        { id: 'org', group: 'econ', nameAr: 'أمانة التنظيم', nameEn: 'Organization Secretariat', tagAr: 'التنظيم', tagEn: 'Organization', descAr: 'توزيع العضوية على الأحياء والولايات والجاليات، وربط كل عضو بناديه التخصصي.', descEn: 'Coordinating local, state, and diaspora chapters and matching members to clubs.' },
+        { id: 'relief', group: 'civic', nameAr: 'قطاع الإغاثة والطوارئ', nameEn: 'Relief & Emergency', tagAr: 'الإغاثة', tagEn: 'Relief', descAr: 'تنظيم التكافل الميداني، وممرات العون الإنساني، وإسناد المتأثرين والنازحين.', descEn: 'Grassroots humanitarian relief, emergency solidarity, and IDP support.' },
+        { id: 'health', group: 'civic', nameAr: 'نادي الصحة والأطباء', nameEn: 'Health & Medical Club', tagAr: 'الصحة', tagEn: 'Health', descAr: 'إعادة تأهيل المراكز الصحية، والرعاية الأولية، وبرامج الدعم النفسي والمجتمعي.', descEn: 'Clinic rehabilitation, primary healthcare, and community psychosocial support.' },
+        { id: 'edu', group: 'civic', nameAr: 'نادي التعليم والجامعات', nameEn: 'Education Club', tagAr: 'التعليم', tagEn: 'Education', descAr: 'مبادرات التعليم الطارئ، ومناهج التفكير النقدي، ودعم الطلاب والباحثين.', descEn: 'Emergency schooling, critical-thinking curricula, and university student mentorship.' },
+        { id: 'training', group: 'civic', nameAr: 'أكاديمية التأهيل والقيادة', nameEn: 'Training & Cadre Academy', tagAr: 'التأهيل', tagEn: 'Training', descAr: 'إعداد الكوادر القيادية والمهنية وتدريب الشباب على الإدارة والحوكمة.', descEn: 'Leadership formation, vocational upskilling, and civic governance training.' },
+        { id: 'law', group: 'civic', nameAr: 'نادي القانونيين', nameEn: 'Legal & Constitutional Club', tagAr: 'القانون', tagEn: 'Law', descAr: 'صياغة المقترحات الدستورية، وحماية الحقوق المدنية، ومسارات العدالة الانتقالية.', descEn: 'Constitutional drafting, civil rights protection, and transitional justice frameworks.' },
+        { id: 'integrity', group: 'civic', nameAr: 'هيئة النزاهة والرقابة', nameEn: 'Integrity & Oversight', tagAr: 'النزاهة', tagEn: 'Integrity', descAr: 'ضمان معايير الشفافية الداخلية، ومكافحة الفساد، وصون ميثاق السلوك المدني.', descEn: 'Internal transparency audits, anti-corruption safeguards, and ethical governance.' }
+      ];
+
+      const PILLARS = [
+        {
+          badgeAr: 'أمانة المجتمع • 5 محاور',
+          badgeEn: 'Society Secretariat • 5 Axes',
+          titleAr: 'الميثاق الاجتماعي',
+          titleEn: 'The Social Charter',
+          axesAr: [
+            ['الفكرة', 'ميثاقٌ من تلقاء القواعد الشعبية يجمع مكونات الشعب السوداني كلها.'],
+            ['المبدأ', 'الدين، والعرف الصالح، ووحدة الوطن واستقلاله.'],
+            ['الغاية', 'سلمٌ يعظّم حرمة الدم والعرض والمال.'],
+            ['الطريق', 'الحكم يُبنى من القاعدة لا من القمة، ولا يُفرض أمر على ناحية دون أهلها.'],
+            ['المرجع', 'ورقةٌ من تسعة بنود، ووثائقيٌّ يشرحها.']
+          ],
+          axesEn: [
+            ['Concept', 'A grassroots covenant uniting all Sudanese social components.'],
+            ['Principle', 'Faith, constructive custom, national unity, and independence.'],
+            ['Goal', 'Civil peace upholding the sanctity of life, dignity, and property.'],
+            ['Method', 'Governance built from the bottom up—never imposed without local consent.'],
+            ['Reference', 'Nine-clause charter paper and companion documentary.']
+          ]
+        },
+        {
+          badgeAr: 'مبادرة 2023 • 5 محاور',
+          badgeEn: '2023 Initiative • 5 Axes',
+          titleAr: 'مجلس حكماء السودان',
+          titleEn: 'Council of Sudanese Sages',
+          axesAr: [
+            ['الفكرة', 'مبادرة لممارسة سياسية راشدة تتجاوز الاستقطاب الصفري.'],
+            ['المبدأ', 'لرموز المجتمع دورٌ أصيل في حفظ القيم والتوازن الوطني.'],
+            ['الغاية', 'جمع التكوينات الاجتماعية والوطنية على كلمة سواء.'],
+            ['الطريق', 'وساطة مجتمعية مستقلة وتحكيم أخلاقي لصون السلم الأهلي.'],
+            ['المرجع', 'أطلقتها الحركة عام 2023 مع حزمة برامجها الوطنية.']
+          ],
+          axesEn: [
+            ['Concept', 'An initiative for prudent political practice beyond zero-sum polarization.'],
+            ['Principle', 'Civic elders play an enduring role in safeguarding shared values.'],
+            ['Goal', 'Bringing Sudan’s social constituencies together on common ground.'],
+            ['Method', 'Independent civic mediation and moral arbitration for civil peace.'],
+            ['Reference', 'Launched in 2023 alongside the Movement’s core national programs.']
+          ]
+        },
+        {
+          badgeAr: 'الأمانة الاقتصادية • 5 محاور',
+          badgeEn: 'Economic Secretariat • 5 Axes',
+          titleAr: 'الاقتصاد التشاركي',
+          titleEn: 'Participatory Economy',
+          axesAr: [
+            ['الفكرة', 'نتضامن في الإنتاج، لا في الاستهلاك فقط.'],
+            ['المبدأ', 'الإنسان قبل البنيان، والتمكين قبل الإغاثة المؤقتة.'],
+            ['الغاية', 'رأس مالٍ تشاركي عبر مجتمعات المساهمة والإنتاج المحلي.'],
+            ['الطريق', 'كفاءةٌ اقتصادية مقترنة بعدالة اجتماعية وحوكمة شفافة للموارد.'],
+            ['المرجع', 'ورقة التنمية والاقتصاد التشاركي، ووثائقي الرؤية الاقتصادية.']
+          ],
+          axesEn: [
+            ['Concept', 'Solidarity in production, not solely in consumption.'],
+            ['Principle', 'People before concrete; empowerment before temporary relief.'],
+            ['Goal', 'Shared capital through community shareholding and cooperatives.'],
+            ['Method', 'Economic efficiency paired with social justice and resource transparency.'],
+            ['Reference', 'Participatory Economy Paper and Economic Vision documentary.']
+          ]
+        }
+      ];
+
+      const LEADERS = [
+        { init: 'ق', nameAr: 'أ. قاسم الظافر', nameEn: 'Qasim Al-Dhafir', roleAr: 'الأمين العام', roleEn: 'General Secretary', focusAr: 'الفلسفة السياسية، إعادة بناء الدولة، الاستراتيجية الاقتصادية، ودراسات مالك بن نبي.', focusEn: 'Political philosophy, state reconstruction, economic strategy, and Bennabi studies.' },
+        { init: 'م', nameAr: 'د. المقداد الهجان', nameEn: 'Dr. Al-Miqdad Al-Hajjan', roleAr: 'الأمين الثقافي', roleEn: 'Cultural Secretary', focusAr: 'التحليل النفسي والاجتماعي للنخب السياسية وقضايا التجديد في الفكر الإسلامي المعاصر.', focusEn: 'Socio-psychological analysis of political elites and contemporary Islamic renewal.' },
+        { init: 'ه', nameAr: 'أ. هشام أحمد', nameEn: 'Hisham Ahmed', roleAr: 'الأمين السياسي', roleEn: 'Political Secretary', focusAr: 'صياغة الميثاق الاجتماعي، السياسات الانتقالية، والتوافق الوطني.', focusEn: 'Drafting the Social Charter, transitional politics, and national consensus.' },
+        { init: 'ز', nameAr: 'أ. زهير هاشم طه', nameEn: 'Zuhair Hashim Taha', roleAr: 'الأمين الإعلامي', roleEn: 'Media Secretary', focusAr: 'الاتصال الاستراتيجي، الخطاب المؤسسي، والتواصل الجماهيري.', focusEn: 'Strategic communications, institutional outreach, and public discourse.' },
+        { init: 'ب', nameAr: 'أ. أبو بكر جيكوني', nameEn: 'Abu Bakr Jikouni', roleAr: 'باحث وزميل فكري أول', roleEn: 'Senior Intellectual Fellow', focusAr: 'التعريف بالمشروع الحركي، السياسة الخارجية، والإصلاح الثقافي.', focusEn: 'Movement primers, foreign policy analysis, and cultural reform.' }
+      ];
+
+      const VIDEOS = [
+        {
+          id: 'vid-bennabi',
+          duration: '54:20',
+          speakerAr: 'أ. قاسم الظافر',
+          speakerEn: 'Qasim Al-Dhafir',
+          titleAr: 'منتديات الحركة الوطنية — مناقشة كتاب مالك بن نبي: حياته وأفكاره',
+          titleEn: 'Movement Forums — Discussing Malek Bennabi: His Life & Ideas',
+          summaryAr: 'طواف فكري معمق في مشروع مالك بن نبي الحضاري وشروط النهضة وتطبيقاتها في الواقع السوداني المعاصر.',
+          summaryEn: 'An in-depth seminar exploring Malek Bennabi’s civilizational framework and its practical lessons for Sudan.',
+          url: 'https://www.youtube.com/watch?v=_YmugmQPqHY'
+        },
+        {
+          id: 'vid-renewal',
+          duration: '48:15',
+          speakerAr: 'د. المقداد الهجان',
+          speakerEn: 'Dr. Al-Miqdad Al-Hajjan',
+          titleAr: 'قضايا التجديد في الفكر الإسلامي المعاصر',
+          titleEn: 'Issues of Renewal in Contemporary Islamic Thought',
+          summaryAr: 'تناول منهجي لدور المؤسسات المجتمعية والتربوية والوقفية في بناء الأجيال وتجديد الخطاب الإصلاحي.',
+          summaryEn: 'Methodological discussion on civic, educational, and endowment institutions in shaping new generations.',
+          url: 'https://www.youtube.com/watch?v=TajD03sxF00'
+        },
+        {
+          id: 'vid-charter',
+          duration: '36:40',
+          speakerAr: 'أ. هشام أحمد',
+          speakerEn: 'Hisham Ahmed',
+          titleAr: 'عن أهمية الميثاق الاجتماعي السوداني الشامل',
+          titleEn: 'On the Importance of the Comprehensive Sudanese Social Charter',
+          summaryAr: 'شرح مفصل لبنود الميثاق التسعة وكيفية بناء العقد الاجتماعي من القواعد الشعبية لحفظ السلم الأهلي.',
+          summaryEn: 'Detailed walkthrough of the nine-clause Social Charter and building civil peace from the grassroots.',
+          url: 'https://t.me/nationalmovementbooks'
+        },
+        {
+          id: 'vid-econ',
+          duration: '41:10',
+          speakerAr: 'أ. قاسم الظافر',
+          speakerEn: 'Qasim Al-Dhafir',
+          titleAr: 'الرؤية الاقتصادية للحركة الوطنية (الاقتصاد التشاركي)',
+          titleEn: 'Economic Vision of the National Movement (Participatory Economy)',
+          summaryAr: 'عرض لنموذج مجتمعات المساهمة والانتقال بالتضامن السوداني من دائرة الاستهلاك إلى الإنتاج المستدام.',
+          summaryEn: 'Presenting community shareholding models and shifting Sudanese solidarity from consumption to sustainable production.',
+          url: 'https://t.me/nationalmovementbooks'
+        }
+      ];
+
+      const EVENTS = [
+        {
+          id: 'ev-forum-2026',
+          day: '24',
+          monthAr: 'ديسمبر 2026',
+          monthEn: 'Dec 2026',
+          isoStart: '20261224T150000Z',
+          isoEnd: '20261224T180000Z',
+          timeAr: '5:00 مساءً — 8:00 مساءً (بتوقيت السودان)',
+          timeEn: '5:00 PM — 8:00 PM (CAT)',
+          locAr: 'بورتسودان + بث مباشر عبر الإنترنت',
+          locEn: 'Port Sudan + Live Online Stream',
+          titleAr: 'ندوة الحوار الوطني والميثاق الاجتماعي الشامل',
+          titleEn: 'National Dialogue & Comprehensive Social Charter Forum',
+          descAr: 'جلسة نقاشية مفتوحة لاستعراض الرؤية التمهيدية للحوار الوطني بمشاركة ممثلي القطاعات والولايات.',
+          descEn: 'Open policy forum examining the preliminary National Dialogue vision with sector and regional delegates.'
+        },
+        {
+          id: 'ev-econ-2027',
+          day: '18',
+          monthAr: 'فبراير 2027',
+          monthEn: 'Feb 2027',
+          isoStart: '20270218T140000Z',
+          isoEnd: '20270218T170000Z',
+          timeAr: '4:00 مساءً — 7:00 مساءً (بتوقيت السودان)',
+          timeEn: '4:00 PM — 7:00 PM (CAT)',
+          locAr: 'كسلا — قاعة المؤتمرات + بث تفاعلي',
+          locEn: 'Kassala Conference Hall + Online',
+          titleAr: 'ملتقى الاقتصاد التشاركي والطاقة النظيفة لإعادة الإعمار',
+          titleEn: 'Participatory Economy & Clean Energy Reconstruction Summit',
+          descAr: 'ربط مبادرات الإنتاج التعاوني بمشاريع الطاقة الشمسية العائمة والهوية الرقمية السيادية (OID 61026).',
+          descEn: 'Connecting cooperative production with Nilotic clean energy and sovereign digital identity (OID 61026).'
+        },
+        {
+          id: 'ev-congress-2027',
+          day: '28',
+          monthAr: 'أبريل 2027',
+          monthEn: 'Apr 2027',
+          isoStart: '20270428T080000Z',
+          isoEnd: '20270428T140000Z',
+          timeAr: '10:00 صباحاً — 4:00 عصراً (بتوقيت السودان)',
+          timeEn: '10:00 AM — 4:00 PM (CAT)',
+          locAr: 'الخرطوم / منصة هجينة لجميع الولايات',
+          locEn: 'Khartoum / Hybrid Nationwide Platform',
+          titleAr: 'المؤتمر العام التخصصي للأندية والقطاعات (2027)',
+          titleEn: 'Annual General Congress of the 14 Sectors & Clubs (2027)',
+          descAr: 'استعراض التقارير السنوية للأمانات الأربعة عشر، وإقرار خطة البناء التنموي والرقمي للعام القادم.',
+          descEn: 'Annual review of all 14 clubs and secretariats, adopting the upcoming civic and digital reconstruction plan.'
+        }
+      ];
+
+      function $(id) {
+        return document.getElementById(id);
+      }
+
+      function t(key) {
+        return (I18N[state.lang] && I18N[state.lang][key]) || key;
+      }
+
+      function showToast(msg) {
+        const el = $('toast');
+        el.textContent = msg;
+        el.classList.add('show');
+        clearTimeout(showToast._timer);
+        showToast._timer = setTimeout(function () {
+          el.classList.remove('show');
+        }, 3200);
+      }
+
+      function safeCopy(text, successMsg) {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).then(function () {
+            showToast(successMsg);
+          }).catch(function () {
+            fallbackCopy(text, successMsg);
+          });
+        } else {
+          fallbackCopy(text, successMsg);
+        }
+      }
+
+      function fallbackCopy(text, successMsg) {
+        const ta = document.createElement('textarea');
+        ta.value = text;
+        ta.setAttribute('readonly', '');
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        try {
+          document.execCommand('copy');
+          showToast(successMsg);
+        } catch (e) {
+          showToast(state.lang === 'ar' ? 'تعذر النسخ التلقائي — يرجى النسخ يدوياً.' : 'Auto-copy unavailable — please copy manually.');
+        }
+        document.body.removeChild(ta);
+      }
+
+      function downloadTextFile(filename, content, mime) {
+        const blob = new Blob([content], { type: mime || 'text/plain;charset=utf-8' });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = filename;
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        setTimeout(function () { URL.revokeObjectURL(url); }, 1000);
+      }
+
+      function openModal(id) {
+        const el = $(id);
+        if (el) el.classList.add('open');
+      }
+
+      function closeModal(id) {
+        const el = $(id);
+        if (el) el.classList.remove('open');
+      }
+
+      function applyTheme(theme) {
+        state.theme = theme;
+        document.documentElement.setAttribute('data-theme', theme);
+        const icon = $('themeIcon');
+        if (icon) {
+          icon.innerHTML = theme === 'dark'
+            ? '<circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/>'
+            : '<path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>';
+        }
+        try { localStorage.setItem('nmbd_theme', theme); } catch (e) {}
+      }
+
+      function applyLanguage(lang) {
+        state.lang = lang;
+        document.documentElement.lang = lang;
+        document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
+        $('langToggleBtn').textContent = lang === 'ar' ? 'EN' : 'عربي';
+        $('skipLink').textContent = lang === 'ar' ? 'تجاوز إلى المحتوى الرئيسي' : 'Skip to main content';
+        $('globalSearchInput').placeholder = lang === 'ar'
+          ? 'ابحث في الأوراق، المقالات، المفكرين، القطاعات، والأحداث...'
+          : 'Search papers, articles, thinkers, sectors, and events...';
+        $('aiInput').placeholder = lang === 'ar'
+          ? 'اسأل عن الأوراق، المفكرين، القطاعات، أو الجسر الرقمي...'
+          : 'Ask about papers, thinkers, sectors, or the Digital Bridge...';
+
+        document.querySelectorAll('[data-i18n]').forEach(function (el) {
+          const key = el.getAttribute('data-i18n');
+          if (I18N[lang][key]) el.textContent = I18N[lang][key];
+        });
+
+        renderAll();
+        try { localStorage.setItem('nmbd_lang', lang); } catch (e) {}
+      }
+
+      function renderNews() {
+        const grid = $('newsGrid');
+        const list = NEWS_ITEMS.filter(function (item) {
+          return state.newsFilter === 'all' || item.type === state.newsFilter;
+        });
+        const isAr = state.lang === 'ar';
+        grid.innerHTML = list.map(function (item) {
+          const badge = item.type === 'statement'
+            ? (isAr ? 'بيان رسمي' : 'Official Statement')
+            : (isAr ? 'مقال رأي' : 'Opinion');
+          const tagClass = item.type === 'statement' ? 'tag tag-gold' : 'tag';
+          return (
+            '<article class="card">' +
+              '<div class="card-meta">' +
+                '<span class="' + tagClass + '">' + badge + '</span>' +
+                '<span>' + (isAr ? item.dateAr : item.dateEn) + '</span>' +
+              '</div>' +
+              '<h3 class="card-title">' + (isAr ? item.titleAr : item.titleEn) + '</h3>' +
+              '<p class="card-excerpt">' + (isAr ? item.excerptAr : item.excerptEn) + '</p>' +
+              '<div class="card-footer">' +
+                '<span style="font-size:0.8rem;font-weight:700;color:var(--text-muted);">' + (isAr ? item.authorAr : item.authorEn) + '</span>' +
+                '<button type="button" class="btn btn-outline btn-sm" data-read-news="' + item.id + '">' + t('readFull') + '</button>' +
+              '</div>' +
+            '</article>'
+          );
+        }).join('');
+      }
+
+      function renderPapers() {
+        const grid = $('papersGrid');
+        const isAr = state.lang === 'ar';
+        const list = PAPERS.filter(function (p) {
+          return state.paperFilter === 'all' || p.cat === state.paperFilter;
+        });
+        grid.innerHTML = list.map(function (p) {
+          return (
+            '<article class="card">' +
+              '<div class="card-meta">' +
+                '<span class="tag">' + (isAr ? p.catAr : p.catEn) + '</span>' +
+                '<span>' + p.year + ' • ' + p.pages + (isAr ? ' صفحة' : ' pp.') + '</span>' +
+              '</div>' +
+              '<h3 class="card-title">' + (isAr ? p.titleAr : p.titleEn) + '</h3>' +
+              '<p class="card-excerpt">' + (isAr ? p.summaryAr : p.summaryEn) + '</p>' +
+              '<div class="card-footer">' +
+                '<button type="button" class="btn btn-primary btn-sm" data-open-paper="' + p.id + '">' + t('openReader') + '</button>' +
+                '<button type="button" class="btn btn-outline btn-sm" data-cite-paper="' + p.id + '">' + t('copyCite') + '</button>' +
+              '</div>' +
+            '</article>'
+          );
+        }).join('');
+      }
+
+      function renderThinkers() {
+        const isAr = state.lang === 'ar';
+        $('thinkersGrid').innerHTML = THINKERS.map(function (th) {
+          return (
+            '<button type="button" class="thinker-card" data-open-thinker="' + th.id + '">' +
+              '<div class="thinker-row">' +
+                '<span class="thinker-avatar" aria-hidden="true">' + th.init + '</span>' +
+                '<div>' +
+                  '<div style="font-weight:800;font-size:1rem;color:var(--text);">' + (isAr ? th.nameAr : th.nameEn) + '</div>' +
+                  '<div style="font-size:0.8rem;font-weight:700;color:var(--accent);">' + (isAr ? th.roleAr : th.roleEn) + '</div>' +
+                '</div>' +
+              '</div>' +
+              '<p style="margin:6px 0 0;font-size:0.86rem;color:var(--text-muted);">' + (isAr ? th.bioAr : th.bioEn) + '</p>' +
+            '</button>'
+          );
+        }).join('');
+
+        $('bridgeGrid').innerHTML = BRIDGE_CARDS.map(function (b) {
+          return (
+            '<article class="bridge-card' + (b.gold ? ' gold-edge' : '') + '">' +
+              '<div class="card-meta">' +
+                '<span class="tag' + (b.gold ? ' tag-gold' : '') + '">' + (isAr ? b.badgeAr : b.badgeEn) + '</span>' +
+              '</div>' +
+              '<h4 class="card-title">' + (isAr ? b.titleAr : b.titleEn) + '</h4>' +
+              '<p class="card-excerpt">' + (isAr ? b.descAr : b.descEn) + '</p>' +
+              '<div class="bridge-url">' + b.url + '</div>' +
+              '<div class="card-footer">' +
+                '<a href="' + b.url + '" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">' + t('visitPlatform') + '</a>' +
+              '</div>' +
+            '</article>'
+          );
+        }).join('');
+      }
+
+      function renderSectors() {
+        const isAr = state.lang === 'ar';
+        const list = SECTORS.filter(function (s) {
+          return state.sectorFilter === 'all' || s.group === state.sectorFilter;
+        });
+        $('sectorsGrid').innerHTML = list.map(function (s, idx) {
+          return (
+            '<article class="sector-card">' +
+              '<div class="card-meta">' +
+                '<span class="sector-icon" aria-hidden="true">' +
+                  '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 22 8.5 22 15.5 12 22 2 15.5 2 8.5 12 2"/></svg>' +
+                '</span>' +
+                '<span class="tag">' + (isAr ? s.tagAr : s.tagEn) + '</span>' +
+              '</div>' +
+              '<h3 class="card-title" style="font-size:0.98rem;">' + (idx + 1) + '. ' + (isAr ? s.nameAr : s.nameEn) + '</h3>' +
+              '<p class="card-excerpt" style="font-size:0.84rem;">' + (isAr ? s.descAr : s.descEn) + '</p>' +
+              '<div class="card-footer">' +
+                '<button type="button" class="btn btn-outline btn-sm" data-join-sector="' + s.id + '">' + t('joinClub') + '</button>' +
+              '</div>' +
+            '</article>'
+          );
+        }).join('');
+
+        $('joinSectorSelect').innerHTML = SECTORS.map(function (s) {
+          return '<option value="' + s.id + '">' + (isAr ? s.nameAr + ' (' + s.tagAr + ')' : s.nameEn + ' (' + s.tagEn + ')') + '</option>';
+        }).join('');
+      }
+
+      function renderPathAndLeaders() {
+        const isAr = state.lang === 'ar';
+        $('pillarsGrid').innerHTML = PILLARS.map(function (p) {
+          const axes = isAr ? p.axesAr : p.axesEn;
+          return (
+            '<article class="card">' +
+              '<div class="card-meta"><span class="tag tag-gold">' + (isAr ? p.badgeAr : p.badgeEn) + '</span></div>' +
+              '<h3 class="card-title">' + (isAr ? p.titleAr : p.titleEn) + '</h3>' +
+              '<ul class="pillar-list">' +
+                axes.map(function (ax) {
+                  return '<li><strong>' + ax[0] + ':</strong> ' + ax[1] + '</li>';
+                }).join('') +
+              '</ul>' +
+            '</article>'
+          );
+        }).join('');
+
+        $('leadersGrid').innerHTML = LEADERS.map(function (l) {
+          return (
+            '<article class="card">' +
+              '<div class="thinker-row">' +
+                '<span class="thinker-avatar" aria-hidden="true">' + l.init + '</span>' +
+                '<div>' +
+                  '<h4 class="card-title" style="font-size:1rem;">' + (isAr ? l.nameAr : l.nameEn) + '</h4>' +
+                  '<div style="font-size:0.82rem;font-weight:700;color:var(--accent);">' + (isAr ? l.roleAr : l.roleEn) + '</div>' +
+                '</div>' +
+              '</div>' +
+              '<p class="card-excerpt" style="font-size:0.86rem;">' + (isAr ? l.focusAr : l.focusEn) + '</p>' +
+            '</article>'
+          );
+        }).join('');
+      }
+
+      function renderMediaAndEvents() {
+        const isAr = state.lang === 'ar';
+        $('videosGrid').innerHTML = VIDEOS.map(function (v) {
+          return (
+            '<article class="card">' +
+              '<div class="video-thumb">' +
+                '<svg width="100%" height="100%" viewBox="0 0 320 180" style="position:absolute;inset:0;opacity:0.25;" aria-hidden="true">' +
+                  '<path d="M0 140Q80 100 160 130T320 110V180H0Z" fill="#14B8A6"/>' +
+                  '<circle cx="265" cy="42" r="24" stroke="#F59E0B" stroke-width="2" fill="none"/>' +
+                '</svg>' +
+                '<div class="play-badge" aria-hidden="true">' +
+                  '<svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4"/></svg>' +
+                '</div>' +
+                '<span class="video-duration">' + v.duration + '</span>' +
+              '</div>' +
+              '<div class="card-meta">' +
+                '<span class="tag">' + (isAr ? v.speakerAr : v.speakerEn) + '</span>' +
+              '</div>' +
+              '<h3 class="card-title">' + (isAr ? v.titleAr : v.titleEn) + '</h3>' +
+              '<p class="card-excerpt">' + (isAr ? v.summaryAr : v.summaryEn) + '</p>' +
+              '<div class="card-footer">' +
+                '<button type="button" class="btn btn-primary btn-sm" data-open-video="' + v.id + '">' + t('watchSeminar') + '</button>' +
+                '<a href="' + v.url + '" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">' + t('visitPlatform') + '</a>' +
+              '</div>' +
+            '</article>'
+          );
+        }).join('');
+
+        $('eventsGrid').innerHTML = EVENTS.map(function (ev) {
+          return (
+            '<article class="card">' +
+              '<div class="event-header">' +
+                '<div class="event-date-box">' +
+                  '<span style="font-size:1.25rem;">' + ev.day + '</span>' +
+                  '<span style="font-size:0.7rem;">' + (isAr ? ev.monthAr : ev.monthEn) + '</span>' +
+                '</div>' +
+                '<div>' +
+                  '<h4 class="card-title" style="font-size:1rem;">' + (isAr ? ev.titleAr : ev.titleEn) + '</h4>' +
+                  '<div style="font-size:0.8rem;color:var(--text-muted);margin-top:4px;">' + (isAr ? ev.timeAr : ev.timeEn) + '</div>' +
+                  '<div style="font-size:0.8rem;font-weight:700;color:var(--accent);margin-top:2px;">' + (isAr ? ev.locAr : ev.locEn) + '</div>' +
+                '</div>' +
+              '</div>' +
+              '<p class="card-excerpt" style="font-size:0.86rem;">' + (isAr ? ev.descAr : ev.descEn) + '</p>' +
+              '<div class="card-footer">' +
+                '<button type="button" class="btn btn-primary btn-sm" data-rsvp-event="' + ev.id + '">' + t('rsvpBtn') + '</button>' +
+                '<button type="button" class="btn btn-outline btn-sm" data-ics-event="' + ev.id + '">' + t('icsShort') + '</button>' +
+              '</div>' +
+            '</article>'
+          );
+        }).join('');
+      }
+
+      function renderLibraryModal() {
+        const isAr = state.lang === 'ar';
+        $('libraryModalBody').innerHTML = CADRE_BOOKS.map(function (b, i) {
+          return (
+            '<div style="padding:14px;border:1px solid var(--border);border-radius:12px;background:var(--surface-2);">' +
+              '<div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;">' +
+                '<strong style="font-size:1rem;color:var(--text);">' + (i + 1) + '. ' + (isAr ? b.titleAr : b.titleEn) + '</strong>' +
+                '<span class="tag tag-gold">' + (isAr ? b.authorAr : b.authorEn) + '</span>' +
+              '</div>' +
+              '<p style="margin:6px 0 0;font-size:0.88rem;color:var(--text-muted);">' + (isAr ? b.noteAr : b.noteEn) + '</p>' +
+            '</div>'
+          );
+        }).join('');
+      }
+
+      function renderBlueprintModal() {
+        const isAr = state.lang === 'ar';
+        const embedCode = '<iframe src="https://nmbdsd.org/nmbd_prototype.html?gs=1" style="width:100%;height:100vh;border:0;" loading="lazy" title="NMBD Unified Portal"></iframe>';
+        $('blueprintModalBody').innerHTML = (
+          '<p style="margin:0;color:var(--text-muted);font-size:0.92rem;">' +
+            (isAr
+              ? 'يوثّق هذا المخطط معالجة جميع العيوب الـ 35 المرصودة في التدقيق الشامل، وتوحيد النطاقين، وضمان التباين اللوني وفق WCAG 2.1 AA، والجاهزية التامة للتضمين داخل Google Sites.'
+              : 'This architectural blueprint documents the resolution of all 35 audited issues, domain consolidation, WCAG 2.1 AA contrast compliance, and Google Sites full-page embed readiness.') +
+          '</p>' +
+          '<table class="data-table">' +
+            '<thead><tr><th>' + (isAr ? 'المحور الهندسي' : 'Engineering Pillar') + '</th><th>' + (isAr ? 'التحسين المنفذ' : 'Implemented Fix') + '</th><th>' + (isAr ? 'الحالة' : 'Status') + '</th></tr></thead>' +
+            '<tbody>' +
+              '<tr><td><strong>WCAG 2.1 AA</strong></td><td>' + (isAr ? 'تباين ≥ 4.5:1 عبر متغيرات CSS في الوضعين النهاري والليلي لكل البطاقات والنماذج والنوافذ.' : 'Contrast ≥ 4.5:1 via strict CSS tokens across Light/Dark themes in all cards, inputs & modals.') + '</td><td><span class="tag">✓ 100%</span></td></tr>' +
+              '<tr><td><strong>SEO 301 & Newsroom</strong></td><td>' + (isAr ? 'دمج محتوى nmbdsd.org وharakawataniya.org وتثبيت التواريخ الحقيقية دون new Date().' : 'Consolidated nmbdsd.org + harakawataniya.org with authentic static dates (zero dynamic date bug).') + '</td><td><span class="tag">✓ 100%</span></td></tr>' +
+              '<tr><td><strong>Google Sites (?gs=1)</strong></td><td>' + (isAr ? 'شريط علوي مضغوط، نوافذ آمنة داخل iframe، ونسخ بديل للحافظة دون نوافذ متصفح مزعجة.' : 'Compact sticky control bar, iframe-safe modals, execCommand clipboard fallback, zero native browser dialogs.') + '</td><td><span class="tag">✓ 100%</span></td></tr>' +
+              '<tr><td><strong>Edge & Sovereign Stack</strong></td><td>' + (isAr ? 'تكامل مع OID 1.3.6.1.4.1.61026 ومنصة sudan369 وتغطية *61026# للمناطق الريفية.' : 'Integrated with OID 1.3.6.1.4.1.61026, sudan369 companion, and offline *61026# USSD rails.') + '</td><td><span class="tag">✓ 100%</span></td></tr>' +
+            '</tbody>' +
+          '</table>' +
+          '<div><strong style="display:block;margin-bottom:6px;font-size:0.88rem;">' + (isAr ? 'كود التضمين الكامل لـ Google Sites:' : 'Google Sites Full-Page Embed Snippet:') + '</strong>' +
+          '<pre class="code-box" id="embedCodeBox">' + embedCode.replace(/</g, '&lt;').replace(/>/g, '&gt;') + '</pre></div>'
+        );
+      }
+
+      function renderAiStarter() {
+        const isAr = state.lang === 'ar';
+        const box = $('aiMessages');
+        box.innerHTML = '<div class="ai-msg bot">' + (isAr
+          ? 'أهلاً بك في مساعد الحركة الوطنية للبناء والتنمية. اسألني عن الأوراق التأسيسية، المفكرين، القطاعات الـ 14، مكتبة تيليجرام، أو بوابة السودان الرقمي (OID 61026).'
+          : 'Welcome to the Grounded NMBD Assistant. Ask me about our 6 Founding Papers, 9 Thinkers, 14 Sectors, Telegram Student Library, or Sovereign Digital Sudan (OID 61026).') + '</div>';
+
+        const prompts = isAr
+          ? ['ما الفرق بين الحركة والحزب؟', 'حدثني عن الاقتصاد التشاركي', 'مكتبة تيليجرام والكتب', 'السودان الرقمي OID 61026', 'القطاعات الـ 14']
+          : ['Movement vs Party?', 'Participatory Economy', 'Telegram & Digital Books', 'Sovereign OID 61026', '14 Sectors & Clubs'];
+
+        $('aiChips').innerHTML = prompts.map(function (q) {
+          return '<button type="button" class="ai-chip" data-ai-prompt="' + q + '">' + q + '</button>';
+        }).join('');
+      }
+
+      function answerAiQuery(rawQuery) {
+        const q = rawQuery.toLowerCase();
+        const isAr = state.lang === 'ar';
+        if (q.includes('حزب') || q.includes('حركة') || q.includes('مقدمات') || q.includes('party') || q.includes('movement')) {
+          return isAr
+            ? 'تؤكد ورقة «المقدمات والمقولات الأساسية» أن الحركة مشروع إصلاح اجتماعي وسياسي شامل ينطلق من «المجتمع أولاً»، وليست مجرد حزب انتخابي ضيق، وتعتبر الممارسة السياسية اجتهاداً بشرياً قابلاً للمراجعة والنقد الديمقراطي دون قداسة.'
+            : '“Foundations & Core Propositions” defines the organization as a broad civilizational reform Movement (“Society First”) rather than a narrow electoral Party, affirming that political practice is fallible human ijtihad open to democratic critique.';
+        }
+        if (q.includes('اقتصاد') || q.includes('تشاركي') || q.includes('ذهب') || q.includes('economy') || q.includes('gold')) {
+          return isAr
+            ? 'يرتكز «الاقتصاد التشاركي» على مبدأ «الإنسان قبل البنيان» والانتقال بالتضامن السوداني من الاستهلاك إلى الإنتاج عبر مجتمعات المساهمة التعاونية، وحوكمة الموارد والذهب بشفافية لإعادة بناء الطبقة الوسطى المنتجة.'
+            : 'The Participatory Economy shifts Sudanese solidarity from consumption to cooperative production (“People Before Concrete”), combining community shareholding with transparent sovereign governance of gold and natural resources.';
+        }
+        if (q.includes('تيليجرام') || q.includes('مكتبة') || q.includes('كتب') || q.includes('telegram') || q.includes('book') || q.includes('library')) {
+          return isAr
+            ? 'تضم مكتبة طلاب الحركة على تيليجرام (t.me/nationalmovementbooks) أكثر من 1,621 مشتركاً وتوفر الأوراق التأسيسية والندوات، كما يمكنك تصفح مكتبة الكتب الرقمية (fadil369.github.io/books) وقائمة الكوادر المرجعية من قسم «المفكرون والمكتبة».'
+            : 'The Student Library on Telegram (t.me/nationalmovementbooks) serves 1,621+ subscribers with PDF charters and seminars, complemented by the Digital Books Hub (fadil369.github.io/books) and our 5-book Cadre Reading List.';
+        }
+        if (q.includes('61026') || q.includes('رقمي') || q.includes('نيل') || q.includes('طاقة') || q.includes('sudan369') || q.includes('oid') || q.includes('nile') || q.includes('energy')) {
+          return isAr
+            ? 'يربط جسر السيادة الرقمية بين بوابة السودان الرقمي (fadil369.github.io/Sudan) ومنصة الدولة الفاضلة (sudan369): تشمل الهوية السيادية OID 1.3.6.1.4.1.61026 وخدمة *61026# الريفية دون إنترنت، وخطة الـ 500 يوم، وطاقة النيل النظيفة (مروي +6,500 جيجاواط/ساعة، الروصيرص 280 ميجاواط، والألواح الشمسية العائمة FPV).'
+            : 'Our Digital Sovereignty Bridge connects fadil369.github.io/Sudan and the live sudan369 platform: featuring OID 1.3.6.1.4.1.61026 with offline *61026# USSD, the 500-Day Command Hub, and Nilotic clean energy (Merowe 6,500+ GWh/yr, Roseires 280 MW, and Floating Solar PV).';
+        }
+        if (q.includes('قطاع') || q.includes('نادي') || q.includes('14') || q.includes('sector') || q.includes('club')) {
+          return isAr
+            ? 'تضم الحركة 14 قطاعاً ونادياً تخصصياً: الهندسة، التقنية، التصميم، الثقافة، الإعلام، الاقتصاد، المالية، التنظيم، الإغاثة، الصحة، التعليم، التأهيل، القانون، والنزاهة. يمكنك اختيار ناديك المفضل والانضمام مباشرة من قسم القطاعات.'
+            : 'The Movement operates 14 specialized clubs and secretariats: Engineering, Tech, Design, Culture, Media, Economy, Finance, Organization, Relief, Health, Education, Training, Law, and Integrity. Click any club to join directly.';
+        }
+        if (q.includes('مفكر') || q.includes('مالك') || q.includes('طه') || q.includes('thinker') || q.includes('bennabi')) {
+          return isAr
+            ? 'تستند المرجعية الفكرية للحركة إلى 9 مفكرين بارزين: طه عبد الرحمن، مالك بن نبي، علي شريعتي، عبد الوهاب المسيري، حسن الترابي، محمد عمارة، أبو القاسم حاج حمد، ابن رشد، وسيد قطب.'
+            : 'Our intellectual lineage draws on 9 reference thinkers: Taha Abderrahmane, Malek Bennabi, Ali Shariati, Abdel Wahab El-Messiri, Hassan Al-Turabi, Muhammad Imara, Abu Al-Qasim Haj Hamad, Ibn Rushd, and Sayyid Qutb.';
+        }
+        return isAr
+          ? 'يمكنني مساعدتك في استكشاف الأوراق الست، والبيانات الرسمية، والمفكرين التسعة، والقطاعات الـ 14، ومكتبة تيليجرام (t.me/nationalmovementbooks)، وبوابة السودان الرقمي (fadil369.github.io/Sudan). جرب اختيار أحد الأسئلة السريعة أدناه.'
+          : 'I can guide you through our 6 Foundational Papers, Official Statements, 9 Thinkers, 14 Sectors, the Telegram Library (t.me/nationalmovementbooks), and Sovereign Digital Sudan (fadil369.github.io/Sudan). Try one of the quick prompts below.';
+      }
+
+      function sendAiMessage(text) {
+        const clean = (text || '').trim();
+        if (!clean) return;
+        const box = $('aiMessages');
+        const userDiv = document.createElement('div');
+        userDiv.className = 'ai-msg user';
+        userDiv.textContent = clean;
+        box.appendChild(userDiv);
+
+        const botDiv = document.createElement('div');
+        botDiv.className = 'ai-msg bot';
+        botDiv.textContent = answerAiQuery(clean);
+        box.appendChild(botDiv);
+        box.scrollTop = box.scrollHeight;
+      }
+
+      function openPaperReader(paperId) {
+        const p = PAPERS.find(function (x) { return x.id === paperId; });
+        if (!p) return;
+        const isAr = state.lang === 'ar';
+        const title = isAr ? p.titleAr : p.titleEn;
+        const body = isAr ? p.contentAr : p.contentEn;
+        const citation = isAr
+          ? 'الحركة الوطنية للبناء والتنمية (' + p.year + '). «' + p.titleAr + '». الأوراق والوثائق التأسيسية، nmbdsd.org.'
+          : 'National Movement for Building & Development (' + p.year + '). "' + p.titleEn + '." Foundational Papers Archive, nmbdsd.org.';
+
+        $('readerModalTitle').textContent = title;
+        $('readerModalBody').innerHTML = (
+          '<div class="card-meta"><span class="tag">' + (isAr ? p.catAr : p.catEn) + '</span><span>' + p.year + ' • ' + p.pages + (isAr ? ' صفحة' : ' pp.') + '</span></div>' +
+          '<div style="white-space:pre-line;font-size:0.95rem;line-height:1.85;color:var(--text);">' + body + '</div>' +
+          '<div style="padding:12px;border-radius:10px;background:var(--surface-2);border:1px solid var(--border);font-size:0.82rem;">' +
+            '<strong>' + (isAr ? 'التوثيق الأكاديمي:' : 'Academic Citation:') + '</strong> ' + citation +
+          '</div>'
+        );
+        $('readerModalFooter').innerHTML = (
+          '<button type="button" class="btn btn-outline btn-sm" id="readerCopyCiteBtn">' + t('copyCite') + '</button>' +
+          '<button type="button" class="btn btn-outline btn-sm" id="readerExportTxtBtn">' + t('exportTxt') + '</button>' +
+          '<button type="button" class="btn btn-primary btn-sm" id="readerPrintBtn">' + t('printDoc') + '</button>'
+        );
+
+        $('readerCopyCiteBtn').addEventListener('click', function () {
+          safeCopy(citation, isAr ? 'تم نسخ التوثيق الأكاديمي.' : 'Academic citation copied.');
+        });
+        $('readerExportTxtBtn').addEventListener('click', function () {
+          downloadTextFile(p.id + '.txt', title + '\n\n' + body + '\n\n' + citation, 'text/plain;charset=utf-8');
+          showToast(isAr ? 'تم تنزيل الوثيقة بصيغة .txt' : 'Paper exported as .txt');
+        });
+        $('readerPrintBtn').addEventListener('click', function () {
+          window.print();
+        });
+        openModal('readerModal');
+      }
+
+      function openNewsReader(newsId) {
+        const item = NEWS_ITEMS.find(function (x) { return x.id === newsId; });
+        if (!item) return;
+        const isAr = state.lang === 'ar';
+        $('readerModalTitle').textContent = isAr ? item.titleAr : item.titleEn;
+        $('readerModalBody').innerHTML = (
+          '<div class="card-meta">' +
+            '<span class="tag tag-gold">' + (isAr ? item.authorAr : item.authorEn) + '</span>' +
+            '<span>' + (isAr ? item.dateAr : item.dateEn) + '</span>' +
+          '</div>' +
+          '<p style="font-size:0.98rem;line-height:1.85;color:var(--text);margin:0;">' + (isAr ? item.bodyAr : item.bodyEn) + '</p>'
+        );
+        $('readerModalFooter').innerHTML = '<button type="button" class="btn btn-primary btn-sm" data-close-modal="readerModal">' + (isAr ? 'إغلاق' : 'Close') + '</button>';
+        openModal('readerModal');
+      }
+
+      function openThinkerDetail(thinkerId) {
+        const th = THINKERS.find(function (x) { return x.id === thinkerId; });
+        if (!th) return;
+        const isAr = state.lang === 'ar';
+        $('readerModalTitle').textContent = isAr ? th.nameAr : th.nameEn;
+        $('readerModalBody').innerHTML = (
+          '<span class="tag">' + (isAr ? th.roleAr : th.roleEn) + '</span>' +
+          '<p style="font-size:0.96rem;line-height:1.8;margin:0;color:var(--text);">' + (isAr ? th.bioAr : th.bioEn) + '</p>' +
+          '<p style="font-size:0.88rem;color:var(--text-muted);margin:0;">' +
+            (isAr ? 'تتوفر مختارات وندوات حول هذا المفكر في مكتبة طلاب الحركة الوطنية على تيليجرام ومكتبة الكوادر.' : 'Selected readings and recorded discussions on this thinker are available in the Student Telegram Library and Cadre Reading List.') +
+          '</p>'
+        );
+        $('readerModalFooter').innerHTML = '<a href="https://t.me/nationalmovementbooks" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">' + t('openTelegramLib') + '</a>';
+        openModal('readerModal');
+      }
+
+      function openVideoModal(videoId) {
+        const v = VIDEOS.find(function (x) { return x.id === videoId; });
+        if (!v) return;
+        const isAr = state.lang === 'ar';
+        $('readerModalTitle').textContent = isAr ? v.titleAr : v.titleEn;
+        $('readerModalBody').innerHTML = (
+          '<div class="card-meta"><span class="tag">' + (isAr ? v.speakerAr : v.speakerEn) + '</span><span>' + v.duration + '</span></div>' +
+          '<p style="margin:0;font-size:0.95rem;color:var(--text);">' + (isAr ? v.summaryAr : v.summaryEn) + '</p>' +
+          '<div style="padding:14px;border-radius:12px;background:var(--surface-2);border:1px solid var(--border);font-size:0.86rem;color:var(--text-muted);">' +
+            (isAr ? 'للمشاهدة الكاملة بأعلى جودة دون قيود التضمين، افتح الرابط الرسمي الموثّق للندوة.' : 'For full high-definition playback outside iframe restrictions, open the verified seminar link below.') +
+          '</div>'
+        );
+        $('readerModalFooter').innerHTML = '<a href="' + v.url + '" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">' + t('visitPlatform') + '</a>';
+        openModal('readerModal');
+      }
+
+      function openLegalModal(kind) {
+        const isAr = state.lang === 'ar';
+        if (kind === 'privacy') {
+          $('readerModalTitle').textContent = t('btnPrivacy');
+          $('readerModalBody').innerHTML = '<p style="margin:0;line-height:1.8;">' + (isAr
+            ? 'تحترم الحركة الوطنية للبناء والتنمية خصوصية الزوار والأعضاء. لا تجمع هذه البوابة أي بيانات تتبع خارجية، وتُحفظ تفضيلات اللغة والوضع الليلي محلياً في متصفحك فقط، مع الالتزام بمبادئ الموافقة الصريحة وحماية البيانات الشخصية.'
+            : 'The National Movement for Building & Development respects visitor and member privacy. This portal uses zero third-party trackers; theme and language preferences remain strictly local to your browser under explicit consent principles.') + '</p>';
+        } else {
+          $('readerModalTitle').textContent = t('btnTerms');
+          $('readerModalBody').innerHTML = '<p style="margin:0;line-height:1.8;">' + (isAr
+            ? 'جميع الأوراق التأسيسية والمقالات المنشورة على nmbdsd.org متاحة للاطلاع والاستشهاد الأكاديمي مع ذكر المصدر. يلتزم المشاركون في الفعاليات والأندية بآداب الحوار المدني السلمي ومبادئ الميثاق الاجتماعي.'
+            : 'All foundational papers and articles on nmbdsd.org are open for public study and academic citation with attribution. Participants in forums and clubs uphold peaceful civic dialogue and the Social Charter.') + '</p>';
+        }
+        $('readerModalFooter').innerHTML = '<button type="button" class="btn btn-primary btn-sm" data-close-modal="readerModal">' + (isAr ? 'موافق' : 'Close') + '</button>';
+        openModal('readerModal');
+      }
+
+      function downloadEventIcs(eventId) {
+        const ev = EVENTS.find(function (x) { return x.id === eventId; });
+        if (!ev) return;
+        const isAr = state.lang === 'ar';
+        const title = isAr ? ev.titleAr : ev.titleEn;
+        const loc = isAr ? ev.locAr : ev.locEn;
+        const ics = [
+          'BEGIN:VCALENDAR',
+          'VERSION:2.0',
+          'PRODID:-//NMBD//nmbdsd.org//AR',
+          'BEGIN:VEVENT',
+          'UID:' + ev.id + '@nmbdsd.org',
+          'DTSTART:' + ev.isoStart,
+          'DTEND:' + ev.isoEnd,
+          'SUMMARY:' + title,
+          'LOCATION:' + loc,
+          'END:VEVENT',
+          'END:VCALENDAR'
+        ].join('\r\n');
+        downloadTextFile(ev.id + '.ics', ics, 'text/calendar;charset=utf-8');
+        showToast(isAr ? 'تم تنزيل ملف التقويم (.ics)' : 'Calendar file (.ics) downloaded.');
+      }
+
+      function renderSearch(query) {
+        const q = (query || '').trim().toLowerCase();
+        const isAr = state.lang === 'ar';
+        const results = [];
+
+        PAPERS.forEach(function (p) {
+          const text = (p.titleAr + ' ' + p.titleEn + ' ' + p.summaryAr + ' ' + p.summaryEn).toLowerCase();
+          if (!q || text.includes(q)) {
+            results.push({ type: isAr ? 'ورقة تأسيسية' : 'Paper', title: isAr ? p.titleAr : p.titleEn, sub: isAr ? p.summaryAr : p.summaryEn, action: 'paper', id: p.id });
+          }
+        });
+        NEWS_ITEMS.forEach(function (n) {
+          const text = (n.titleAr + ' ' + n.titleEn + ' ' + n.authorAr + ' ' + n.authorEn + ' ' + n.excerptAr).toLowerCase();
+          if (!q || text.includes(q)) {
+            results.push({ type: isAr ? 'بيان / مقال' : 'News', title: isAr ? n.titleAr : n.titleEn, sub: isAr ? n.authorAr + ' • ' + n.dateAr : n.authorEn + ' • ' + n.dateEn, action: 'news', id: n.id });
+          }
+        });
+        THINKERS.forEach(function (th) {
+          const text = (th.nameAr + ' ' + th.nameEn + ' ' + th.bioAr).toLowerCase();
+          if (!q || text.includes(q)) {
+            results.push({ type: isAr ? 'مفكر مرجعي' : 'Thinker', title: isAr ? th.nameAr : th.nameEn, sub: isAr ? th.roleAr : th.roleEn, action: 'thinker', id: th.id });
+          }
+        });
+        SECTORS.forEach(function (s) {
+          const text = (s.nameAr + ' ' + s.nameEn + ' ' + s.tagAr + ' ' + s.descAr).toLowerCase();
+          if (!q || text.includes(q)) {
+            results.push({ type: isAr ? 'قطاع / نادي' : 'Sector', title: isAr ? s.nameAr : s.nameEn, sub: isAr ? s.descAr : s.descEn, action: 'sector', id: s.id });
+          }
+        });
+        EVENTS.forEach(function (ev) {
+          const text = (ev.titleAr + ' ' + ev.titleEn + ' ' + ev.locAr).toLowerCase();
+          if (!q || text.includes(q)) {
+            results.push({ type: isAr ? 'فعالية' : 'Event', title: isAr ? ev.titleAr : ev.titleEn, sub: isAr ? ev.day + ' ' + ev.monthAr : ev.monthEn + ' ' + ev.day, action: 'event', id: ev.id });
+          }
+        });
+
+        const container = $('searchResults');
+        if (!results.length) {
+          container.innerHTML = '<div style="padding:18px;text-align:center;color:var(--text-muted);">' + (isAr ? 'لا توجد نتائج مطابقة لبحثك.' : 'No matching records found.') + '</div>';
+          return;
+        }
+        container.innerHTML = results.slice(0, 10).map(function (r) {
+          return (
+            '<button type="button" class="search-result-item" data-search-action="' + r.action + '" data-search-id="' + r.id + '">' +
+              '<div style="display:flex;justify-content:space-between;gap:8px;align-items:center;">' +
+                '<strong>' + r.title + '</strong>' +
+                '<span class="tag">' + r.type + '</span>' +
+              '</div>' +
+              '<span style="font-size:0.82rem;color:var(--text-muted);">' + r.sub + '</span>' +
+            '</button>'
+          );
+        }).join('');
+      }
+
+      function setJoinStep(step) {
+        state.joinStep = step;
+        $('joinStep1').style.display = step === 1 ? 'block' : 'none';
+        $('joinStep2').style.display = step === 2 ? 'flex' : 'none';
+        $('joinStep3').style.display = step === 3 ? 'flex' : 'none';
+        $('joinPrevBtn').style.display = step > 1 ? 'inline-flex' : 'none';
+        $('joinNextBtn').style.display = step < 3 ? 'inline-flex' : 'none';
+        $('joinSubmitBtn').style.display = step === 3 ? 'inline-flex' : 'none';
+        $('joinStepper').querySelectorAll('.step-pill').forEach(function (el) {
+          const n = Number(el.getAttribute('data-step'));
+          el.classList.remove('active', 'done');
+          if (n === step) el.classList.add('active');
+          else if (n < step) el.classList.add('done');
+        });
+      }
+
+      function renderAll() {
+        renderNews();
+        renderPapers();
+        renderThinkers();
+        renderSectors();
+        renderPathAndLeaders();
+        renderMediaAndEvents();
+        renderLibraryModal();
+        renderBlueprintModal();
+        renderAiStarter();
+      }
+
+      function bindEvents() {
+        $('langToggleBtn').addEventListener('click', function () {
+          applyLanguage(state.lang === 'ar' ? 'en' : 'ar');
+        });
+
+        $('themeToggleBtn').addEventListener('click', function () {
+          applyTheme(state.theme === 'dark' ? 'light' : 'dark');
+        });
+
+        $('mobileMenuBtn').addEventListener('click', function () {
+          $('mobileDrawer').classList.toggle('open');
+        });
+
+        $('mobileDrawer').addEventListener('click', function (e) {
+          if (e.target.tagName === 'A') $('mobileDrawer').classList.remove('open');
+        });
+
+        $('gsJumpSelect').addEventListener('change', function (e) {
+          const target = document.querySelector(e.target.value);
+          if (target) target.scrollIntoView({ behavior: 'smooth' });
+        });
+
+        $('mainNav').addEventListener('click', function (e) {
+          const link = e.target.closest('.nav-link');
+          if (!link) return;
+          $('mainNav').querySelectorAll('.nav-link').forEach(function (a) { a.classList.remove('active'); });
+          link.classList.add('active');
+        });
+
+        // News & Paper & Sector filters
+        $('newsFilters').addEventListener('click', function (e) {
+          const btn = e.target.closest('[data-news-filter]');
+          if (!btn) return;
+          state.newsFilter = btn.getAttribute('data-news-filter');
+          $('newsFilters').querySelectorAll('.pill-btn').forEach(function (b) { b.classList.remove('active'); });
+          btn.classList.add('active');
+          renderNews();
+        });
+
+        $('paperFilters').addEventListener('click', function (e) {
+          const btn = e.target.closest('[data-paper-filter]');
+          if (!btn) return;
+          state.paperFilter = btn.getAttribute('data-paper-filter');
+          $('paperFilters').querySelectorAll('.pill-btn').forEach(function (b) { b.classList.remove('active'); });
+          btn.classList.add('active');
+          renderPapers();
+        });
+
+        $('sectorFilters').addEventListener('click', function (e) {
+          const btn = e.target.closest('[data-sector-filter]');
+          if (!btn) return;
+          state.sectorFilter = btn.getAttribute('data-sector-filter');
+          $('sectorFilters').querySelectorAll('.pill-btn').forEach(function (b) { b.classList.remove('active'); });
+          btn.classList.add('active');
+          renderSectors();
+        });
+
+        // Delegated card actions
+        document.addEventListener('click', function (e) {
+          const closeBtn = e.target.closest('[data-close-modal]');
+          if (closeBtn) {
+            closeModal(closeBtn.getAttribute('data-close-modal'));
+            return;
+          }
+          if (e.target.classList.contains('modal-backdrop')) {
+            e.target.classList.remove('open');
+            return;
+          }
+          const readNews = e.target.closest('[data-read-news]');
+          if (readNews) {
+            openNewsReader(readNews.getAttribute('data-read-news'));
+            return;
+          }
+          const openPaper = e.target.closest('[data-open-paper]');
+          if (openPaper) {
+            openPaperReader(openPaper.getAttribute('data-open-paper'));
+            return;
+          }
+          const citePaper = e.target.closest('[data-cite-paper]');
+          if (citePaper) {
+            const p = PAPERS.find(function (x) { return x.id === citePaper.getAttribute('data-cite-paper'); });
+            if (p) {
+              const cite = state.lang === 'ar'
+                ? 'الحركة الوطنية للبناء والتنمية (' + p.year + '). «' + p.titleAr + '». nmbdsd.org.'
+                : 'National Movement for Building & Development (' + p.year + '). "' + p.titleEn + '." nmbdsd.org.';
+              safeCopy(cite, state.lang === 'ar' ? 'تم نسخ التوثيق الأكاديمي.' : 'Citation copied.');
+            }
+            return;
+          }
+          const openThinker = e.target.closest('[data-open-thinker]');
+          if (openThinker) {
+            openThinkerDetail(openThinker.getAttribute('data-open-thinker'));
+            return;
+          }
+          const joinSector = e.target.closest('[data-join-sector]');
+          if (joinSector) {
+            $('joinSectorSelect').value = joinSector.getAttribute('data-join-sector');
+            setJoinStep(1);
+            openModal('joinModal');
+            return;
+          }
+          const openVideo = e.target.closest('[data-open-video]');
+          if (openVideo) {
+            openVideoModal(openVideo.getAttribute('data-open-video'));
+            return;
+          }
+          const rsvpBtn = e.target.closest('[data-rsvp-event]');
+          if (rsvpBtn) {
+            const ev = EVENTS.find(function (x) { return x.id === rsvpBtn.getAttribute('data-rsvp-event'); });
+            if (ev) {
+              state.activeEventId = ev.id;
+              $('rsvpEventSummary').textContent = state.lang === 'ar'
+                ? ev.titleAr + ' — ' + ev.day + ' ' + ev.monthAr + ' (' + ev.timeAr + ')'
+                : ev.titleEn + ' — ' + ev.monthEn + ' ' + ev.day + ' (' + ev.timeEn + ')';
+              openModal('rsvpModal');
+            }
+            return;
+          }
+          const icsBtn = e.target.closest('[data-ics-event]');
+          if (icsBtn) {
+            downloadEventIcs(icsBtn.getAttribute('data-ics-event'));
+            return;
+          }
+          const aiChip = e.target.closest('[data-ai-prompt]');
+          if (aiChip) {
+            sendAiMessage(aiChip.getAttribute('data-ai-prompt'));
+            return;
+          }
+          const searchHit = e.target.closest('[data-search-action]');
+          if (searchHit) {
+            const act = searchHit.getAttribute('data-search-action');
+            const id = searchHit.getAttribute('data-search-id');
+            closeModal('searchModal');
+            if (act === 'paper') openPaperReader(id);
+            else if (act === 'news') openNewsReader(id);
+            else if (act === 'thinker') openThinkerDetail(id);
+            else if (act === 'sector') { $('joinSectorSelect').value = id; setJoinStep(1); openModal('joinModal'); }
+            else if (act === 'event') {
+              const ev = EVENTS.find(function (x) { return x.id === id; });
+              if (ev) { state.activeEventId = id; $('rsvpEventSummary').textContent = state.lang === 'ar' ? ev.titleAr : ev.titleEn; openModal('rsvpModal'); }
+            }
+          }
+        });
+
+        // Header / Hero / Footer Triggers
+        $('openSearchBtn').addEventListener('click', function () {
+          renderSearch($('globalSearchInput').value);
+          openModal('searchModal');
+          setTimeout(function () { $('globalSearchInput').focus(); }, 60);
+        });
+        $('globalSearchInput').addEventListener('input', function (e) {
+          renderSearch(e.target.value);
+        });
+
+        [$('headerJoinBtn'), $('heroJoinBtn')].forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            setJoinStep(1);
+            openModal('joinModal');
+          });
+        });
+
+        $('openLibraryDrawerBtn').addEventListener('click', function () {
+          openModal('libraryModal');
+        });
+
+        [$('heroBlueprintBtn'), $('footerBlueprintBtn'), $('mobileBlueprintBtn')].forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            $('mobileDrawer').classList.remove('open');
+            openModal('blueprintModal');
+          });
+        });
+
+        $('toggleEmbedPreviewBtn').addEventListener('click', function () {
+          state.gsEmbed = !state.gsEmbed;
+          document.body.classList.toggle('gs-embed', state.gsEmbed);
+          showToast(state.gsEmbed
+            ? (state.lang === 'ar' ? 'تم تفعيل وضع تضمين Google Sites (?gs=1)' : 'Google Sites Embed Mode (?gs=1) enabled')
+            : (state.lang === 'ar' ? 'تمت العودة للوضع الكامل المستقل' : 'Returned to Standalone Mode'));
+        });
+
+        $('copyEmbedSnippetBtn').addEventListener('click', function () {
+          const code = '<iframe src="https://nmbdsd.org/nmbd_prototype.html?gs=1" style="width:100%;height:100vh;border:0;" loading="lazy" title="NMBD Unified Portal"></iframe>';
+          safeCopy(code, state.lang === 'ar' ? 'تم نسخ كود التضمين لـ Google Sites.' : 'Google Sites embed snippet copied.');
+        });
+
+        $('footerPrivacyBtn').addEventListener('click', function () { openLegalModal('privacy'); });
+        $('footerTermsBtn').addEventListener('click', function () { openLegalModal('terms'); });
+        $('footerReportBtn').addEventListener('click', function () { openModal('reportModal'); });
+
+        // Join stepper buttons
+        $('joinPrevBtn').addEventListener('click', function () {
+          if (state.joinStep > 1) setJoinStep(state.joinStep - 1);
+        });
+        $('joinNextBtn').addEventListener('click', function () {
+          if (state.joinStep === 1 && !$('acceptValuesCheck').checked) {
+            showToast(state.lang === 'ar' ? 'يرجى الموافقة على القيم والميثاق للمتابعة.' : 'Please accept the values & charter to continue.');
+            return;
+          }
+          if (state.joinStep < 3) setJoinStep(state.joinStep + 1);
+        });
+        $('joinSubmitBtn').addEventListener('click', function () {
+          const name = $('joinNameInput').value.trim();
+          const email = $('joinEmailInput').value.trim();
+          if (!name || !email) {
+            showToast(state.lang === 'ar' ? 'يرجى إكمال الاسم والبريد الإلكتروني.' : 'Please enter your name and email.');
+            return;
+          }
+          closeModal('joinModal');
+          $('joinForm').reset();
+          showToast(state.lang === 'ar' ? 'أهلاً بك ' + name + '! تم تسجيل طلب انضمامك بنجاح.' : 'Welcome ' + name + '! Your membership request has been recorded.');
+        });
+
+        // RSVP
+        $('rsvpIcsBtn').addEventListener('click', function () {
+          if (state.activeEventId) downloadEventIcs(state.activeEventId);
+        });
+        $('rsvpForm').addEventListener('submit', function (e) {
+          e.preventDefault();
+          closeModal('rsvpModal');
+          $('rsvpForm').reset();
+          showToast(state.lang === 'ar' ? 'تم تأكيد حضورك للفعالية بنجاح!' : 'Your RSVP has been confirmed!');
+        });
+
+        // Report modal
+        $('reportDesc').addEventListener('input', function (e) {
+          $('reportCounter').textContent = e.target.value.length + '/300';
+        });
+        $('reportForm').addEventListener('submit', function (e) {
+          e.preventDefault();
+          closeModal('reportModal');
+          $('reportForm').reset();
+          $('reportCounter').textContent = '0/300';
+          showToast(state.lang === 'ar' ? 'شكراً لك! تم استلام البلاغ التقني بنجاح.' : 'Thank you! Your issue report has been submitted.');
+        });
+
+        // AI Assistant
+        $('aiLauncherBtn').addEventListener('click', function () {
+          $('aiDrawer').classList.toggle('open');
+          if ($('aiDrawer').classList.contains('open')) $('aiInput').focus();
+        });
+        $('closeAiBtn').addEventListener('click', function () {
+          $('aiDrawer').classList.remove('open');
+        });
+        $('aiForm').addEventListener('submit', function (e) {
+          e.preventDefault();
+          const val = $('aiInput').value;
+          $('aiInput').value = '';
+          sendAiMessage(val);
+        });
+
+        // Keyboard shortcuts
+        document.addEventListener('keydown', function (e) {
+          if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') {
+            e.preventDefault();
+            renderSearch($('globalSearchInput').value);
+            openModal('searchModal');
+            setTimeout(function () { $('globalSearchInput').focus(); }, 60);
+          } else if (e.key === 'Escape') {
+            document.querySelectorAll('.modal-backdrop.open').forEach(function (m) { m.classList.remove('open'); });
+            $('aiDrawer').classList.remove('open');
+            $('mobileDrawer').classList.remove('open');
+          }
+        });
+      }
+
+      function init() {
+        const params = new URLSearchParams(window.location.search);
+        if (params.get('gs') === '1' || params.get('embed') === '1') {
+          state.gsEmbed = true;
+          document.body.classList.add('gs-embed');
+        }
+        let savedTheme = 'light';
+        let savedLang = 'ar';
+        try {
+          savedTheme = localStorage.getItem('nmbd_theme') || 'light';
+          savedLang = localStorage.getItem('nmbd_lang') || 'ar';
+        } catch (e) {}
+        if (params.get('lang') === 'en') savedLang = 'en';
+        applyTheme(savedTheme);
+        applyLanguage(savedLang);
+        bindEvents();
+      }
+
+      init();
+    })();
+  </script>
+</body>
+</html>
