@@ -3,7 +3,28 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="الحركة الوطنية للبناء والتنمية (nmbdsd.org) — البوابة الموحدة: المجتمع أولاً، الأوراق التأسيسية، الأخبار والبيانات، مفكرو الحركة، القطاعات والأندية، والمكتبة الرقمية." />
+  <meta name="theme-color" content="#0F172A" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="NMBD" />
+  <meta name="msapplication-TileColor" content="#0F172A" />
+  <link rel="manifest" href="manifest.json" />
+  <link rel="apple-touch-icon" href="logo.png" />
+  <meta name="robots" content="index, follow" />
+  <meta name="language" content="ar" />
+  <link rel="canonical" href="https://fadil369.github.io/NMBD/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://fadil369.github.io/NMBD/" />
+  <meta property="og:title" content="الحركة الوطنية للبناء والتنمية | NMBD" />
+  <meta property="og:description" content="البوابة الرسمية الموحدة للحركة الوطنية للبناء والتنمية (السودان). المجتمع أولاً، الأوراق التأسيسية، الأخبار والبيانات، مفكرو الحركة، القطاعات، والمكتبة الرقمية." />
+  <meta property="og:image" content="https://fadil369.github.io/NMBD/logo.png" />
+  <meta property="og:site_name" content="NMBD" />
+  <meta property="og:locale" content="ar_SA" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@NMBD" />
+  <meta name="twitter:title" content="الحركة الوطنية للبناء والتنمية | NMBD" />
+  <meta name="twitter:description" content="البوابة الرسمية الموحدة للحركة الوطنية للبناء والتنمية (السودان)." />
+  <meta name="twitter:image" content="https://fadil369.github.io/NMBD/logo.png" />
   <title>الحركة الوطنية للبناء والتنمية | المجتمع أولاً — nmbdsd.org</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -1287,6 +1308,37 @@
 
   <link rel="icon" type="image/png" href="./logo.png">
   <meta property="og:image" content="./logo.png">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "الحركة الوطنية للبناء والتنمية",
+    "alternateName": "NMBD",
+    "url": "https://fadil369.github.io/NMBD/",
+    "logo": "https://fadil369.github.io/NMBD/logo.png",
+    "description": "البوابة الرسمية الموحدة للحركة الوطنية للبناء والتنمية (السودان). المجتمع أولاً، الأوراق التأسيسية، الأخبار والبيانات، مفكرو الحركة، القطاعات، والمكتبة الرقمية.",
+    "address": { "@type": "PostalAddress", "addressCountry": "SD" },
+    "sameAs": [
+      "https://t.me/nationalmovementbooks",
+      "https://fadil369.github.io/Sudan",
+      "https://fadil369.github.io/books",
+      "https://sites.google.com/view/sudan369"
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "NMBD — الحركة الوطنية للبناء والتنمية",
+    "url": "https://fadil369.github.io/NMBD/",
+    "potentialAction": {
+      "@type": "SearchAction",
+      "target": "https://fadil369.github.io/NMBD/#search?q={search_string}",
+      "query-input": "required name=search_string"
+    }
+  }
+  </script>
 </head>
 <body>
   <a href="#main-content" class="skip-link" id="skipLink">تجاوز إلى المحتوى الرئيسي</a>
@@ -1549,6 +1601,51 @@
       </div>
     </section>
   </main>
+
+  <!-- Newsletter Signup & Membership Card Generator -->
+  <section class="section" id="join">
+    <div class="container">
+      <div class="section-head" style="margin-bottom: 32px;">
+        <div style="display:flex; align-items:center; justify-content:space-between; gap:16px;">
+          <div>
+            <span class="section-eyebrow" data-i18n="joinEyebrow">انضم إلى الحركة</span>
+            <h2 class="section-title" data-i18n="joinTitle">انضم إلى الحركة الوطنية</h2>
+            <p class="section-subtitle" data-i18n="joinSub">سجل بريدك ليصلك أحدث الأخبار، والبيانات، والأوراق التأسيسية أولاً بأول. واستخرج بطاقة عضويتك الرقمية فوراً.</p>
+          </div>
+        </div>
+      </div>
+      <div class="grid-2" style="gap:24px;">
+        <!-- Newsletter card -->
+        <div class="card" style="padding:28px;">
+          <h3 style="margin:0 0 16px 0; font-size:1.15rem;" data-i18n="newsletterTitle">النشرة البريدية</h3>
+          <form id="newsletterForm" style="display:flex; flex-direction:column; gap:12px;">
+            <label style="font-size:0.9rem; font-weight:600;" data-i18n="newsletterEmailLabel">بريدك الإلكتروني</label>
+            <input type="email" id="newsletterEmail" required placeholder="example@email.com" style="padding:10px 14px; border:1px solid var(--border); border-radius:var(--radius-md); background:var(--surface); color:var(--text); font-size:0.95rem;" />
+            <button type="submit" class="btn-primary" data-i18n="newsletterBtn">اشتراك</button>
+            <p id="newsletterMsg" style="margin:0; font-size:0.85rem; color:var(--text-muted); min-height:1.2em;"></p>
+          </form>
+        </div>
+        <!-- Membership card generator -->
+        <div class="card" style="padding:28px;">
+          <h3 style="margin:0 0 16px 0; font-size:1.15rem;" data-i18n="memberCardTitle">بطاقة العضوية الرقمية</h3>
+          <form id="memberCardForm" style="display:flex; flex-direction:column; gap:10px;">
+            <label style="font-size:0.9rem; font-weight:600;" data-i18n="memberNameLabel">الاسم الكامل</label>
+            <input type="text" id="memberName" required placeholder="محمد أحمد علي" style="padding:10px 14px; border:1px solid var(--border); border-radius:var(--radius-md); background:var(--surface); color:var(--text); font-size:0.95rem;" />
+            <label style="font-size:0.9rem; font-weight:600;" data-i18n="memberRoleLabel">الصفة / التخصص</label>
+            <input type="text" id="memberRole" placeholder="مؤسس، باحث، متطوع..." style="padding:10px 14px; border:1px solid var(--border); border-radius:var(--radius-md); background:var(--surface); color:var(--text); font-size:0.95rem;" />
+            <button type="button" id="generateCardBtn" class="btn-primary" data-i18n="memberCardBtn">استخرج البطاقة</button>
+            <p id="memberCardMsg" style="margin:0; font-size:0.85rem; color:var(--text-muted); min-height:1.2em;"></p>
+            <div id="memberCardPreview" style="margin-top:16px; padding:16px; border:2px solid var(--border); border-radius:var(--radius-md); background:var(--surface-2); display:none; text-align:center;">
+              <div style="font-size:0.8rem; font-weight:700; letter-spacing:2px; text-transform:uppercase; color:var(--text-muted); margin-bottom:8px;">NMBD — Digital Member Card</div>
+              <div id="cardName" style="font-size:1.3rem; font-weight:800; margin-bottom:4px;"></div>
+              <div id="cardRole" style="font-size:0.9rem; color:var(--text-muted);"></div>
+              <div style="margin-top:12px; font-size:0.75rem; color:var(--text-muted);">الحركة الوطنية للبناء والتنمية — nmbd-sudan</div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
 
   <!-- Institutional Footer -->
   <footer class="site-footer">
@@ -1896,6 +1993,16 @@
           btnReport: 'الإبلاغ عن مشكلة تقنية',
           copyright: '© 2026 الحركة الوطنية للبناء والتنمية — جميع الحقوق محفوظة.',
           footerCompliance: 'WCAG 2.1 AA • ثنائي اللغة AR/EN • جاهز لتضمين Google Sites (?gs=1)',
+          joinEyebrow: 'انضم إلى الحركة',
+          joinTitle: 'انضم إلى الحركة الوطنية',
+          joinSub: 'سجل بريدك ليصلك أحدث الأخبار، والبيانات، والأوراق التأسيسية أولاً بأول. واستخرج بطاقة عضويتك الرقمية فوراً.',
+          newsletterTitle: 'النشرة البريدية',
+          newsletterEmailLabel: 'بريدك الإلكتروني',
+          newsletterBtn: 'اشتراك',
+          memberCardTitle: 'بطاقة العضوية الرقمية',
+          memberNameLabel: 'الاسم الكامل',
+          memberRoleLabel: 'الصفة / التخصص',
+          memberCardBtn: 'استخرج البطاقة',
           aiLauncher: 'مساعد الحركة الذكي',
           aiTitle: 'مساعد الحركة الذكي (RAG)',
           aiSend: 'إرسال',
@@ -2013,6 +2120,16 @@
           btnReport: 'Report a Problem',
           copyright: '© 2026 National Movement for Building & Development — All rights reserved.',
           footerCompliance: 'WCAG 2.1 AA • Bilingual AR/EN • Google Sites Embed Ready (?gs=1)',
+          joinEyebrow: 'Join the movement',
+          joinTitle: 'Join the National Movement',
+          joinSub: 'Register your email to receive the latest news, statements, and foundational papers first-hand. Generate your digital membership card instantly.',
+          newsletterTitle: 'Newsletter',
+          newsletterEmailLabel: 'Your email',
+          newsletterBtn: 'Subscribe',
+          memberCardTitle: 'Digital Membership Card',
+          memberNameLabel: 'Full name',
+          memberRoleLabel: 'Role / Specialty',
+          memberCardBtn: 'Generate card',
           aiLauncher: 'Movement AI Assistant',
           aiTitle: 'Grounded Movement Assistant (RAG)',
           aiSend: 'Send',
@@ -3361,6 +3478,41 @@
           showToast(state.lang === 'ar' ? 'شكراً لك! تم استلام البلاغ التقني بنجاح.' : 'Thank you! Your issue report has been submitted.');
         });
 
+        // Newsletter signup
+        $('newsletterForm').addEventListener('submit', function (e) {
+          e.preventDefault();
+          const email = $('newsletterEmail').value.trim();
+          if (!email) return;
+          try {
+            const list = JSON.parse(localStorage.getItem('nmbd_newsletter') || '[]');
+            if (!list.includes(email)) {
+              list.push(email);
+              localStorage.setItem('nmbd_newsletter', JSON.stringify(list));
+            }
+          } catch (err) {}
+          $('newsletterForm').reset();
+          $('newsletterMsg').textContent = state.lang === 'ar'
+            ? 'شكراً! تم تسجيل بريدك في قائمة النشرة البريدية.'
+            : 'Thanks! Your email has been added to the newsletter list.';
+          setTimeout(function () { $('newsletterMsg').textContent = ''; }, 5000);
+        });
+
+        // Membership card generator
+        $('generateCardBtn').addEventListener('click', function () {
+          const name = $('memberName').value.trim();
+          const role = $('memberRole').value.trim();
+          if (!name) {
+            showToast(state.lang === 'ar' ? 'يرجى إدخال الاسم الكامل.' : 'Please enter your full name.');
+            return;
+          }
+          $('cardName').textContent = name;
+          $('cardRole').textContent = role || state.lang === 'ar' ? 'عضو في الحركة الوطنية' : 'Member, National Movement';
+          const preview = $('memberCardPreview');
+          preview.style.display = 'block';
+          preview.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+          showToast(state.lang === 'ar' ? 'تم استخراج بطاقة العضوية الرقمية.' : 'Digital membership card generated.');
+        });
+
         // AI Assistant
         $('aiLauncherBtn').addEventListener('click', function () {
           $('aiDrawer').classList.toggle('open');
@@ -3411,6 +3563,21 @@
 
       init();
     })();
+
+    // Service Worker registration (PWA)
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', function () {
+        navigator.serviceWorker.register('/NMBD/sw.js')
+          .then(function (reg) {
+            console.log('NMBD SW registered:', reg.scope);
+          })
+          .catch(function (err) {
+            console.log('NMBD SW registration failed:', err);
+          });
+      });
+    }
+
   </script>
+  <link rel="sitemap" type="application/xml" href="/NMBD/sitemap.xml" />
 </body>
 </html>
