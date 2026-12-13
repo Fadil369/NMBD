@@ -3,11 +3,32 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="الحركة الوطنية للبناء والتنمية (nmbdsd.org) — البوابة الموحدة: المجتمع أولاً، الأوراق التأسيسية، الأخبار والبيانات، مفكرو الحركة، القطاعات والأندية، والمكتبة الرقمية." />
+  <meta name="theme-color" content="#0F172A" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="NMBD" />
+  <meta name="msapplication-TileColor" content="#0F172A" />
+  <link rel="manifest" href="manifest.json" />
+  <link rel="apple-touch-icon" href="logo.png" />
+  <meta name="robots" content="index, follow" />
+  <meta name="language" content="ar" />
+  <link rel="canonical" href="https://fadil369.github.io/NMBD/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://fadil369.github.io/NMBD/" />
+  <meta property="og:title" content="الحركة الوطنية للبناء والتنمية | NMBD" />
+  <meta property="og:description" content="البوابة الرسمية الموحدة للحركة الوطنية للبناء والتنمية (السودان). المجتمع أولاً، الأوراق التأسيسية، الأخبار والبيانات، مفكرو الحركة، القطاعات، والمكتبة الرقمية." />
+  <meta property="og:image" content="https://fadil369.github.io/NMBD/logo.png" />
+  <meta property="og:site_name" content="NMBD" />
+  <meta property="og:locale" content="ar_SA" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@NMBD" />
+  <meta name="twitter:title" content="الحركة الوطنية للبناء والتنمية | NMBD" />
+  <meta name="twitter:description" content="البوابة الرسمية الموحدة للحركة الوطنية للبناء والتنمية (السودان)." />
+  <meta name="twitter:image" content="https://fadil369.github.io/NMBD/logo.png" />
   <title>الحركة الوطنية للبناء والتنمية | المجتمع أولاً — nmbdsd.org</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Inter:wght@400;500;600;700&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Inter:wght@400;500;600;700&family=Noto+Sans+Ethiopic:wght@400;500;600;700&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet" />
   <style>
     :root {
       --navy: #0F172A;
@@ -22,7 +43,7 @@
       --surface: #FFFFFF;
       --surface-2: #F1F5F9;
       --text: #0F172A;
-      --text-muted: #475569;
+      --text-muted: #334155;
       --border: #CBD5E1;
       --accent: #0F766E;
       --accent-hover: #115E59;
@@ -40,6 +61,7 @@
       --radius-lg: 20px;
       --font-ar: 'Cairo', 'Tajawal', system-ui, -apple-system, 'Segoe UI', sans-serif;
       --font-en: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+      --font-am: 'Noto Sans Ethiopic', 'Inter', system-ui, -apple-system, sans-serif;
       --header-h: 72px;
     }
 
@@ -71,6 +93,8 @@
     html {
       scroll-behavior: smooth;
       scroll-padding-top: calc(var(--header-h) + 20px);
+      overflow-x: clip;
+      max-width: 100%;
     }
 
     body {
@@ -80,12 +104,17 @@
       font-family: var(--font-ar);
       line-height: 1.7;
       -webkit-font-smoothing: antialiased;
-      overflow-x: hidden;
+      overflow-x: clip;
+      max-width: 100%;
       transition: background-color 0.2s ease, color 0.2s ease;
     }
 
     html[dir="ltr"] body {
       font-family: var(--font-en);
+    }
+
+    html[lang="am"] body {
+      font-family: var(--font-am);
     }
 
     a {
@@ -147,17 +176,20 @@
 
     .header-inner {
       height: 100%;
+      min-width: 0;
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 12px;
+      gap: 10px;
     }
 
     .brand {
       display: inline-flex;
       align-items: center;
       gap: 10px;
-      flex-shrink: 0;
+      min-width: 0;
+      max-width: 100%;
+      flex-shrink: 1;
     }
 
     .brand-logo {
@@ -175,18 +207,27 @@
       display: flex;
       flex-direction: column;
       line-height: 1.2;
+      min-width: 0;
+      overflow: hidden;
     }
 
     .brand-title {
-      font-size: 0.98rem;
+      font-size: 0.95rem;
       font-weight: 800;
       color: var(--text);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      max-width: 240px;
     }
 
     .brand-slogan {
       font-size: 0.74rem;
       font-weight: 700;
       color: var(--accent);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
     }
 
     [data-theme="dark"] .brand-slogan {
@@ -200,7 +241,9 @@
     .main-nav {
       display: flex;
       align-items: center;
-      gap: 4px;
+      gap: 2px;
+      min-width: 0;
+      overflow: hidden;
     }
 
     body.gs-embed .main-nav {
@@ -208,9 +251,9 @@
     }
 
     .nav-link {
-      padding: 7px 11px;
+      padding: 7px 9px;
       border-radius: var(--radius-sm);
-      font-size: 0.88rem;
+      font-size: 0.84rem;
       font-weight: 600;
       color: var(--text-muted);
       transition: background-color 0.15s ease, color 0.15s ease;
@@ -268,6 +311,50 @@
       border-color: var(--accent);
       background: var(--accent-soft);
       color: var(--accent-soft-text);
+    }
+
+    .lang-switch {
+      display: inline-flex;
+      align-items: center;
+      gap: 2px;
+      padding: 2px;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      background: var(--surface-2);
+      flex-shrink: 0;
+    }
+
+    .lang-pill {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 32px;
+      min-width: 30px;
+      padding: 0 7px;
+      border: 0;
+      border-radius: 6px;
+      background: transparent;
+      color: var(--text);
+      font-size: 0.78rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: background-color 0.15s ease, color 0.15s ease;
+    }
+
+    .lang-pill:hover {
+      background: var(--accent-soft);
+      color: var(--accent-soft-text);
+    }
+
+    .lang-pill.active,
+    .lang-pill[aria-pressed="true"] {
+      background: var(--accent);
+      color: var(--accent-text);
+    }
+
+    .bridge-url {
+      overflow-wrap: anywhere;
+      word-break: break-word;
     }
 
     .kbd-hint {
@@ -1242,7 +1329,13 @@
     }
 
     /* Responsive */
-    @media (max-width: 1024px) {
+    @media (max-width: 1420px) {
+      .main-nav .ext-link {
+        display: none;
+      }
+    }
+
+    @media (max-width: 1120px) {
       .main-nav {
         display: none;
       }
@@ -1270,11 +1363,39 @@
       .grid-3, .grid-2, .grid-4, .footer-grid {
         grid-template-columns: 1fr;
       }
-      .kbd-hint, .brand-slogan {
+      .container {
+        padding-inline: 14px;
+      }
+      .header-inner {
+        gap: 6px;
+      }
+      .brand {
+        gap: 7px;
+      }
+      .brand-logo {
+        width: 32px;
+        height: 32px;
+      }
+      .brand-title {
+        max-width: 115px;
+        font-size: 0.8rem;
+      }
+      .kbd-hint, .brand-slogan, #headerJoinBtn {
         display: none;
       }
-      .header-actions .btn-join-label {
-        display: none;
+      .header-actions {
+        gap: 4px;
+      }
+      .icon-btn {
+        height: 34px;
+        min-width: 34px;
+        padding: 0 7px;
+      }
+      .lang-pill {
+        min-height: 28px;
+        min-width: 26px;
+        padding: 0 5px;
+        font-size: 0.72rem;
       }
     }
 
@@ -1287,6 +1408,37 @@
 
   <link rel="icon" type="image/png" href="./logo.png">
   <meta property="og:image" content="./logo.png">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "الحركة الوطنية للبناء والتنمية",
+    "alternateName": "NMBD",
+    "url": "https://fadil369.github.io/NMBD/",
+    "logo": "https://fadil369.github.io/NMBD/logo.png",
+    "description": "البوابة الرسمية الموحدة للحركة الوطنية للبناء والتنمية (السودان). المجتمع أولاً، الأوراق التأسيسية، الأخبار والبيانات، مفكرو الحركة، القطاعات، والمكتبة الرقمية.",
+    "address": { "@type": "PostalAddress", "addressCountry": "SD" },
+    "sameAs": [
+      "https://t.me/nationalmovementbooks",
+      "https://fadil369.github.io/sudan/",
+      "https://fadil369.github.io/books",
+      "https://sites.google.com/view/sudan369"
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "NMBD — الحركة الوطنية للبناء والتنمية",
+    "url": "https://fadil369.github.io/NMBD/",
+    "potentialAction": {
+      "@type": "SearchAction",
+      "target": "https://fadil369.github.io/NMBD/#search?q={search_string}",
+      "query-input": "required name=search_string"
+    }
+  }
+  </script>
 </head>
 <body>
   <a href="#main-content" class="skip-link" id="skipLink">تجاوز إلى المحتوى الرئيسي</a>
@@ -1315,6 +1467,8 @@
         <a href="#sectors" class="nav-link" data-nav="sectors" data-i18n="navSectors">القطاعات والأندية</a>
         <a href="#path" class="nav-link" data-nav="path" data-i18n="navPath">الطريق والقيادة</a>
         <a href="#media" class="nav-link" data-nav="media" data-i18n="navMedia">الوثائقيات والأحداث</a>
+        <a href="https://fadil369.github.io/sudan/" target="_blank" rel="noopener noreferrer" class="nav-link ext-link" data-i18n="linkSudan">بوابة السودان الرقمي والسيادي</a>
+        <a href="https://fadil369.github.io/books" target="_blank" rel="noopener noreferrer" class="nav-link ext-link" data-i18n="linkBooks">مكتبة الكتب والمؤلفات الرقمية</a>
       </nav>
 
       <select class="gs-jump-select" id="gsJumpSelect" aria-label="الانتقال السريع للأقسام">
@@ -1332,7 +1486,11 @@
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
           <span class="kbd-hint">Ctrl+K</span>
         </button>
-        <button type="button" class="icon-btn" id="langToggleBtn" aria-label="تبديل اللغة">EN</button>
+        <div class="lang-switch" id="langSwitch" role="group" aria-label="اختيار اللغة">
+          <button type="button" class="lang-pill active" id="langArBtn" data-set-lang="ar" aria-pressed="true" aria-label="العربية">عربي</button>
+          <button type="button" class="lang-pill" id="langEnBtn" data-set-lang="en" aria-pressed="false" aria-label="English">EN</button>
+          <button type="button" class="lang-pill" id="langAmBtn" data-set-lang="am" aria-pressed="false" aria-label="አማርኛ">አማ</button>
+        </div>
         <button type="button" class="icon-btn" id="themeToggleBtn" aria-label="تبديل الوضع الليلي والنهاري">
           <svg id="themeIcon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
         </button>
@@ -1354,6 +1512,8 @@
     <a href="#sectors" class="nav-link" data-i18n="navSectors">القطاعات والأندية</a>
     <a href="#path" class="nav-link" data-i18n="navPath">الطريق والقيادة</a>
     <a href="#media" class="nav-link" data-i18n="navMedia">الوثائقيات والأحداث</a>
+    <a href="https://fadil369.github.io/sudan/" target="_blank" rel="noopener noreferrer" class="nav-link ext-link" data-i18n="linkSudan">بوابة السودان الرقمي والسيادي</a>
+    <a href="https://fadil369.github.io/books" target="_blank" rel="noopener noreferrer" class="nav-link ext-link" data-i18n="linkBooks">مكتبة الكتب والمؤلفات الرقمية</a>
     <button type="button" class="btn btn-outline btn-sm" id="mobileBlueprintBtn" data-i18n="btnBlueprint">المخطط المعماري</button>
   </div>
 
@@ -1420,6 +1580,33 @@
       </div>
     </section>
 
+    <!-- Nile AI — Sovereign Data Center (IMF-funded) -->
+    <section class="section section-alt" id="nile-ai">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-eyebrow" data-i18n="nileEyebrow">المركز السيادي للبيانات • ممول من صندوق النقد الدولي</span>
+            <h2 class="section-title" data-i18n="nileTitle">نيل إيه آي — المركز السيادي للبيانات</h2>
+            <p class="section-subtitle" data-i18n="nileSub">أول مركز بيانات سيادي سوداني، يُبنى على بنية تحتية رقمية وطنية مستقلة، بمال من صندوق النقد الدولي، لخدمة الدولة الرقمية والسيادة البياناتية والاقتصاد التشاركي.</p>
+          </div>
+        </div>
+        <div class="grid-2" id="nileGrid">
+          <article class="card">
+            <h3 class="card-title" data-i18n="nileCard1Title">البنية السيادية المستقلة</h3>
+            <p class="card-excerpt" data-i18n="nileCard1Desc">خوادم وتخزين ومعالجة داخل السودان تحت إشراف وطني كامل، دون تبعية خارجية للبيانات أو البنية التحتية، مع تشفير من طرف إلى طرف وحماية فنية ضد الاختراق.</p>
+          </article>
+          <article class="card">
+            <h3 class="card-title" data-i18n="nileCard2Title">التمويل السيادي — صندوق النقد الدولي</h3>
+            <p class="card-excerpt" data-i18n="nileCard2Desc">ممول من صندوق النقد الدولي (https://www.imf.org) ضمن برنامج دعم البنية الرقمية والسيادة السيادية للسودان.</p>
+          </article>
+        </div>
+        <div style="margin-top: 26px; display: flex; gap: 12px; justify-content: center; flex-wrap: wrap;">
+          <a href="https://www.imf.org" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm" data-i18n="nileBtnImf">صندوق النقد الدولي (IMF)</a>
+          <a href="https://fadil369.github.io/sudan/" target="_blank" rel="noopener noreferrer" class="btn btn-gold btn-sm" data-i18n="nileBtnSudan">زيارة بوابة السودان الرقمي والسيادي</a>
+        </div>
+      </div>
+    </section>
+
     <!-- Newsroom & Statements -->
     <section class="section" id="newsroom">
       <div class="container">
@@ -1429,10 +1616,10 @@
             <h2 class="section-title" data-i18n="newsTitle">البيانات الرسمية ومقالات الرأي</h2>
             <p class="section-subtitle" data-i18n="newsSub">أرشيف موحد بتواريخ نشر دقيقة ومقتطفات أصيلة لبيانات الأمانة العامة واللجنة السياسية ومقالات كوادر الحركة.</p>
           </div>
-          <div class="filter-bar" id="newsFilters" role="tablist" aria-label="تصفية الأخبار">
-            <button type="button" class="pill-btn active" data-news-filter="all" data-i18n="filterAll">الكل (8)</button>
-            <button type="button" class="pill-btn" data-news-filter="statement" data-i18n="filterStatements">البيانات الرسمية (3)</button>
-            <button type="button" class="pill-btn" data-news-filter="article" data-i18n="filterArticles">مقالات الرأي (5)</button>
+          <div class="filter-bar" id="newsFilters" role="group" aria-label="تصفية الأخبار">
+            <button type="button" class="pill-btn active" aria-pressed="true" data-news-filter="all" data-i18n="filterAll">الكل (8)</button>
+            <button type="button" class="pill-btn" aria-pressed="false" data-news-filter="statement" data-i18n="filterStatements">البيانات الرسمية (3)</button>
+            <button type="button" class="pill-btn" aria-pressed="false" data-news-filter="article" data-i18n="filterArticles">مقالات الرأي (5)</button>
           </div>
         </div>
         <div class="grid-3" id="newsGrid"></div>
@@ -1448,12 +1635,12 @@
             <h2 class="section-title" data-i18n="papersTitle">مكتبة الأوراق الفكرية والسياسية</h2>
             <p class="section-subtitle" data-i18n="papersSub">قراءة تفاعلية، نسخ التوثيق الأكاديمي بنقرة واحدة، وتصدير فوري بصيغة نصية أو للطباعة لجميع الوثائق الست.</p>
           </div>
-          <div class="filter-bar" id="paperFilters" role="tablist" aria-label="تصفية الأوراق">
-            <button type="button" class="pill-btn active" data-paper-filter="all" data-i18n="filterAllPapers">الكل (6)</button>
-            <button type="button" class="pill-btn" data-paper-filter="foundational" data-i18n="catFoundational">تأسيسية</button>
-            <button type="button" class="pill-btn" data-paper-filter="state" data-i18n="catState">بناء الدولة</button>
-            <button type="button" class="pill-btn" data-paper-filter="economy" data-i18n="catEconomy">الاقتصاد</button>
-            <button type="button" class="pill-btn" data-paper-filter="society" data-i18n="catSociety">المجتمع</button>
+          <div class="filter-bar" id="paperFilters" role="group" aria-label="تصفية الأوراق">
+            <button type="button" class="pill-btn active" aria-pressed="true" data-paper-filter="all" data-i18n="filterAllPapers">الكل (6)</button>
+            <button type="button" class="pill-btn" aria-pressed="false" data-paper-filter="foundational" data-i18n="catFoundational">تأسيسية</button>
+            <button type="button" class="pill-btn" aria-pressed="false" data-paper-filter="state" data-i18n="catState">بناء الدولة</button>
+            <button type="button" class="pill-btn" aria-pressed="false" data-paper-filter="economy" data-i18n="catEconomy">الاقتصاد</button>
+            <button type="button" class="pill-btn" aria-pressed="false" data-paper-filter="society" data-i18n="catSociety">المجتمع</button>
           </div>
         </div>
         <div class="grid-3" id="papersGrid"></div>
@@ -1496,11 +1683,11 @@
             <h2 class="section-title" data-i18n="sectorsTitle">القطاعات والأندية التخصصية (14)</h2>
             <p class="section-subtitle" data-i18n="sectorsSub">تنتظم عضوية الحركة في أربعة عشر نادياً وأمانة تخصصية لربط الكفاءات السودانية بالبرامج الميدانية والبحثية.</p>
           </div>
-          <div class="filter-bar" id="sectorFilters">
-            <button type="button" class="pill-btn active" data-sector-filter="all" data-i18n="filterAllSectors">الكل (14)</button>
-            <button type="button" class="pill-btn" data-sector-filter="tech" data-i18n="secTech">التقنية والإبداع</button>
-            <button type="button" class="pill-btn" data-sector-filter="econ" data-i18n="secEcon">الاقتصاد والتنظيم</button>
-            <button type="button" class="pill-btn" data-sector-filter="civic" data-i18n="secCivic">المجتمع والعدالة</button>
+          <div class="filter-bar" id="sectorFilters" role="group" aria-label="تصفية القطاعات">
+            <button type="button" class="pill-btn active" aria-pressed="true" data-sector-filter="all" data-i18n="filterAllSectors">الكل (14)</button>
+            <button type="button" class="pill-btn" aria-pressed="false" data-sector-filter="tech" data-i18n="secTech">التقنية والإبداع</button>
+            <button type="button" class="pill-btn" aria-pressed="false" data-sector-filter="econ" data-i18n="secEcon">الاقتصاد والتنظيم</button>
+            <button type="button" class="pill-btn" aria-pressed="false" data-sector-filter="civic" data-i18n="secCivic">المجتمع والعدالة</button>
           </div>
         </div>
         <div class="grid-4" id="sectorsGrid"></div>
@@ -1550,6 +1737,51 @@
     </section>
   </main>
 
+  <!-- Newsletter Signup & Membership Card Generator -->
+  <section class="section" id="join">
+    <div class="container">
+      <div class="section-head" style="margin-bottom: 32px;">
+        <div style="display:flex; align-items:center; justify-content:space-between; gap:16px;">
+          <div>
+            <span class="section-eyebrow" data-i18n="joinEyebrow">انضم إلى الحركة</span>
+            <h2 class="section-title" data-i18n="joinTitle">انضم إلى الحركة الوطنية</h2>
+            <p class="section-subtitle" data-i18n="joinSub">سجل بريدك ليصلك أحدث الأخبار، والبيانات، والأوراق التأسيسية أولاً بأول. واستخرج بطاقة عضويتك الرقمية فوراً.</p>
+          </div>
+        </div>
+      </div>
+      <div class="grid-2" style="gap:24px;">
+        <!-- Newsletter card -->
+        <div class="card" style="padding:28px;">
+          <h3 style="margin:0 0 16px 0; font-size:1.15rem;" data-i18n="newsletterTitle">النشرة البريدية</h3>
+          <form id="newsletterForm" style="display:flex; flex-direction:column; gap:12px;">
+            <label for="newsletterEmail" style="font-size:0.9rem; font-weight:600;" data-i18n="newsletterEmailLabel">بريدك الإلكتروني</label>
+            <input type="email" id="newsletterEmail" required placeholder="example@email.com" style="padding:10px 14px; border:1px solid var(--border); border-radius:var(--radius-md); background:var(--surface); color:var(--text); font-size:0.95rem;" />
+            <button type="submit" class="btn-primary" data-i18n="newsletterBtn">اشتراك</button>
+            <p id="newsletterMsg" style="margin:0; font-size:0.85rem; color:var(--text-muted); min-height:1.2em;"></p>
+          </form>
+        </div>
+        <!-- Membership card generator -->
+        <div class="card" style="padding:28px;">
+          <h3 style="margin:0 0 16px 0; font-size:1.15rem;" data-i18n="memberCardTitle">بطاقة العضوية الرقمية</h3>
+          <form id="memberCardForm" style="display:flex; flex-direction:column; gap:10px;">
+            <label for="memberName" style="font-size:0.9rem; font-weight:600;" data-i18n="memberNameLabel">الاسم الكامل</label>
+            <input type="text" id="memberName" required placeholder="محمد أحمد علي" style="padding:10px 14px; border:1px solid var(--border); border-radius:var(--radius-md); background:var(--surface); color:var(--text); font-size:0.95rem;" />
+            <label for="memberRole" style="font-size:0.9rem; font-weight:600;" data-i18n="memberRoleLabel">الصفة / التخصص</label>
+            <input type="text" id="memberRole" placeholder="مؤسس، باحث، متطوع..." style="padding:10px 14px; border:1px solid var(--border); border-radius:var(--radius-md); background:var(--surface); color:var(--text); font-size:0.95rem;" />
+            <button type="button" id="generateCardBtn" class="btn-primary" data-i18n="memberCardBtn">استخرج البطاقة</button>
+            <p id="memberCardMsg" style="margin:0; font-size:0.85rem; color:var(--text-muted); min-height:1.2em;"></p>
+            <div id="memberCardPreview" style="margin-top:16px; padding:16px; border:2px solid var(--border); border-radius:var(--radius-md); background:var(--surface-2); display:none; text-align:center;">
+              <div style="font-size:0.8rem; font-weight:700; letter-spacing:2px; text-transform:uppercase; color:var(--text-muted); margin-bottom:8px;">NMBD — Digital Member Card</div>
+              <div id="cardName" style="font-size:1.3rem; font-weight:800; margin-bottom:4px;"></div>
+              <div id="cardRole" style="font-size:0.9rem; color:var(--text-muted);"></div>
+              <div style="margin-top:12px; font-size:0.75rem; color:var(--text-muted);">الحركة الوطنية للبناء والتنمية — nmbd-sudan</div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- Institutional Footer -->
   <footer class="site-footer">
     <div class="container">
@@ -1575,7 +1807,7 @@
           <h4 class="footer-title" data-i18n="footerEcoTitle">الجسر الرقمي والمكتبات</h4>
           <ul class="footer-links">
             <li><a href="https://t.me/nationalmovementbooks" target="_blank" rel="noopener noreferrer" data-i18n="linkTelegram">مكتبة طلاب الحركة (تيليجرام)</a></li>
-            <li><a href="https://fadil369.github.io/Sudan" target="_blank" rel="noopener noreferrer" data-i18n="linkSudan">بوابة السودان الرقمي والسيادي</a></li>
+            <li><a href="https://fadil369.github.io/sudan/" target="_blank" rel="noopener noreferrer" data-i18n="linkSudan">بوابة السودان الرقمي والسيادي</a></li>
             <li><a href="https://fadil369.github.io/books" target="_blank" rel="noopener noreferrer" data-i18n="linkBooks">مكتبة الكتب والمؤلفات الرقمية</a></li>
             <li><a href="https://sites.google.com/view/sudan369/full-page-embed" target="_blank" rel="noopener noreferrer" data-i18n="linkSudan369">منصة الدولة الفاضلة (sudan369)</a></li>
           </ul>
@@ -1594,7 +1826,7 @@
 
       <div class="footer-bottom">
         <span data-i18n="copyright">© 2026 الحركة الوطنية للبناء والتنمية — جميع الحقوق محفوظة.</span>
-        <span data-i18n="footerCompliance">WCAG 2.1 AA • ثنائي اللغة AR/EN • جاهز لتضمين Google Sites (?gs=1)</span>
+        <span data-i18n="footerCompliance">WCAG 2.1 AA • ثلاثي اللغة AR/EN/አማ • جاهز لتضمين Google Sites (?gs=1)</span>
       </div>
     </div>
   </footer>
@@ -1613,7 +1845,7 @@
     <div class="ai-messages" id="aiMessages"></div>
     <div class="ai-chips" id="aiChips"></div>
     <form class="ai-form" id="aiForm">
-      <input type="text" class="input" id="aiInput" autocomplete="off" placeholder="اسأل عن الأوراق، المفكرين، القطاعات، أو الجسر الرقمي..." />
+      <input type="text" class="input" id="aiInput" autocomplete="off" aria-label="اسأل مساعد الحركة" placeholder="اسأل عن الأوراق، المفكرين، القطاعات، أو الجسر الرقمي..." />
       <button type="submit" class="btn btn-primary btn-sm" data-i18n="aiSend">إرسال</button>
     </form>
   </aside>
@@ -1628,7 +1860,7 @@
       <div class="modal-body">
         <div class="search-input-wrap">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
-          <input type="search" class="input" id="globalSearchInput" placeholder="ابحث في الأوراق، المقالات، المفكرين، القطاعات، والأحداث..." />
+          <input type="search" class="input" id="globalSearchInput" aria-label="بحث في البوابة" placeholder="ابحث في الأوراق، المقالات، المفكرين، القطاعات، والأحداث..." />
         </div>
         <div id="searchResults" style="display:flex;flex-direction:column;gap:8px;"></div>
       </div>
@@ -1891,11 +2123,30 @@
           linkSudan: 'بوابة السودان الرقمي والسيادي',
           linkBooks: 'مكتبة الكتب والمؤلفات الرقمية',
           linkSudan369: 'منصة الدولة الفاضلة (sudan369)',
+          nileEyebrow: 'المركز السيادي للبيانات • ممول من صندوق النقد الدولي',
+          nileTitle: 'نيل إيه آي — المركز السيادي للبيانات',
+          nileSub: 'أول مركز بيانات سيادي سوداني، يُبنى على بنية تحتية رقمية وطنية مستقلة، بمال من صندوق النقد الدولي، لخدمة الدولة الرقمية والسيادة البياناتية والاقتصاد التشاركي.',
+          nileCard1Title: 'البنية السيادية المستقلة',
+          nileCard1Desc: 'خوادم وتخزين ومعالجة داخل السودان تحت إشراف وطني كامل، دون تبعية خارجية للبيانات أو البنية التحتية، مع تشفير من طرف إلى طرف وحماية فنية ضد الاختراق.',
+          nileCard2Title: 'التمويل السيادي — صندوق النقد الدولي',
+          nileCard2Desc: 'ممول من صندوق النقد الدولي (https://www.imf.org) ضمن برنامج دعم البنية الرقمية والسيادة السيادية للسودان.',
+          nileBtnImf: 'صندوق النقد الدولي (IMF)',
+          nileBtnSudan: 'زيارة بوابة السودان الرقمي والسيادي',
           btnPrivacy: 'سياسة الخصوصية',
           btnTerms: 'شروط الاستخدام والميثاق',
           btnReport: 'الإبلاغ عن مشكلة تقنية',
           copyright: '© 2026 الحركة الوطنية للبناء والتنمية — جميع الحقوق محفوظة.',
           footerCompliance: 'WCAG 2.1 AA • ثنائي اللغة AR/EN • جاهز لتضمين Google Sites (?gs=1)',
+          joinEyebrow: 'انضم إلى الحركة',
+          joinTitle: 'انضم إلى الحركة الوطنية',
+          joinSub: 'سجل بريدك ليصلك أحدث الأخبار، والبيانات، والأوراق التأسيسية أولاً بأول. واستخرج بطاقة عضويتك الرقمية فوراً.',
+          newsletterTitle: 'النشرة البريدية',
+          newsletterEmailLabel: 'بريدك الإلكتروني',
+          newsletterBtn: 'اشتراك',
+          memberCardTitle: 'بطاقة العضوية الرقمية',
+          memberNameLabel: 'الاسم الكامل',
+          memberRoleLabel: 'الصفة / التخصص',
+          memberCardBtn: 'استخرج البطاقة',
           aiLauncher: 'مساعد الحركة الذكي',
           aiTitle: 'مساعد الحركة الذكي (RAG)',
           aiSend: 'إرسال',
@@ -2008,11 +2259,30 @@
           linkSudan: 'Sovereign Digital Sudan Portal',
           linkBooks: 'Digital Books & Scholarship Hub',
           linkSudan369: 'The Virtuous State (sudan369)',
+          nileEyebrow: 'Sovereign Data Center • Funded by the IMF',
+          nileTitle: 'Nile AI — Sovereign Data Center',
+          nileSub: "Sudan's first sovereign data center, built on an independent national digital infrastructure, funded by the International Monetary Fund, to serve digital government, data sovereignty, and the collaborative economy.",
+          nileCard1Title: 'Independent Sovereign Infrastructure',
+          nileCard1Desc: 'Servers, storage, and processing located inside Sudan under full national oversight, with no external dependence on data or infrastructure, end-to-end encryption, and technical protection against intrusion.',
+          nileCard2Title: 'Sovereign Funding — International Monetary Fund',
+          nileCard2Desc: 'Funded by the International Monetary Fund (https://www.imf.org) under the digital infrastructure and sovereignty program for Sudan.',
+          nileBtnImf: 'International Monetary Fund (IMF)',
+          nileBtnSudan: 'Visit Sovereign Digital Sudan Portal',
           btnPrivacy: 'Privacy Policy',
           btnTerms: 'Terms of Use & Charter',
           btnReport: 'Report a Problem',
           copyright: '© 2026 National Movement for Building & Development — All rights reserved.',
           footerCompliance: 'WCAG 2.1 AA • Bilingual AR/EN • Google Sites Embed Ready (?gs=1)',
+          joinEyebrow: 'Join the movement',
+          joinTitle: 'Join the National Movement',
+          joinSub: 'Register your email to receive the latest news, statements, and foundational papers first-hand. Generate your digital membership card instantly.',
+          newsletterTitle: 'Newsletter',
+          newsletterEmailLabel: 'Your email',
+          newsletterBtn: 'Subscribe',
+          memberCardTitle: 'Digital Membership Card',
+          memberNameLabel: 'Full name',
+          memberRoleLabel: 'Role / Specialty',
+          memberCardBtn: 'Generate card',
           aiLauncher: 'Movement AI Assistant',
           aiTitle: 'Grounded Movement Assistant (RAG)',
           aiSend: 'Send',
@@ -2057,6 +2327,143 @@
           icsShort: '.ics File'
         }
       };
+
+      I18N.am = Object.assign({}, I18N.en, {
+        brandTitle: 'ብሔራዊ የግንባታና ልማት ንቅናቄ',
+        brandSlogan: 'ማኅበረሰብ ቅድሚያ • nmbdsd.org',
+        navNews: 'ዜናዎች',
+        navPapers: 'ጽሑፎች',
+        navThinkers: 'አሳቢዎችና ቤተ መጻሕፍት',
+        navSectors: '14 ዘርፎች',
+        navPath: 'መንገዱ',
+        navMedia: 'ሚዲያና ዝግጅቶች',
+        jumpTop: 'መነሻ',
+        ctaJoin: 'ይቀላቀሉን',
+        heroBadge: 'የተዋሐደ ኦፊሴላዊ መግቢያ • nmbdsd.org',
+        heroTitle: 'ማኅበረሰብ ቅድሚያ — ብሔራዊ የግንባታና ልማት ንቅናቄ',
+        heroDesc: 'በሥነ-ምግባር እና በሱዳን ዜግነታዊ እሴቶች ላይ የተመሠረተ ሁሉን አቀፍ ማኅበራዊና ፖለቲካዊ የተሐድሶ ንቅናቄ፤ ከታች ጀምሮ ተቋማዊ መንግሥት፣ ማኅበራዊ ትስስር እና አሳታፊ ኢኮኖሚ ይገነባል።',
+        heroStart: 'ከእኛ ጋር ይጀምሩ',
+        heroPapers: 'መሥራች ሰነዶችን ያስሱ',
+        btnBlueprint: 'የሥነ-ሕንፃ ንድፍ (/docs/blueprint)',
+        heroCardTitle: 'የዕውቀትና ዲጂታል ሉዓላዊነት ድልድይ',
+        heroCardDesc: 'የንቅናቄውን መሥራች ጽሑፎች ከተማሪዎች ቴሌግራም ቤተ መጻሕፍት፣ ሉዓላዊ ዲጂታል ማንነት (OID 1.3.6.1.4.1.61026) እና የ500 ቀናት የመልሶ ግንባታ ራዕይ ጋር ያዋሕዳል።',
+        heroCardBtn: 'ዲጂታል ድልድዩን ያስሱ',
+        kpiSectors: 'ልዩ ዘርፎችና ክበቦች',
+        kpiThinkers: 'ዋቢ አሳቢዎች',
+        kpiPapers: 'መሥራች ጽሑፎች',
+        kpiLibrary: 'የተማሪዎች ቤተ መጻሕፍት ተመዝጋቢዎች',
+        newsEyebrow: 'የተዋሐደ የዜና ክፍል • nmbdsd.org + harakawataniya.org',
+        newsTitle: 'ኦፊሴላዊ መግለጫዎችና የአስተያየት መጣጥፎች',
+        newsSub: 'ከጽሕፈት ቤቱ፣ ከፖለቲካ ኮሚቴው እና ከንቅናቄው ጸሐፊዎች የተሰባሰቡ ትክክለኛ ቀን ያላቸው ሰነዶች።',
+        filterAll: 'ሁሉም (8)',
+        filterStatements: 'ኦፊሴላዊ መግለጫዎች (3)',
+        filterArticles: 'የአስተያየት መጣጥፎች (5)',
+        papersEyebrow: 'መሥራች ቻርተሮችና የፖሊሲ ጽሑፎች',
+        papersTitle: 'መስተጋብራዊ የምርምርና ጽሑፎች ቤተ መጻሕፍት',
+        papersSub: 'መስተጋብራዊ አንባቢ፣ አንድ-ጠቅታ አካዳሚያዊ ጥቅስ እና ለስድስቱም ጽሑፎች .txt / ሕትመት ማውጫ።',
+        filterAllPapers: 'ሁሉም (6)',
+        catFoundational: 'መሥራች',
+        catState: 'የመንግሥት ግንባታ',
+        catEconomy: 'ኢኮኖሚ',
+        catSociety: 'ማኅበረሰብ',
+        thinkersEyebrow: 'የአስተሳሰብ መስመርና የካድሬ ግንባታ',
+        thinkersTitle: 'የንቅናቄው አሳቢዎችና ዲጂታል ቤተ መጻሕፍት',
+        thinkersSub: 'ዘጠኝ መሥራች አሳቢዎች ከተመረጠው የንባብ ዝርዝር እና ከዲጂታል ሉዓላዊነት ሥነ-ምኅዳር ጋር።',
+        btnOpenLibrary: 'የካድሬ ቤተ መጻሕፍትን ይክፈቱ (5 መጻሕፍት)',
+        bridgeEyebrow: 'ዲጂታል ሉዓላዊነትና ምርምር',
+        bridgeTitle: 'የፈጠራ ዕውቀትና ዲጂታል ሉዓላዊነት ድልድይ',
+        sectorsEyebrow: 'ተቋማዊ ዜግነታዊ መነቃቃት',
+        sectorsTitle: '14 ልዩ ዘርፎችና ክበቦች',
+        sectorsSub: 'የሱዳን ባለሙያዎችን ከፖሊሲ፣ እርዳታ እና መልሶ ግንባታ ጋር የሚያገናኙ አሥራ አራት ልዩ ክበቦች።',
+        filterAllSectors: 'ሁሉም (14)',
+        secTech: 'ቴክኖሎጂና ፈጠራ',
+        secEcon: 'ኢኮኖሚና አደረጃጀት',
+        secCivic: 'ዜግነትና ፍትሕ',
+        pathEyebrow: 'ዋና የፕሮጀክት ምሰሶዎች',
+        pathTitle: 'መንገዱ — ማኅበራዊ ቃል ኪዳን፣ የሽማግሌዎች ምክር ቤትና አሳታፊ ኢኮኖሚ',
+        pathSub: 'ከታች ጀምሮ አስተዳደርን የሚገነቡና የሱዳንን አብሮነት ወደ ምርት የሚያሸጋግሩ ሦስት የተሳሰሩ ምሰሶዎች።',
+        leadersEyebrow: 'ጽሕፈት ቤቶችና የዕውቀት ባልደረቦች',
+        leadersTitle: 'የንቅናቄው አመራርና ካድሬዎች',
+        mediaEyebrow: 'የተቀረጹ ሴሚናሮችና መግለጫዎች',
+        mediaTitle: 'ዘጋቢ ፊልሞችና መጪ ዝግጅቶች',
+        mediaSub: 'የ2026–2027 ዝግጅቶች መርሐ ግብር ከመስተጋብራዊ RSVP እና የ.ics ቀን መቁጠሪያ ማውረጃ ጋር።',
+        eventsTitle: 'መጪ ዝግጅቶችና መድረኮች (2026–2027)',
+        footerAbout: '«ማኅበረሰብ ቅድሚያ» በሚል መርሕ ተቋማዊ መንግሥትን፣ ፍትሕን እና ዘላቂ ልማትን የሚያራምድ ሁሉን አቀፍ የሱዳን የተሐድሶ ንቅናቄ።',
+        domainConsolidated: '✓ የተዋሐደ መግቢያ: nmbdsd.org (301 ← harakawataniya.org)',
+        footerNavTitle: 'ዋና ክፍሎች',
+        footerEcoTitle: 'ዲጂታል ድልድይና ቤተ መጻሕፍት',
+        footerGovTitle: 'አስተዳደርና ድጋፍ',
+        linkTelegram: 'የተማሪዎች ቤተ መጻሕፍት (Telegram)',
+        linkSudan: 'የሉዓላዊ ዲጂታል ሱዳን መግቢያ',
+        linkBooks: 'የዲጂታል መጻሕፍትና ጥናት ማዕከል',
+        linkSudan369: 'በጎ ሀገር መድረክ (sudan369)',
+        nileEyebrow: 'ሉዓላዊ የመረጃ ማዕከል • በIMF የተደገፈ',
+        nileTitle: 'ናይል AI — ሉዓላዊ የመረጃ ማዕከል',
+        nileSub: 'ለዲጂታል መንግሥት፣ ለመረጃ ሉዓላዊነትና ለትብብር ኢኮኖሚ የተገነባ የሱዳን የመጀመሪያው ሉዓላዊ የመረጃ ማዕከል።',
+        nileCard1Title: 'ነፃ ሉዓላዊ መሠረተ ልማት',
+        nileCard1Desc: 'ሙሉ ብሔራዊ ቁጥጥር፣ ከጫፍ እስከ ጫፍ ምስጠራ እና ያለ ውጫዊ ጥገኝነት በሱዳን ውስጥ የሚሠራ አገልጋይና ማከማቻ።',
+        nileCard2Title: 'ሉዓላዊ ፋይናንስ — ዓለም አቀፍ የገንዘብ ፈንድ',
+        nileCard2Desc: 'በሱዳን ዲጂታል መሠረተ ልማት ፕሮግራም ሥር በዓለም አቀፍ የገንዘብ ፈንድ (https://www.imf.org) የተደገፈ።',
+        nileBtnImf: 'ዓለም አቀፍ የገንዘብ ፈንድ (IMF)',
+        nileBtnSudan: 'ሉዓላዊ ዲጂታል ሱዳንን ይጎብኙ',
+        btnPrivacy: 'የግላዊነት ፖሊሲ',
+        btnTerms: 'የአጠቃቀም ውልና ቻርተር',
+        btnReport: 'ችግር ሪፖርት ያድርጉ',
+        copyright: '© 2026 ብሔራዊ የግንባታና ልማት ንቅናቄ — መብቱ በሕግ የተጠበቀ ነው።',
+        footerCompliance: 'WCAG 2.1 AA • ባለሦስት ቋንቋ AR/EN/አማ • Google Sites (?gs=1)',
+        joinEyebrow: 'ንቅናቄውን ይቀላቀሉ',
+        joinTitle: 'ብሔራዊውን ንቅናቄ ይቀላቀሉ',
+        joinSub: 'አዳዲስ ዜናዎችን፣ መግለጫዎችን እና መሥራች ጽሑፎችን ለማግኘት ኢሜይልዎን ይመዝግቡ። ዲጂታል የአባልነት ካርድዎን ወዲያውኑ ያውጡ።',
+        newsletterTitle: 'የዜና ደብዳቤ',
+        newsletterEmailLabel: 'ኢሜይልዎ',
+        newsletterBtn: 'ይመዝገቡ',
+        memberCardTitle: 'ዲጂታል የአባልነት ካርድ',
+        memberNameLabel: 'ሙሉ ስም',
+        memberRoleLabel: 'ሚና / ልዩ ሙያ',
+        memberCardBtn: 'ካርድ አውጣ',
+        aiLauncher: 'የንቅናቄ AI ረዳት',
+        aiTitle: 'የንቅናቄ መረጃ ረዳት (RAG)',
+        aiSend: 'ላክ',
+        searchTitle: 'አጠቃላይ የመግቢያ ፍለጋ',
+        libraryModalTitle: 'የተመረጠ የካድሬ ንባብ ዝርዝርና ቤተ መጻሕፍት',
+        openTelegramLib: 'የቴሌግራም ተማሪዎች ቤተ መጻሕፍትን ይክፈቱ',
+        openFadilBooks: 'ዲጂታል መጻሕፍት ማዕከል (fadil369)',
+        joinModalTitle: 'ንቅናቄውን ይቀላቀሉ / መግቢያ',
+        step1: '1. እሴቶችና ቻርተር',
+        step2: '2. ዘርፍና ክልል',
+        step3: '3. የአባል መለያ',
+        joinStep1Desc: 'ንቅናቄውን መቀላቀል የሱዳንን ማኅበረሰብ፣ ብሔራዊ አንድነት፣ ግልጽ ተቋማት እና ሰላማዊ ተሐድሶን ለማገልገል ዜግነታዊ ቃል መግባት ነው።',
+        acceptValuesLabel: 'በመሥራች መግለጫው፣ በማኅበራዊ ቻርተሩ እና በሰላማዊ ዜግነታዊ መርሆዎች እስማማለሁ።',
+        labelSector: 'ተመራጭ ዘርፍ ወይም ክበብ',
+        labelRegion: 'ክልል / ግዛት ወይም ዳያስፖራ',
+        labelFullName: 'ሙሉ ስም',
+        labelEmail: 'የኢሜይል አድራሻ',
+        btnPrev: 'ተመለስ',
+        btnNext: 'ቀጣይ',
+        btnFinishJoin: 'ምዝገባን አጠናቅቅ',
+        rsvpTitle: 'የዝግጅት ምዝገባ (RSVP)',
+        labelAttendance: 'የተሳትፎ ሁኔታ',
+        btnDownloadIcs: 'ቀን መቁጠሪያ አውርድ (.ics)',
+        btnConfirmRsvp: 'RSVP አረጋግጥ',
+        blueprintTitle: 'የሥነ-ሕንፃና ዘመናዊነት ንድፍ (/docs/blueprint)',
+        btnToggleEmbed: 'የማካተቻ ሁኔታ ቅድመ-እይታ (?gs=1)',
+        btnCopyEmbed: 'የGoogle Sites ማካተቻ ኮድ ቅዳ',
+        reportTitle: 'ቴክኒካዊ ወይም የይዘት ችግር ሪፖርት ያድርጉ',
+        reportCatLabel: 'የችግሩ ምድብ',
+        reportDescLabel: 'መግለጫ (ከፍተኛ 300 ቁምፊዎች)',
+        btnCancel: 'ሰርዝ',
+        btnSendReport: 'ሪፖርት ላክ',
+        readFull: 'ሙሉ ጽሑፍ አንብብ',
+        openReader: 'አንባቢ ክፈት',
+        copyCite: 'ጥቅስ ቅዳ',
+        exportTxt: '.txt አውርድ',
+        printDoc: 'አትም',
+        joinClub: 'ክበብ ተቀላቀል',
+        visitPlatform: 'መድረኩን ይጎብኙ ↗',
+        watchSeminar: 'ሴሚናር ቅድመ-እይታ',
+        rsvpBtn: 'RSVP አሁን',
+        icsShort: '.ics ፋይል'
+      });
 
       const NEWS_ITEMS = [
         {
@@ -2299,7 +2706,7 @@
           titleEn: 'Sovereign Digital Sudan Portal',
           descAr: 'المعمارية الرقمية السيادية (طبقة الهوية OID 61026 وخدمة *61026# دون إنترنت)، كتاب «الدولة الفاضلة (NUS)»، وطاقة النيل النظيفة (سد مروي +6,500 جيجاواط/ساعة، الروصيرص 280 ميجاواط، والطاقة الشمسية العائمة FPV).',
           descEn: 'Dual-tier sovereign digital identity (OID 61026 & offline *61026# USSD), The Virtuous State (NUS), Nile Hydropower (Merowe 6,500+ GWh/yr, Roseires 280 MW, Floating Solar PV), and 500-Day Reconstruction.',
-          url: 'https://fadil369.github.io/Sudan'
+          url: 'https://fadil369.github.io/sudan/'
         },
         {
           gold: false,
@@ -2514,7 +2921,25 @@
       }
 
       function t(key) {
-        return (I18N[state.lang] && I18N[state.lang][key]) || key;
+        return (I18N[state.lang] && I18N[state.lang][key]) || I18N.en[key] || key;
+      }
+
+      function tr(ar, en, am) {
+        if (state.lang === 'ar') return ar;
+        if (state.lang === 'am' && am) return am;
+        return en;
+      }
+
+      function propagateEcosystemLinks(lang) {
+        document.querySelectorAll('a[href*="fadil369.github.io"]').forEach(function (a) {
+          try {
+            var u = new URL(a.href);
+            if (u.pathname.startsWith('/NMBD')) return;
+            if (lang === 'ar') u.searchParams.delete('lang');
+            else u.searchParams.set('lang', lang);
+            a.href = u.toString();
+          } catch (e) {}
+        });
       }
 
       function showToast(msg) {
@@ -2591,25 +3016,39 @@
       }
 
       function applyLanguage(lang) {
+        if (lang !== 'ar' && lang !== 'en' && lang !== 'am') lang = 'ar';
         state.lang = lang;
         document.documentElement.lang = lang;
         document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
-        $('langToggleBtn').textContent = lang === 'ar' ? 'EN' : 'عربي';
-        $('skipLink').textContent = lang === 'ar' ? 'تجاوز إلى المحتوى الرئيسي' : 'Skip to main content';
-        $('globalSearchInput').placeholder = lang === 'ar'
-          ? 'ابحث في الأوراق، المقالات، المفكرين، القطاعات، والأحداث...'
-          : 'Search papers, articles, thinkers, sectors, and events...';
-        $('aiInput').placeholder = lang === 'ar'
-          ? 'اسأل عن الأوراق، المفكرين، القطاعات، أو الجسر الرقمي...'
-          : 'Ask about papers, thinkers, sectors, or the Digital Bridge...';
+        document.querySelectorAll('.lang-pill[data-set-lang]').forEach(function (btn) {
+          var active = btn.getAttribute('data-set-lang') === lang;
+          btn.classList.toggle('active', active);
+          btn.setAttribute('aria-pressed', active ? 'true' : 'false');
+        });
+        $('skipLink').textContent = tr('تجاوز إلى المحتوى الرئيسي', 'Skip to main content', 'ወደ ዋናው ይዘት ይዝለሉ');
+        $('globalSearchInput').placeholder = tr(
+          'ابحث في الأوراق، المقالات، المفكرين، القطاعات، والأحداث...',
+          'Search papers, articles, thinkers, sectors, and events...',
+          'ጽሑፎችን፣ መጣጥፎችን፣ አሳቢዎችን፣ ዘርፎችን እና ዝግጅቶችን ይፈልጉ...'
+        );
+        $('aiInput').placeholder = tr(
+          'اسأل عن الأوراق، المفكرين، القطاعات، أو الجسر الرقمي...',
+          'Ask about papers, thinkers, sectors, or the Digital Bridge...',
+          'ስለ ጽሑፎች፣ አሳቢዎች፣ ዘርፎች ወይም ዲጂታል ድልድይ ይጠይቁ...'
+        );
 
         document.querySelectorAll('[data-i18n]').forEach(function (el) {
           const key = el.getAttribute('data-i18n');
-          if (I18N[lang][key]) el.textContent = I18N[lang][key];
+          const val = (I18N[lang] && I18N[lang][key]) || I18N.en[key];
+          if (val) el.textContent = val;
         });
 
         renderAll();
-        try { localStorage.setItem('nmbd_lang', lang); } catch (e) {}
+        propagateEcosystemLinks(lang);
+        try {
+          localStorage.setItem('nmbd_lang', lang);
+          localStorage.setItem('bs-lang', lang);
+        } catch (e) {}
       }
 
       function renderNews() {
@@ -2620,8 +3059,8 @@
         const isAr = state.lang === 'ar';
         grid.innerHTML = list.map(function (item) {
           const badge = item.type === 'statement'
-            ? (isAr ? 'بيان رسمي' : 'Official Statement')
-            : (isAr ? 'مقال رأي' : 'Opinion');
+            ? tr('بيان رسمي', 'Official Statement', 'ኦፊሴላዊ መግለጫ')
+            : tr('مقال رأي', 'Opinion', 'አስተያየት');
           const tagClass = item.type === 'statement' ? 'tag tag-gold' : 'tag';
           return (
             '<article class="card">' +
@@ -2651,7 +3090,7 @@
             '<article class="card">' +
               '<div class="card-meta">' +
                 '<span class="tag">' + (isAr ? p.catAr : p.catEn) + '</span>' +
-                '<span>' + p.year + ' • ' + p.pages + (isAr ? ' صفحة' : ' pp.') + '</span>' +
+                '<span>' + p.year + ' • ' + p.pages + tr(' صفحة', ' pp.', ' ገጽ') + '</span>' +
               '</div>' +
               '<h3 class="card-title">' + (isAr ? p.titleAr : p.titleEn) + '</h3>' +
               '<p class="card-excerpt">' + (isAr ? p.summaryAr : p.summaryEn) + '</p>' +
@@ -2852,13 +3291,17 @@
       function renderAiStarter() {
         const isAr = state.lang === 'ar';
         const box = $('aiMessages');
-        box.innerHTML = '<div class="ai-msg bot">' + (isAr
-          ? 'أهلاً بك في مساعد الحركة الوطنية للبناء والتنمية. اسألني عن الأوراق التأسيسية، المفكرين، القطاعات الـ 14، مكتبة تيليجرام، أو بوابة السودان الرقمي (OID 61026).'
-          : 'Welcome to the Grounded NMBD Assistant. Ask me about our 6 Founding Papers, 9 Thinkers, 14 Sectors, Telegram Student Library, or Sovereign Digital Sudan (OID 61026).') + '</div>';
+        box.innerHTML = '<div class="ai-msg bot">' + tr(
+          'أهلاً بك في مساعد الحركة الوطنية للبناء والتنمية. اسألني عن الأوراق التأسيسية، المفكرين، القطاعات الـ 14، مكتبة تيليجرام، أو بوابة السودان الرقمي (OID 61026).',
+          'Welcome to the Grounded NMBD Assistant. Ask me about our 6 Founding Papers, 9 Thinkers, 14 Sectors, Telegram Student Library, or Sovereign Digital Sudan (OID 61026).',
+          'ወደ ብሔራዊ የግንባታና ልማት ንቅናቄ AI ረዳት እንኳን በደህና መጡ። ስለ 6 መሥራች ጽሑፎች፣ 9 አሳቢዎች፣ 14 ዘርፎች፣ የቴሌግራም ቤተ መጻሕፍት ወይም ሉዓላዊ ዲጂታል ሱዳን (OID 61026) ይጠይቁ።'
+        ) + '</div>';
 
-        const prompts = isAr
+        const prompts = state.lang === 'ar'
           ? ['ما الفرق بين الحركة والحزب؟', 'حدثني عن الاقتصاد التشاركي', 'مكتبة تيليجرام والكتب', 'السودان الرقمي OID 61026', 'القطاعات الـ 14']
-          : ['Movement vs Party?', 'Participatory Economy', 'Telegram & Digital Books', 'Sovereign OID 61026', '14 Sectors & Clubs'];
+          : (state.lang === 'am'
+            ? ['ንቅናቄ ከፓርቲ እንዴት ይለያል?', 'አሳታፊ ኢኮኖሚ', 'የቴሌግራም እና ዲጂታል መጻሕፍት', 'ሉዓላዊ OID 61026', '14ቱ ዘርፎች']
+            : ['Movement vs Party?', 'Participatory Economy', 'Telegram & Digital Books', 'Sovereign OID 61026', '14 Sectors & Clubs']);
 
         $('aiChips').innerHTML = prompts.map(function (q) {
           return '<button type="button" class="ai-chip" data-ai-prompt="' + q + '">' + q + '</button>';
@@ -2885,8 +3328,8 @@
         }
         if (q.includes('61026') || q.includes('رقمي') || q.includes('نيل') || q.includes('طاقة') || q.includes('sudan369') || q.includes('oid') || q.includes('nile') || q.includes('energy')) {
           return isAr
-            ? 'يربط جسر السيادة الرقمية بين بوابة السودان الرقمي (fadil369.github.io/Sudan) ومنصة الدولة الفاضلة (sudan369): تشمل الهوية السيادية OID 1.3.6.1.4.1.61026 وخدمة *61026# الريفية دون إنترنت، وخطة الـ 500 يوم، وطاقة النيل النظيفة (مروي +6,500 جيجاواط/ساعة، الروصيرص 280 ميجاواط، والألواح الشمسية العائمة FPV).'
-            : 'Our Digital Sovereignty Bridge connects fadil369.github.io/Sudan and the live sudan369 platform: featuring OID 1.3.6.1.4.1.61026 with offline *61026# USSD, the 500-Day Command Hub, and Nilotic clean energy (Merowe 6,500+ GWh/yr, Roseires 280 MW, and Floating Solar PV).';
+            ? 'يربط جسر السيادة الرقمية بين بوابة السودان الرقمي (fadil369.github.io/sudan/) ومنصة الدولة الفاضلة (sudan369): تشمل الهوية السيادية OID 1.3.6.1.4.1.61026 وخدمة *61026# الريفية دون إنترنت، وخطة الـ 500 يوم، وطاقة النيل النظيفة (مروي +6,500 جيجاواط/ساعة، الروصيرص 280 ميجاواط، والألواح الشمسية العائمة FPV).'
+            : 'Our Digital Sovereignty Bridge connects fadil369.github.io/sudan/ and the live sudan369 platform: featuring OID 1.3.6.1.4.1.61026 with offline *61026# USSD, the 500-Day Command Hub, and Nilotic clean energy (Merowe 6,500+ GWh/yr, Roseires 280 MW, and Floating Solar PV).';
         }
         if (q.includes('قطاع') || q.includes('نادي') || q.includes('14') || q.includes('sector') || q.includes('club')) {
           return isAr
@@ -2899,8 +3342,8 @@
             : 'Our intellectual lineage draws on 9 reference thinkers: Taha Abderrahmane, Malek Bennabi, Ali Shariati, Abdel Wahab El-Messiri, Hassan Al-Turabi, Muhammad Imara, Abu Al-Qasim Haj Hamad, Ibn Rushd, and Sayyid Qutb.';
         }
         return isAr
-          ? 'يمكنني مساعدتك في استكشاف الأوراق الست، والبيانات الرسمية، والمفكرين التسعة، والقطاعات الـ 14، ومكتبة تيليجرام (t.me/nationalmovementbooks)، وبوابة السودان الرقمي (fadil369.github.io/Sudan). جرب اختيار أحد الأسئلة السريعة أدناه.'
-          : 'I can guide you through our 6 Foundational Papers, Official Statements, 9 Thinkers, 14 Sectors, the Telegram Library (t.me/nationalmovementbooks), and Sovereign Digital Sudan (fadil369.github.io/Sudan). Try one of the quick prompts below.';
+          ? 'يمكنني مساعدتك في استكشاف الأوراق الست، والبيانات الرسمية، والمفكرين التسعة، والقطاعات الـ 14، ومكتبة تيليجرام (t.me/nationalmovementbooks)، وبوابة السودان الرقمي (fadil369.github.io/sudan/). جرب اختيار أحد الأسئلة السريعة أدناه.'
+          : 'I can guide you through our 6 Foundational Papers, Official Statements, 9 Thinkers, 14 Sectors, the Telegram Library (t.me/nationalmovementbooks), and Sovereign Digital Sudan (fadil369.github.io/sudan/). Try one of the quick prompts below.';
       }
 
       function sendAiMessage(text) {
@@ -3127,8 +3570,10 @@
       }
 
       function bindEvents() {
-        $('langToggleBtn').addEventListener('click', function () {
-          applyLanguage(state.lang === 'ar' ? 'en' : 'ar');
+        document.querySelectorAll('.lang-pill[data-set-lang]').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            applyLanguage(btn.getAttribute('data-set-lang'));
+          });
         });
 
         $('themeToggleBtn').addEventListener('click', function () {
@@ -3160,8 +3605,9 @@
           const btn = e.target.closest('[data-news-filter]');
           if (!btn) return;
           state.newsFilter = btn.getAttribute('data-news-filter');
-          $('newsFilters').querySelectorAll('.pill-btn').forEach(function (b) { b.classList.remove('active'); });
+          $('newsFilters').querySelectorAll('.pill-btn').forEach(function (b) { b.classList.remove('active'); b.setAttribute('aria-pressed', 'false'); });
           btn.classList.add('active');
+          btn.setAttribute('aria-pressed', 'true');
           renderNews();
         });
 
@@ -3169,8 +3615,9 @@
           const btn = e.target.closest('[data-paper-filter]');
           if (!btn) return;
           state.paperFilter = btn.getAttribute('data-paper-filter');
-          $('paperFilters').querySelectorAll('.pill-btn').forEach(function (b) { b.classList.remove('active'); });
+          $('paperFilters').querySelectorAll('.pill-btn').forEach(function (b) { b.classList.remove('active'); b.setAttribute('aria-pressed', 'false'); });
           btn.classList.add('active');
+          btn.setAttribute('aria-pressed', 'true');
           renderPapers();
         });
 
@@ -3178,8 +3625,9 @@
           const btn = e.target.closest('[data-sector-filter]');
           if (!btn) return;
           state.sectorFilter = btn.getAttribute('data-sector-filter');
-          $('sectorFilters').querySelectorAll('.pill-btn').forEach(function (b) { b.classList.remove('active'); });
+          $('sectorFilters').querySelectorAll('.pill-btn').forEach(function (b) { b.classList.remove('active'); b.setAttribute('aria-pressed', 'false'); });
           btn.classList.add('active');
+          btn.setAttribute('aria-pressed', 'true');
           renderSectors();
         });
 
@@ -3361,6 +3809,41 @@
           showToast(state.lang === 'ar' ? 'شكراً لك! تم استلام البلاغ التقني بنجاح.' : 'Thank you! Your issue report has been submitted.');
         });
 
+        // Newsletter signup
+        $('newsletterForm').addEventListener('submit', function (e) {
+          e.preventDefault();
+          const email = $('newsletterEmail').value.trim();
+          if (!email) return;
+          try {
+            const list = JSON.parse(localStorage.getItem('nmbd_newsletter') || '[]');
+            if (!list.includes(email)) {
+              list.push(email);
+              localStorage.setItem('nmbd_newsletter', JSON.stringify(list));
+            }
+          } catch (err) {}
+          $('newsletterForm').reset();
+          $('newsletterMsg').textContent = state.lang === 'ar'
+            ? 'شكراً! تم تسجيل بريدك في قائمة النشرة البريدية.'
+            : 'Thanks! Your email has been added to the newsletter list.';
+          setTimeout(function () { $('newsletterMsg').textContent = ''; }, 5000);
+        });
+
+        // Membership card generator
+        $('generateCardBtn').addEventListener('click', function () {
+          const name = $('memberName').value.trim();
+          const role = $('memberRole').value.trim();
+          if (!name) {
+            showToast(state.lang === 'ar' ? 'يرجى إدخال الاسم الكامل.' : 'Please enter your full name.');
+            return;
+          }
+          $('cardName').textContent = name;
+          $('cardRole').textContent = role || tr('عضو في الحركة الوطنية', 'Member, National Movement', 'የብሔራዊ ንቅናቄ አባል');
+          const preview = $('memberCardPreview');
+          preview.style.display = 'block';
+          preview.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+          showToast(state.lang === 'ar' ? 'تم استخراج بطاقة العضوية الرقمية.' : 'Digital membership card generated.');
+        });
+
         // AI Assistant
         $('aiLauncherBtn').addEventListener('click', function () {
           $('aiDrawer').classList.toggle('open');
@@ -3401,9 +3884,10 @@
         let savedLang = 'ar';
         try {
           savedTheme = localStorage.getItem('nmbd_theme') || 'light';
-          savedLang = localStorage.getItem('nmbd_lang') || 'ar';
+          savedLang = localStorage.getItem('nmbd_lang') || localStorage.getItem('bs-lang') || 'ar';
         } catch (e) {}
-        if (params.get('lang') === 'en') savedLang = 'en';
+        const urlLang = params.get('lang');
+        if (urlLang === 'ar' || urlLang === 'en' || urlLang === 'am') savedLang = urlLang;
         applyTheme(savedTheme);
         applyLanguage(savedLang);
         bindEvents();
@@ -3411,6 +3895,21 @@
 
       init();
     })();
+
+    // Service Worker registration (PWA)
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', function () {
+        navigator.serviceWorker.register('/NMBD/sw.js')
+          .then(function (reg) {
+            console.log('NMBD SW registered:', reg.scope);
+          })
+          .catch(function (err) {
+            console.log('NMBD SW registration failed:', err);
+          });
+      });
+    }
+
   </script>
+  <link rel="sitemap" type="application/xml" href="/NMBD/sitemap.xml" />
 </body>
 </html>

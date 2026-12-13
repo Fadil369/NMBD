@@ -1,14 +1,14 @@
 // NMBD Service Worker — Tier 1 PWA
 // Offline-first caching for the movement portal
 
-const CACHE_NAME = 'nmbd-v1';
+const CACHE_NAME = 'nmbd-v2';
 const OFFLINE_URL = '/NMBD/';
 const ASSETS = [
   '/NMBD/',
   '/NMBD/index.html',
   '/NMBD/manifest.json',
   '/NMBD/logo.png',
-  'https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Inter:wght@400;500;600;700&family=Tajawal:wght@400;500;700&display=swap'
+  'https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Inter:wght@400;500;600;700&family=Noto+Sans+Ethiopic:wght@400;500;600;700&family=Tajawal:wght@400;500;700&display=swap'
 ];
 
 // Install: cache core assets
